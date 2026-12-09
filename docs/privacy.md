@@ -31,6 +31,7 @@ We count visits with GoatCounter. It shows us which pages people read and which 
 - What goes into the totals: the page address, the page you came from, browser and version, operating system, country, language and screen width.
 - GoatCounter works out the country from your IP address. To tell new visitors from returning ones, it keeps your IP address and browser details in memory for up to 8 hours. It never writes them to its database.
 - Words you type into the search box are counted the same way, as a total per search term. They show us which topics are missing.
+- A click on the download button is counted the same way, as a total per day and version.
 
 **Turn it off:** open any page with `#toggle-goatcounter` at the end of the address. A message confirms that this browser is no longer counted. Your browser stores this choice. Open the same address again to undo it.
 

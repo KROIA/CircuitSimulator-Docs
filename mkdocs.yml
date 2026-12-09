@@ -5,6 +5,7 @@ site_url: https://kroia.github.io/CircuitSimulator-Docs/
 copyright: <a href="/CircuitSimulator-Docs/privacy/">Privacy</a>
 not_in_nav: |
   /privacy*.md
+  /stats.md
 docs_dir: docs
 strict: true
 validation:
@@ -52,6 +53,7 @@ extra_javascript:
   - assets/javascripts/home-fx.js
   - assets/javascripts/header-circuit.js
   - assets/javascripts/feedback.js
+  - assets/javascripts/download-stats.js
 
 hooks:
   - hooks/check_front_matter.py

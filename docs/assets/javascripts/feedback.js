@@ -1,4 +1,5 @@
 // Visitor stats and reader feedback.
+// - Clicks on the download button count as the GoatCounter event "download-setup".
 // - GoatCounter (dashboard: csimdocs.goatcounter.com) counts page views. No cookies; previews on
 //   127.0.0.1 aren't counted. Searches show up there as "search: <words>" or
 //   "search (no results): <words>".
@@ -19,6 +20,13 @@
     if (q.length < 2 || !window.goatcounter?.count) return;
     const none = !document.querySelector(".md-search-result__item");
     goatcounter.count({ path: (none ? "search (no results): " : "search: ") + q, title: "Search", event: true });
+  });
+
+  // A click on the Home page's download button counts as the event "download-setup" (title = version)
+  document.querySelector(".download-button")?.addEventListener("click", e => {
+    if (!window.goatcounter?.count) return;
+    const version = e.currentTarget.querySelector(".download-version")?.textContent.trim() || "";
+    goatcounter.count({ path: "download-setup", title: "Download " + version, event: true });
   });
 
   const article = document.querySelector(".md-content__inner");

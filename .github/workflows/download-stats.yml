@@ -1,0 +1,49 @@
+# Once a day: records the download counts of the Setup files of all releases (stats/snapshot.py)
+# in stats/downloads.csv on the branch "stats" (created on the first run). Only reads numbers from
+# the GitHub API; builds nothing. The hidden page /stats/ draws the graph from that file.
+name: Download stats
+
+on:
+  schedule:
+    - cron: "17 3 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: download-stats
+  cancel-in-progress: false
+
+jobs:
+  snapshot:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.13"
+      - name: Check out the stats branch (or start it)
+        run: |
+          git fetch origin stats || true
+          mkdir -p /tmp/stats-branch
+          if git rev-parse --verify origin/stats >/dev/null 2>&1; then
+            git worktree add /tmp/stats-branch origin/stats
+            cd /tmp/stats-branch && git checkout -B stats
+          else
+            git worktree add --detach /tmp/stats-branch
+            cd /tmp/stats-branch && git checkout --orphan stats && git rm -rf --quiet . && git clean -fdq
+          fi
+      - name: Snapshot
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python stats/snapshot.py /tmp/stats-branch/stats/downloads.csv
+      - name: Commit and push
+        run: |
+          cd /tmp/stats-branch
+          git config user.name "github-actions[bot]"
+          git config user.email "41898237+github-actions[bot]@users.noreply.github.com"
+          git add stats/downloads.csv
+          git diff --cached --quiet && { echo "no change"; exit 0; }
+          git commit -m "Download stats $(date -u +%F)"
+          git push origin stats
