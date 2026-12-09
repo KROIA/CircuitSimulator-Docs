@@ -1,5 +1,5 @@
-"""Draws the top-bar background: the contactor self-hold circuit of banner.csim (repo root), running like the
-app's simulation. Positions, wires and texts are those of banner.csim / banner.png; the drawing shows the strip
+"""Draws the top-bar background: the contactor self-hold circuit of banner.csim (next to this script), running like
+the app's simulation. Positions, wires and texts are those of banner.csim; the drawing shows the strip
 between the feeds (L1 comes in at the top, N leaves at the bottom, both off the edge).
 
   L1 -> S1 (stop, push button NC) -> S2 (start, push button NO) -> Q1 coil (230 V) -> N
