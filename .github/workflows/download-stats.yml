@@ -1,11 +1,13 @@
-# Once a day: records the download counts of the Setup files of all releases (stats/snapshot.py)
+# Once a day, just after midnight local time (Europe/Zurich): records the download counts of the Setup files of all releases (stats/snapshot.py)
 # in stats/downloads.csv on the branch "stats" (created on the first run). Only reads numbers from
 # the GitHub API; builds nothing. The hidden page /stats/ draws the graph from that file.
 name: Download stats
 
 on:
   schedule:
-    - cron: "17 3 * * *"
+    # 22:05 and 23:05 UTC = 00:05 local in summer / winter; the script skips the other one.
+    - cron: "5 22 * * *"
+    - cron: "5 23 * * *"
   workflow_dispatch:
 
 permissions:
@@ -37,7 +39,7 @@ jobs:
       - name: Snapshot
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: python stats/snapshot.py /tmp/stats-branch/stats/downloads.csv
+        run: python stats/snapshot.py /tmp/stats-branch/stats/downloads.csv ${{ github.event_name == 'schedule' && '--nightly' || '' }}
       - name: Commit and push
         run: |
           cd /tmp/stats-branch
