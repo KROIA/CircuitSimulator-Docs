@@ -223,8 +223,8 @@
 .md-header .md-tabs {
   background-color: transparent; /* the header behind it has the same colour */
 }
-/* The self-hold circuit (assets/javascripts/header-circuit.js, drawn by planning/header/make_header.py).
-   It lies over the bar so S0 and S1 can be held with the mouse; everything else lets clicks through.
+/* The two circuits (assets/javascripts/header-circuit.js, drawn by planning/header/make_header.py).
+   They lie over the bar so S1, S2 and S3 can be used with the mouse; everything else lets clicks through.
    Only on wide screens, where the middle of the bar is free. */
 .header-circuit {
   display: none;
@@ -238,8 +238,8 @@
     pointer-events: none;
     opacity: 0.6;
     transition: opacity 0.25s;
-    -webkit-mask-image: linear-gradient(90deg, transparent 15%, #000 30%, #000 70%, transparent 85%);
-    mask-image: linear-gradient(90deg, transparent 15%, #000 30%, #000 70%, transparent 85%);
+    -webkit-mask-image: linear-gradient(90deg, transparent 12%, #000 24%, #000 76%, transparent 88%);
+    mask-image: linear-gradient(90deg, transparent 12%, #000 24%, #000 76%, transparent 88%);
   }
   .header-circuit:has(.hit:hover) {
     opacity: 0.95;
@@ -249,6 +249,7 @@
     left: 50%;
     height: 100%;
     width: auto;
+    max-width: 52%;   /* narrower screens: the drawing shrinks, centred in its box */
     transform: translateX(-50%);
   }
 }
