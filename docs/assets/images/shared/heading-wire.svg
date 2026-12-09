@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="80" height="20" viewBox="0 0 80 20">
+  <!-- One tile of the wire under every h2: a wire with a junction dot; repeats without a jump. -->
+  <path d="M0 10H80" stroke="#3d8bfd" stroke-width="2.5"/>
+  <circle cx="10" cy="10" r="4" fill="#3d8bfd"/>
+  <path d="M10 10V20" stroke="#3d8bfd" stroke-width="2.5"/>
+</svg>

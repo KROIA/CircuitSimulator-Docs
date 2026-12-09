@@ -1,0 +1,177 @@
+site_name: Circuit Simulator
+site_description: User documentation for Circuit Simulator, the simulator for electrical control circuits.
+site_url: https://kroia.github.io/CircuitSimulator-Docs/
+repo_url: https://github.com/KROIA/CircuitSimulator
+repo_name: KROIA/CircuitSimulator
+# Footer link to the privacy page (not in the nav). The German one is set under the de language.
+copyright: <a href="/CircuitSimulator-Docs/privacy/">Privacy</a>
+not_in_nav: |
+  /privacy*.md
+docs_dir: docs
+strict: true
+validation:
+  omitted_files: warn
+  absolute_links: warn
+  unrecognized_links: warn
+  anchors: warn
+
+theme:
+  name: material
+  language: en
+  logo: assets/images/shared/logo.svg
+  favicon: assets/images/shared/logo.svg
+  features:
+    - navigation.tabs
+    - navigation.tabs.sticky
+    - navigation.sections
+    - navigation.indexes
+    - navigation.top
+    - navigation.footer
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+    - toc.follow
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/weather-night
+        name: Switch to dark mode
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/weather-sunny
+        name: Switch to light mode
+
+extra_css:
+  - assets/stylesheets/extra.css
+
+extra_javascript:
+  - assets/javascripts/home-fx.js
+  - assets/javascripts/header-circuit.js
+
+hooks:
+  - hooks/check_front_matter.py
+
+plugins:
+  - search
+  # Fonts (Roboto) come from the site itself instead of Google Fonts, so visitors' IPs don't go to Google.
+  # Only on the build server (GitHub Actions sets CI): on Windows the plugin can't create its symlinks
+  # and warns, which fails the strict build. Local previews still load the font from Google.
+  - privacy:
+      enabled: !ENV [CI, false]
+  - glightbox:
+      zoomable: true
+      skip_classes:
+        - no-zoom
+  # German pages are page.de.md next to page.md; a page without one shows the English text.
+  # Set build: true for de when the first translations exist.
+  - i18n:
+      docs_structure: suffix
+      fallback_to_default: true
+      reconfigure_material: true
+      languages:
+        - locale: en
+          default: true
+          name: English
+          build: true
+        - locale: de
+          name: Deutsch
+          build: false
+          site_description: Benutzerdokumentation für Circuit Simulator, den Simulator für elektrische Steuerungen.
+          copyright: <a href="/CircuitSimulator-Docs/de/privacy/">Datenschutz</a>
+          theme:
+            palette:
+              - media: "(prefers-color-scheme: light)"
+                scheme: default
+                primary: custom
+                accent: custom
+                toggle:
+                  icon: material/weather-night
+                  name: Zum dunklen Modus wechseln
+              - media: "(prefers-color-scheme: dark)"
+                scheme: slate
+                primary: custom
+                accent: custom
+                toggle:
+                  icon: material/weather-sunny
+                  name: Zum hellen Modus wechseln
+          admonition_translations:
+            note: Hinweis
+            tip: Tipp
+            warning: Warnung
+            danger: Gefahr
+          nav_translations:
+            Home: Startseite
+            Getting started: Erste Schritte
+            Tutorials: Anleitungen
+            Simulation: Simulation
+            Logic: Logik
+            Documentation: Dokumentation
+            Automation: Automatisierung
+            Reference: Referenz
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - md_in_html
+  - tables
+  - def_list
+  - footnotes
+  - toc:
+      permalink: true
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.inlinehilite
+  - pymdownx.keys
+  - pymdownx.tabbed:
+      alternate_style: true
+  - pymdownx.emoji:
+      emoji_index: !!python/name:material.extensions.emoji.twemoji
+      emoji_generator: !!python/name:material.extensions.emoji.to_svg
+
+# The page names follow the hints in the app's own docs (CircuitSimulator/docs/user/*.md,
+# "Docs site: Tutorials → ..."). Keep them when you rename or move a page.
+nav:
+  - Home: index.md
+  - Getting started:
+      - getting-started/index.md
+      - getting-started/first-circuit.md
+      - getting-started/examples-and-saving.md
+      - getting-started/updates.md
+  - Tutorials:
+      - tutorials/index.md
+      - tutorials/drawing.md
+      - tutorials/blocks.md
+      - Simulation:
+          - tutorials/running-a-simulation.md
+          - tutorials/scope-and-timing-diagram.md
+          - tutorials/ac-measurement.md
+          - tutorials/protection-devices.md
+      - Logic:
+          - tutorials/logic-circuits.md
+          - tutorials/connecting-logic.md
+          - tutorials/iec-function-blocks.md
+      - Documentation:
+          - tutorials/documenting-a-project.md
+          - tutorials/drawing-your-own-parts.md
+      - Automation:
+          - tutorials/automation-with-scripts.md
+          - tutorials/test-scripts.md
+          - tutorials/grading-student-solutions.md
+  - Reference:
+      - reference/index.md
+      - reference/standard-parts.md
+      - reference/logic-parts.md
+      - reference/signals-and-measurements.md
+      - reference/commands.md
+      - reference/shortcuts.md
+      - reference/script-api.md
+      - reference/command-line.md
+      - reference/glossary.md
