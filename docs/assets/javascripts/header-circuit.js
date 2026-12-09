@@ -24,6 +24,8 @@
       q1 = !pressed.stop && (pressed.start || q1);
       const state = `${+pressed.stop}${+pressed.start}${+q1}`;
       svg.querySelectorAll("[data-state]").forEach(g => g.classList.toggle("on", g.dataset.state === state));
+      // A layer that is shown again restarts its CSS pulse; pin every pulse to one clock so all L1 wires share the phase.
+      svg.getAnimations({ subtree: true }).forEach(a => { a.startTime = 0; });
     };
 
     // Demo: [seconds into the loop, button, pressed]
