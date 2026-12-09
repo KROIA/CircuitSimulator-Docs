@@ -1,8 +1,6 @@
 site_name: Circuit Simulator
 site_description: User documentation for Circuit Simulator, the simulator for electrical control circuits.
 site_url: https://kroia.github.io/CircuitSimulator-Docs/
-repo_url: https://github.com/KROIA/CircuitSimulator
-repo_name: KROIA/CircuitSimulator
 # Footer link to the privacy page (not in the nav). The German one is set under the de language.
 copyright: <a href="/CircuitSimulator-Docs/privacy/">Privacy</a>
 not_in_nav: |
