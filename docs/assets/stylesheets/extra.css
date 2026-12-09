@@ -16,6 +16,17 @@
 .md-typeset .download-buttons .md-button {
   margin: 0.2rem;
 }
+/* Download button: the version on a second, smaller line */
+.md-typeset .download-buttons .download-button {
+  vertical-align: middle;
+  line-height: 1.3;
+}
+.md-typeset .download-buttons .download-version {
+  display: block;
+  font-size: 0.7em;
+  font-weight: normal;
+  opacity: 0.85;
+}
 /* Buy Me a Coffee banner as tall as the buttons */
 .md-typeset .download-buttons .coffee-banner {
   height: 2.5rem;

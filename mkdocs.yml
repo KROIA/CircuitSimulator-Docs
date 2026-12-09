@@ -55,6 +55,7 @@ extra_javascript:
 
 hooks:
   - hooks/check_front_matter.py
+  - hooks/latest_release.py
 
 plugins:
   - search

@@ -12,8 +12,7 @@ Draw a schematic, press Space and your circuit comes alive. Push the start butto
 
 <div class="download-buttons" markdown>
 
-[:material-download: Download for Windows](https://github.com/KROIA/CircuitSimulator/releases/latest){ .md-button .md-button--primary }
-[:simple-github: Source on GitHub](https://github.com/KROIA/CircuitSimulator){ .md-button }
+[:material-download: Download for Windows<small class="download-version">@@LATEST_VERSION@@</small>](@@DOWNLOAD_URL@@){ .md-button .md-button--primary .download-button }
 [![Buy Me a Coffee](assets/images/shared/buy-me-a-coffee.png){ .coffee-banner .no-zoom }](https://buymeacoffee.com/alexkrieg)
 
 </div>
