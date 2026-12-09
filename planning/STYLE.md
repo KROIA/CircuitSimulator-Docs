@@ -190,8 +190,8 @@ Don't use `!!! example`, `!!! question` or collapsible boxes (`???`) unless the 
 - **Link to a section** with its anchor: `[Pause When](running-a-simulation.md#pause-when)`. The anchor is the heading in lower case, spaces as `-`, punctuation dropped.
 - Link text says where the link goes. Never "click here" or "this page".
 - Each page ends with a **Related pages** list of 2-4 links, each with a few words on why.
-- External links (GitHub releases, the source code) only on the Home and Installing pages. The Buy Me a Coffee banner is on the Home page only. The Privacy page links GitHub's privacy statement.
-- The Privacy page (`privacy.md`) is not in the nav: the footer links it (`copyright` in `mkdocs.yml`). When the site starts sending data to a new service (a script, a font, an embed, visitor statistics, a feedback form), add it there.
+- External links (GitHub releases, the source code) only on the Home and Installing pages. The Buy Me a Coffee banner is on the Home page only. The Privacy page links the privacy policies of GitHub, GoatCounter and Tally.
+- The Privacy page (`privacy.md`) is not in the nav: the footer links it (`copyright` in `mkdocs.yml`). When the site starts sending data to a new service (a script, a font, an embed, visitor statistics, a feedback form), add it there. Visitor statistics (GoatCounter) and the feedback form (Tally) come from `assets/javascripts/feedback.js`.
 
 ## 9. Front matter
 
