@@ -1,0 +1,1737 @@
+{
+    "files": [
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 900,
+            "kind": "png",
+            "scene": "home-hero",
+            "theme": "light",
+            "width": 1600
+        },
+        {
+            "durationMs": 21416,
+            "frames": 235,
+            "height": 720,
+            "kind": "gif",
+            "scene": "home-demo",
+            "theme": "light",
+            "width": 1280
+        },
+        {
+            "durationMs": 13916,
+            "frames": 150,
+            "height": 720,
+            "kind": "gif",
+            "scene": "home-logic",
+            "theme": "light",
+            "width": 1280
+        },
+        {
+            "durationMs": 13333,
+            "frames": 99,
+            "height": 800,
+            "kind": "gif",
+            "scene": "home-ai",
+            "theme": "light",
+            "width": 1280
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 800,
+            "kind": "png",
+            "scene": "home-documentation",
+            "theme": "light",
+            "width": 1280
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 800,
+            "kind": "png",
+            "scene": "main-window",
+            "theme": "light",
+            "width": 1280
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 140,
+            "kind": "png",
+            "scene": "ribbon-home",
+            "theme": "light",
+            "width": 1280
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 632,
+            "kind": "png",
+            "scene": "component-browser",
+            "theme": "light",
+            "width": 300
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 632,
+            "kind": "png",
+            "scene": "properties-panel",
+            "theme": "light",
+            "width": 420
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 800,
+            "kind": "png",
+            "scene": "file-open-example",
+            "theme": "light",
+            "width": 1280
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 166,
+            "kind": "png",
+            "scene": "symbol-editor-new-part",
+            "theme": "light",
+            "width": 238
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 989,
+            "kind": "png",
+            "scene": "symbol-editor",
+            "theme": "light",
+            "width": 1280
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 989,
+            "kind": "png",
+            "scene": "symbol-editor-rules",
+            "theme": "light",
+            "width": 1280
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 632,
+            "kind": "png",
+            "scene": "libraries-component-browser",
+            "theme": "light",
+            "width": 300
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 320,
+            "kind": "png",
+            "scene": "libraries-update",
+            "theme": "light",
+            "width": 560
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 600,
+            "kind": "png",
+            "scene": "keyboard-settings-shortcuts",
+            "theme": "light",
+            "width": 900
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 800,
+            "kind": "png",
+            "scene": "scripts-macro",
+            "theme": "light",
+            "width": 1280
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 460,
+            "kind": "png",
+            "scene": "scripts-api",
+            "theme": "light",
+            "width": 1280
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 330,
+            "kind": "png",
+            "scene": "tests-panel",
+            "theme": "light",
+            "width": 1280
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 600,
+            "kind": "png",
+            "scene": "settings-scripts",
+            "theme": "light",
+            "width": 900
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 140,
+            "kind": "png",
+            "scene": "ribbon-tools-automation",
+            "theme": "light",
+            "width": 1280
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 800,
+            "kind": "png",
+            "scene": "command-palette",
+            "theme": "light",
+            "width": 1280
+        },
+        {
+            "durationMs": 12333,
+            "frames": 121,
+            "height": 730,
+            "kind": "gif",
+            "scene": "symbol",
+            "theme": "light",
+            "width": 800
+        },
+        {
+            "durationMs": 8250,
+            "frames": 42,
+            "height": 564,
+            "kind": "gif",
+            "scene": "nav-pan-zoom",
+            "theme": "light",
+            "width": 1180
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 800,
+            "kind": "png",
+            "scene": "nav-sheet-tabs",
+            "theme": "light",
+            "width": 1280
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 600,
+            "kind": "png",
+            "scene": "settings-appearance",
+            "theme": "light",
+            "width": 900
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 800,
+            "kind": "png",
+            "scene": "project-new",
+            "theme": "light",
+            "width": 1280
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 800,
+            "kind": "png",
+            "scene": "library-manage",
+            "theme": "light",
+            "width": 1280
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 800,
+            "kind": "png",
+            "scene": "page-frame-editor",
+            "theme": "light",
+            "width": 1280
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 800,
+            "kind": "png",
+            "scene": "page-frame-fields",
+            "theme": "light",
+            "width": 1280
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 832,
+            "kind": "png",
+            "scene": "blueprints-browser",
+            "theme": "light",
+            "width": 450
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 800,
+            "kind": "png",
+            "scene": "blueprint-save",
+            "theme": "light",
+            "width": 1280
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 800,
+            "kind": "png",
+            "scene": "grid-lines",
+            "theme": "light",
+            "width": 1280
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 900,
+            "kind": "png",
+            "scene": "ai-dock",
+            "theme": "light",
+            "width": 1600
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 900,
+            "kind": "png",
+            "scene": "ai-edit-bar",
+            "theme": "light",
+            "width": 1600
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 900,
+            "kind": "png",
+            "scene": "ai-sim-strip",
+            "theme": "light",
+            "width": 1600
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 752,
+            "kind": "png",
+            "scene": "settings-ai",
+            "theme": "light",
+            "width": 871
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 140,
+            "kind": "png",
+            "scene": "simulation-ribbon",
+            "theme": "light",
+            "width": 1280
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 800,
+            "kind": "png",
+            "scene": "simulation-flow",
+            "theme": "light",
+            "width": 1280
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 800,
+            "kind": "png",
+            "scene": "simulation-probe",
+            "theme": "light",
+            "width": 1280
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 800,
+            "kind": "png",
+            "scene": "simulation-scope",
+            "theme": "light",
+            "width": 1280
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 800,
+            "kind": "png",
+            "scene": "simulation-tunable",
+            "theme": "light",
+            "width": 1302
+        },
+        {
+            "durationMs": 12916,
+            "frames": 133,
+            "height": 760,
+            "kind": "gif",
+            "scene": "simulate",
+            "theme": "light",
+            "width": 1180
+        },
+        {
+            "durationMs": 11583,
+            "frames": 122,
+            "height": 760,
+            "kind": "gif",
+            "scene": "scope",
+            "theme": "light",
+            "width": 1180
+        },
+        {
+            "durationMs": 18000,
+            "frames": 166,
+            "height": 760,
+            "kind": "gif",
+            "scene": "simulation-controls",
+            "theme": "light",
+            "width": 1180
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 800,
+            "kind": "png",
+            "scene": "first-circuit-placed",
+            "theme": "light",
+            "width": 1280
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 800,
+            "kind": "png",
+            "scene": "first-circuit-wired",
+            "theme": "light",
+            "width": 1280
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 800,
+            "kind": "png",
+            "scene": "bind-tool",
+            "theme": "light",
+            "width": 1280
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 800,
+            "kind": "png",
+            "scene": "first-circuit-running",
+            "theme": "light",
+            "width": 1280
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 800,
+            "kind": "png",
+            "scene": "stardelta-star",
+            "theme": "light",
+            "width": 1280
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 800,
+            "kind": "png",
+            "scene": "stardelta-delta",
+            "theme": "light",
+            "width": 1280
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 800,
+            "kind": "png",
+            "scene": "stardelta-protection-scope",
+            "theme": "light",
+            "width": 1280
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 800,
+            "kind": "png",
+            "scene": "phasors",
+            "theme": "light",
+            "width": 1280
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 800,
+            "kind": "png",
+            "scene": "protection-trip",
+            "theme": "light",
+            "width": 1521
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 800,
+            "kind": "png",
+            "scene": "ac-measurement",
+            "theme": "light",
+            "width": 1280
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 800,
+            "kind": "png",
+            "scene": "doc-sheet-frame",
+            "theme": "light",
+            "width": 1280
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 800,
+            "kind": "png",
+            "scene": "doc-contact-mirror",
+            "theme": "light",
+            "width": 1280
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 800,
+            "kind": "png",
+            "scene": "doc-sheet-properties",
+            "theme": "light",
+            "width": 1280
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 632,
+            "kind": "png",
+            "scene": "doc-device-properties",
+            "theme": "light",
+            "width": 420
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 357,
+            "kind": "png",
+            "scene": "doc-renumber",
+            "theme": "light",
+            "width": 433
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 800,
+            "kind": "png",
+            "scene": "doc-labels",
+            "theme": "light",
+            "width": 1280
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 800,
+            "kind": "png",
+            "scene": "doc-move-label",
+            "theme": "light",
+            "width": 1280
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 800,
+            "kind": "png",
+            "scene": "doc-net-highlight",
+            "theme": "light",
+            "width": 1280
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 221,
+            "kind": "png",
+            "scene": "export-dialog",
+            "theme": "light",
+            "width": 475
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 166,
+            "kind": "png",
+            "scene": "export-reports-dialog",
+            "theme": "light",
+            "width": 560
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 1134,
+            "kind": "png",
+            "scene": "pdf-bom-page",
+            "theme": "light",
+            "width": 1604
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 800,
+            "kind": "png",
+            "scene": "blocks-nested-example",
+            "theme": "light",
+            "width": 1280
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 800,
+            "kind": "png",
+            "scene": "blocks-breadcrumb",
+            "theme": "light",
+            "width": 1280
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 800,
+            "kind": "png",
+            "scene": "blocks-create-from-selection",
+            "theme": "light",
+            "width": 1280
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 520,
+            "kind": "png",
+            "scene": "blocks-parameters",
+            "theme": "light",
+            "width": 900
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 900,
+            "kind": "png",
+            "scene": "blocks-split-view",
+            "theme": "light",
+            "width": 1600
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 800,
+            "kind": "png",
+            "scene": "parts-pushbutton-contacts",
+            "theme": "light",
+            "width": 1280
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 800,
+            "kind": "png",
+            "scene": "parts-linked-contacts",
+            "theme": "light",
+            "width": 1280
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 800,
+            "kind": "png",
+            "scene": "parts-lamp-colours",
+            "theme": "light",
+            "width": 1280
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 800,
+            "kind": "png",
+            "scene": "parts-new-parts",
+            "theme": "light",
+            "width": 1280
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 800,
+            "kind": "png",
+            "scene": "parts-protection",
+            "theme": "light",
+            "width": 1280
+        },
+        {
+            "durationMs": 12166,
+            "frames": 107,
+            "height": 592,
+            "kind": "gif",
+            "scene": "place",
+            "theme": "light",
+            "width": 940
+        },
+        {
+            "durationMs": 11750,
+            "frames": 99,
+            "height": 488,
+            "kind": "gif",
+            "scene": "wire",
+            "theme": "light",
+            "width": 714
+        },
+        {
+            "durationMs": 14416,
+            "frames": 109,
+            "height": 498,
+            "kind": "gif",
+            "scene": "bind",
+            "theme": "light",
+            "width": 556
+        },
+        {
+            "durationMs": 11333,
+            "frames": 119,
+            "height": 660,
+            "kind": "gif",
+            "scene": "stardelta",
+            "theme": "light",
+            "width": 718
+        },
+        {
+            "durationMs": 15666,
+            "frames": 117,
+            "height": 592,
+            "kind": "gif",
+            "scene": "blocks",
+            "theme": "light",
+            "width": 1180
+        },
+        {
+            "durationMs": 10500,
+            "frames": 70,
+            "height": 452,
+            "kind": "gif",
+            "scene": "labels",
+            "theme": "light",
+            "width": 794
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 800,
+            "kind": "png",
+            "scene": "subpart-chain",
+            "theme": "light",
+            "width": 1280
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 800,
+            "kind": "png",
+            "scene": "subparts-properties",
+            "theme": "light",
+            "width": 1280
+        },
+        {
+            "durationMs": 5166,
+            "frames": 38,
+            "height": 564,
+            "kind": "gif",
+            "scene": "destruction",
+            "theme": "light",
+            "width": 1180
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 732,
+            "kind": "png",
+            "scene": "logic-component-browser",
+            "theme": "light",
+            "width": 300
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 732,
+            "kind": "png",
+            "scene": "logic-function-blocks",
+            "theme": "light",
+            "width": 300
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 800,
+            "kind": "png",
+            "scene": "logic-and-gate",
+            "theme": "light",
+            "width": 1280
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 800,
+            "kind": "png",
+            "scene": "logic-clock-scope",
+            "theme": "light",
+            "width": 1280
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 800,
+            "kind": "png",
+            "scene": "logic-numeric-displays",
+            "theme": "light",
+            "width": 1280
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 604,
+            "kind": "png",
+            "scene": "logic-value-badge",
+            "theme": "light",
+            "width": 974
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 800,
+            "kind": "png",
+            "scene": "logic-x-z",
+            "theme": "light",
+            "width": 1280
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 800,
+            "kind": "png",
+            "scene": "logic-dark-legend",
+            "theme": "light",
+            "width": 1280
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 900,
+            "kind": "png",
+            "scene": "logic-traffic-scope",
+            "theme": "light",
+            "width": 1280
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 800,
+            "kind": "png",
+            "scene": "logic-bridges",
+            "theme": "light",
+            "width": 1280
+        },
+        {
+            "durationMs": 9083,
+            "frames": 92,
+            "height": 760,
+            "kind": "gif",
+            "scene": "logic",
+            "theme": "light",
+            "width": 1180
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 900,
+            "kind": "png",
+            "scene": "home-hero",
+            "theme": "dark",
+            "width": 1600
+        },
+        {
+            "durationMs": 21416,
+            "frames": 235,
+            "height": 720,
+            "kind": "gif",
+            "scene": "home-demo",
+            "theme": "dark",
+            "width": 1280
+        },
+        {
+            "durationMs": 13916,
+            "frames": 150,
+            "height": 720,
+            "kind": "gif",
+            "scene": "home-logic",
+            "theme": "dark",
+            "width": 1280
+        },
+        {
+            "durationMs": 13333,
+            "frames": 99,
+            "height": 800,
+            "kind": "gif",
+            "scene": "home-ai",
+            "theme": "dark",
+            "width": 1280
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 800,
+            "kind": "png",
+            "scene": "home-documentation",
+            "theme": "dark",
+            "width": 1280
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 800,
+            "kind": "png",
+            "scene": "main-window",
+            "theme": "dark",
+            "width": 1280
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 140,
+            "kind": "png",
+            "scene": "ribbon-home",
+            "theme": "dark",
+            "width": 1280
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 632,
+            "kind": "png",
+            "scene": "component-browser",
+            "theme": "dark",
+            "width": 300
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 632,
+            "kind": "png",
+            "scene": "properties-panel",
+            "theme": "dark",
+            "width": 420
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 800,
+            "kind": "png",
+            "scene": "file-open-example",
+            "theme": "dark",
+            "width": 1280
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 166,
+            "kind": "png",
+            "scene": "symbol-editor-new-part",
+            "theme": "dark",
+            "width": 238
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 989,
+            "kind": "png",
+            "scene": "symbol-editor",
+            "theme": "dark",
+            "width": 1280
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 989,
+            "kind": "png",
+            "scene": "symbol-editor-rules",
+            "theme": "dark",
+            "width": 1280
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 632,
+            "kind": "png",
+            "scene": "libraries-component-browser",
+            "theme": "dark",
+            "width": 300
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 320,
+            "kind": "png",
+            "scene": "libraries-update",
+            "theme": "dark",
+            "width": 560
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 600,
+            "kind": "png",
+            "scene": "keyboard-settings-shortcuts",
+            "theme": "dark",
+            "width": 900
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 800,
+            "kind": "png",
+            "scene": "scripts-macro",
+            "theme": "dark",
+            "width": 1280
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 460,
+            "kind": "png",
+            "scene": "scripts-api",
+            "theme": "dark",
+            "width": 1280
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 330,
+            "kind": "png",
+            "scene": "tests-panel",
+            "theme": "dark",
+            "width": 1280
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 600,
+            "kind": "png",
+            "scene": "settings-scripts",
+            "theme": "dark",
+            "width": 900
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 140,
+            "kind": "png",
+            "scene": "ribbon-tools-automation",
+            "theme": "dark",
+            "width": 1280
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 800,
+            "kind": "png",
+            "scene": "command-palette",
+            "theme": "dark",
+            "width": 1280
+        },
+        {
+            "durationMs": 12333,
+            "frames": 121,
+            "height": 730,
+            "kind": "gif",
+            "scene": "symbol",
+            "theme": "dark",
+            "width": 800
+        },
+        {
+            "durationMs": 8250,
+            "frames": 42,
+            "height": 564,
+            "kind": "gif",
+            "scene": "nav-pan-zoom",
+            "theme": "dark",
+            "width": 1180
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 800,
+            "kind": "png",
+            "scene": "nav-sheet-tabs",
+            "theme": "dark",
+            "width": 1280
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 600,
+            "kind": "png",
+            "scene": "settings-appearance",
+            "theme": "dark",
+            "width": 900
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 800,
+            "kind": "png",
+            "scene": "project-new",
+            "theme": "dark",
+            "width": 1280
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 800,
+            "kind": "png",
+            "scene": "library-manage",
+            "theme": "dark",
+            "width": 1280
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 800,
+            "kind": "png",
+            "scene": "page-frame-editor",
+            "theme": "dark",
+            "width": 1280
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 800,
+            "kind": "png",
+            "scene": "page-frame-fields",
+            "theme": "dark",
+            "width": 1280
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 832,
+            "kind": "png",
+            "scene": "blueprints-browser",
+            "theme": "dark",
+            "width": 450
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 800,
+            "kind": "png",
+            "scene": "blueprint-save",
+            "theme": "dark",
+            "width": 1280
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 800,
+            "kind": "png",
+            "scene": "grid-lines",
+            "theme": "dark",
+            "width": 1280
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 900,
+            "kind": "png",
+            "scene": "ai-dock",
+            "theme": "dark",
+            "width": 1600
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 900,
+            "kind": "png",
+            "scene": "ai-edit-bar",
+            "theme": "dark",
+            "width": 1600
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 900,
+            "kind": "png",
+            "scene": "ai-sim-strip",
+            "theme": "dark",
+            "width": 1600
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 752,
+            "kind": "png",
+            "scene": "settings-ai",
+            "theme": "dark",
+            "width": 871
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 140,
+            "kind": "png",
+            "scene": "simulation-ribbon",
+            "theme": "dark",
+            "width": 1280
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 800,
+            "kind": "png",
+            "scene": "simulation-flow",
+            "theme": "dark",
+            "width": 1280
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 800,
+            "kind": "png",
+            "scene": "simulation-probe",
+            "theme": "dark",
+            "width": 1280
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 800,
+            "kind": "png",
+            "scene": "simulation-scope",
+            "theme": "dark",
+            "width": 1280
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 800,
+            "kind": "png",
+            "scene": "simulation-tunable",
+            "theme": "dark",
+            "width": 1302
+        },
+        {
+            "durationMs": 12916,
+            "frames": 133,
+            "height": 760,
+            "kind": "gif",
+            "scene": "simulate",
+            "theme": "dark",
+            "width": 1180
+        },
+        {
+            "durationMs": 11583,
+            "frames": 122,
+            "height": 760,
+            "kind": "gif",
+            "scene": "scope",
+            "theme": "dark",
+            "width": 1180
+        },
+        {
+            "durationMs": 18000,
+            "frames": 166,
+            "height": 760,
+            "kind": "gif",
+            "scene": "simulation-controls",
+            "theme": "dark",
+            "width": 1180
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 800,
+            "kind": "png",
+            "scene": "first-circuit-placed",
+            "theme": "dark",
+            "width": 1280
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 800,
+            "kind": "png",
+            "scene": "first-circuit-wired",
+            "theme": "dark",
+            "width": 1280
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 800,
+            "kind": "png",
+            "scene": "bind-tool",
+            "theme": "dark",
+            "width": 1280
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 800,
+            "kind": "png",
+            "scene": "first-circuit-running",
+            "theme": "dark",
+            "width": 1280
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 800,
+            "kind": "png",
+            "scene": "stardelta-star",
+            "theme": "dark",
+            "width": 1280
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 800,
+            "kind": "png",
+            "scene": "stardelta-delta",
+            "theme": "dark",
+            "width": 1280
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 800,
+            "kind": "png",
+            "scene": "stardelta-protection-scope",
+            "theme": "dark",
+            "width": 1280
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 800,
+            "kind": "png",
+            "scene": "phasors",
+            "theme": "dark",
+            "width": 1280
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 800,
+            "kind": "png",
+            "scene": "protection-trip",
+            "theme": "dark",
+            "width": 1521
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 800,
+            "kind": "png",
+            "scene": "ac-measurement",
+            "theme": "dark",
+            "width": 1280
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 800,
+            "kind": "png",
+            "scene": "doc-sheet-frame",
+            "theme": "dark",
+            "width": 1280
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 800,
+            "kind": "png",
+            "scene": "doc-contact-mirror",
+            "theme": "dark",
+            "width": 1280
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 800,
+            "kind": "png",
+            "scene": "doc-sheet-properties",
+            "theme": "dark",
+            "width": 1280
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 632,
+            "kind": "png",
+            "scene": "doc-device-properties",
+            "theme": "dark",
+            "width": 420
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 357,
+            "kind": "png",
+            "scene": "doc-renumber",
+            "theme": "dark",
+            "width": 433
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 800,
+            "kind": "png",
+            "scene": "doc-labels",
+            "theme": "dark",
+            "width": 1280
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 800,
+            "kind": "png",
+            "scene": "doc-move-label",
+            "theme": "dark",
+            "width": 1280
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 800,
+            "kind": "png",
+            "scene": "doc-net-highlight",
+            "theme": "dark",
+            "width": 1280
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 221,
+            "kind": "png",
+            "scene": "export-dialog",
+            "theme": "dark",
+            "width": 475
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 166,
+            "kind": "png",
+            "scene": "export-reports-dialog",
+            "theme": "dark",
+            "width": 560
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 1134,
+            "kind": "png",
+            "scene": "pdf-bom-page",
+            "theme": "dark",
+            "width": 1604
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 800,
+            "kind": "png",
+            "scene": "blocks-nested-example",
+            "theme": "dark",
+            "width": 1280
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 800,
+            "kind": "png",
+            "scene": "blocks-breadcrumb",
+            "theme": "dark",
+            "width": 1280
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 800,
+            "kind": "png",
+            "scene": "blocks-create-from-selection",
+            "theme": "dark",
+            "width": 1280
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 520,
+            "kind": "png",
+            "scene": "blocks-parameters",
+            "theme": "dark",
+            "width": 900
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 900,
+            "kind": "png",
+            "scene": "blocks-split-view",
+            "theme": "dark",
+            "width": 1600
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 800,
+            "kind": "png",
+            "scene": "parts-pushbutton-contacts",
+            "theme": "dark",
+            "width": 1280
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 800,
+            "kind": "png",
+            "scene": "parts-linked-contacts",
+            "theme": "dark",
+            "width": 1280
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 800,
+            "kind": "png",
+            "scene": "parts-lamp-colours",
+            "theme": "dark",
+            "width": 1280
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 800,
+            "kind": "png",
+            "scene": "parts-new-parts",
+            "theme": "dark",
+            "width": 1280
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 800,
+            "kind": "png",
+            "scene": "parts-protection",
+            "theme": "dark",
+            "width": 1280
+        },
+        {
+            "durationMs": 12166,
+            "frames": 108,
+            "height": 592,
+            "kind": "gif",
+            "scene": "place",
+            "theme": "dark",
+            "width": 940
+        },
+        {
+            "durationMs": 11750,
+            "frames": 99,
+            "height": 488,
+            "kind": "gif",
+            "scene": "wire",
+            "theme": "dark",
+            "width": 714
+        },
+        {
+            "durationMs": 14416,
+            "frames": 109,
+            "height": 498,
+            "kind": "gif",
+            "scene": "bind",
+            "theme": "dark",
+            "width": 556
+        },
+        {
+            "durationMs": 11333,
+            "frames": 119,
+            "height": 660,
+            "kind": "gif",
+            "scene": "stardelta",
+            "theme": "dark",
+            "width": 718
+        },
+        {
+            "durationMs": 15666,
+            "frames": 117,
+            "height": 592,
+            "kind": "gif",
+            "scene": "blocks",
+            "theme": "dark",
+            "width": 1180
+        },
+        {
+            "durationMs": 10500,
+            "frames": 70,
+            "height": 452,
+            "kind": "gif",
+            "scene": "labels",
+            "theme": "dark",
+            "width": 794
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 800,
+            "kind": "png",
+            "scene": "subpart-chain",
+            "theme": "dark",
+            "width": 1280
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 800,
+            "kind": "png",
+            "scene": "subparts-properties",
+            "theme": "dark",
+            "width": 1280
+        },
+        {
+            "durationMs": 5166,
+            "frames": 38,
+            "height": 564,
+            "kind": "gif",
+            "scene": "destruction",
+            "theme": "dark",
+            "width": 1180
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 732,
+            "kind": "png",
+            "scene": "logic-component-browser",
+            "theme": "dark",
+            "width": 300
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 732,
+            "kind": "png",
+            "scene": "logic-function-blocks",
+            "theme": "dark",
+            "width": 300
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 800,
+            "kind": "png",
+            "scene": "logic-and-gate",
+            "theme": "dark",
+            "width": 1280
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 800,
+            "kind": "png",
+            "scene": "logic-clock-scope",
+            "theme": "dark",
+            "width": 1280
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 800,
+            "kind": "png",
+            "scene": "logic-numeric-displays",
+            "theme": "dark",
+            "width": 1280
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 604,
+            "kind": "png",
+            "scene": "logic-value-badge",
+            "theme": "dark",
+            "width": 974
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 800,
+            "kind": "png",
+            "scene": "logic-x-z",
+            "theme": "dark",
+            "width": 1280
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 800,
+            "kind": "png",
+            "scene": "logic-dark-legend",
+            "theme": "dark",
+            "width": 1280
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 900,
+            "kind": "png",
+            "scene": "logic-traffic-scope",
+            "theme": "dark",
+            "width": 1280
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 800,
+            "kind": "png",
+            "scene": "logic-bridges",
+            "theme": "dark",
+            "width": 1280
+        },
+        {
+            "durationMs": 9083,
+            "frames": 92,
+            "height": 760,
+            "kind": "gif",
+            "scene": "logic",
+            "theme": "dark",
+            "width": 1180
+        }
+    ],
+    "generator": "DocMediaGenerator",
+    "language": "de",
+    "skipped": [
+    ],
+    "version": "0.8.0"
+}
