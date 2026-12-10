@@ -1,0 +1,52 @@
+---
+title: "Funktionen"
+description: "Die Funktionspakete von Circuit Simulator: was kostenlos ist, was eine Lizenz braucht und was in späteren Versionen kommt."
+---
+
+# Funktionen
+
+Circuit Simulator besteht aus Funktionspaketen. Elektrische Schaltungen und digitale Logik sind für alle kostenlos. Der KI-Assistent ist eine lizenzierte Funktion; die Lizenz kostet zurzeit nichts. Weitere Domänen folgen in späteren Versionen.
+
+| Funktion | Status | Preis |
+|---|---|---|
+| [:material-flash: Elektrik](electric.md) (inkl. mechanische Bauteile) | Verfügbar, kostenlos | Kostenlos |
+| [:material-gate-and: Logik](logic.md) | Verfügbar, kostenlos | Kostenlos |
+| [:material-robot-outline: KI-Assistent](ai.md) | Verfügbar, braucht eine Lizenz | Zurzeit kostenlos |
+| :material-weather-windy: Pneumatik | [Geplant für 0.10](../roadmap.md) | – |
+| :material-water-pump: Hydraulik | [Geplant für 0.11](../roadmap.md) | – |
+| :material-chip: Elektronik | [Geplant für 0.13](../roadmap.md) | – |
+
+<div class="grid cards" markdown>
+
+-   :material-flash:{ .lg .middle } **[Elektrik](electric.md)**
+
+    ---
+
+    Steuerungen an Wechsel- und Gleichspannung: Schütze, Motoren, Zeitrelais, Schutzgeräte und Messen.
+
+-   :material-gate-and:{ .lg .middle } **[Logik](logic.md)**
+
+    ---
+
+    Gatter, Flipflops, Zähler, Zeitglieder und Funktionsbausteine nach IEC 61131-3.
+
+-   :material-robot-outline:{ .lg .middle } **[KI-Assistent](ai.md)**
+
+    ---
+
+    Fragen Sie zum Projekt oder lassen Sie den Assistenten eine Schaltung bauen. Sie entscheiden, was bleibt.
+
+</div>
+
+## So erhalten Sie eine Lizenz
+
+Kostenlose Funktionen brauchen nichts: App installieren und loslegen.
+
+Für eine lizenzierte Funktion wie den KI-Assistenten:
+
+1. Öffnen Sie in Circuit Simulator **Einstellungen › Lizenz**.
+2. Klicken Sie auf **Lizenz anfordern**. Ein Assistent fragt nach der Lizenzart (online oder offline), den Funktionen, Ihrem Namen und der Anzahl PCs.
+3. Der Assistent erstellt einen E-Mail-Text. Senden Sie ihn wie angegeben. Circuit Simulator selbst sendet nichts.
+4. Sie erhalten einen Produktschlüssel oder eine Lizenzdatei. Geben Sie ihn unter **Einstellungen › Lizenz** ein und klicken Sie auf **Aktivieren**. Die Funktionen sind sofort eingeschaltet.
+
+Dasselbe Fenster erscheint beim ersten Start, wenn keine Lizenz vorhanden ist. Sie können jederzeit später eine Lizenz hinzufügen.

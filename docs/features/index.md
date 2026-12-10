@@ -1,0 +1,52 @@
+---
+title: "Features"
+description: "The feature packages of Circuit Simulator: what is free, what needs a licence, and what comes in later versions."
+---
+
+# Features
+
+Circuit Simulator is built from feature packages. Electrical circuits and digital logic are free for everyone. The AI assistant is a licensed feature, and for now its licence costs nothing. More domains follow in later versions.
+
+| Feature | Status | Price |
+|---|---|---|
+| [:material-flash: Electric](electric.md) (incl. mechanical parts) | Available, free | Free |
+| [:material-gate-and: Logic](logic.md) | Available, free | Free |
+| [:material-robot-outline: AI assistant](ai.md) | Available, needs a licence | Free for now |
+| :material-weather-windy: Pneumatics | [Planned for 0.10](../roadmap.md) | – |
+| :material-water-pump: Hydraulics | [Planned for 0.11](../roadmap.md) | – |
+| :material-chip: Electronics | [Planned for 0.13](../roadmap.md) | – |
+
+<div class="grid cards" markdown>
+
+-   :material-flash:{ .lg .middle } **[Electric](electric.md)**
+
+    ---
+
+    Control circuits on AC and DC: contactors, motors, timers, protection and measurement.
+
+-   :material-gate-and:{ .lg .middle } **[Logic](logic.md)**
+
+    ---
+
+    Gates, flip-flops, counters, timers and IEC 61131-3 function blocks.
+
+-   :material-robot-outline:{ .lg .middle } **[AI assistant](ai.md)**
+
+    ---
+
+    Ask about your project or let the assistant build a circuit. You decide what stays.
+
+</div>
+
+## How to get a licence
+
+Free features need nothing: install the app and start.
+
+For a licensed feature such as the AI assistant:
+
+1. In Circuit Simulator, open **Settings › License** (German UI: *Einstellungen › Lizenz*).
+2. Click **Request a License...** (German UI: *Lizenz anfordern*). A wizard asks for the licence type (online or offline), the features, your name and the number of PCs.
+3. The wizard writes an email text for you. Send it as it says. Circuit Simulator itself sends nothing.
+4. You get a product key or a licence file. Enter it under **Settings › License** and click **Activate**. The features turn on at once.
+
+The same window opens at the first start when no licence is present. You can add a licence at any time later.

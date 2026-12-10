@@ -112,6 +112,7 @@ plugins:
             danger: Gefahr
           nav_translations:
             Home: Startseite
+            Features: Funktionen
             Getting started: Erste Schritte
             Using the app: Arbeiten mit der App
             Drawing: Zeichnen
@@ -153,6 +154,11 @@ markdown_extensions:
 # keep them in step when you rename or move a page (planning/DOMAINS.md).
 nav:
   - Home: index.md
+  - Features:
+      - features/index.md
+      - features/electric.md
+      - features/logic.md
+      - features/ai.md
   - Getting started:
       - getting-started/index.md
       - getting-started/first-circuit.md
