@@ -1,0 +1,98 @@
+# Media list: screenshots and animations
+
+Every picture of the app on this site is generated. Nothing is taken by hand. The generator is
+`DocMediaGenerator.exe`, built from `examples/DocMediaGenerator` in the app repo. It plays each **scene** below in a
+fresh main window, once in the light and once in the dark theme. It writes:
+
+```text
+<out>\light\<scene>.png | <scene>.gif
+<out>\dark\<scene>.png  | <scene>.gif
+<out>\manifest.json
+```
+
+`tools\make_doc_media.bat <this repo>` (app repo) runs it and copies the files to `docs/assets/media/light/` and
+`docs/assets/media/dark/`. Pages always link the **light** file. The build hook `hooks/themed_media.py` adds the dark
+twin and lets the theme toggle switch between them (see STYLE.md §7).
+
+Rules for every scene:
+
+- English UI, no personal names, a fixed window size (1280 × 800 unless listed), device pixel ratio 1.
+- Same content in both themes. Only the theme changes.
+- Animations: 10–12 frames per second, a mouse pointer with a click ripple, and a key caption for each key press.
+  The simulation runs on its own clock, one frame's time per frame. The animation loops forever and holds the last
+  frame for 1.5 s. Aim for 4 MB or less: crop to the region that matters.
+- File names are kebab-case. A scene keeps its name once a page uses it.
+
+## Home page
+
+| Scene | Kind | Size | Shows |
+|---|---|---|---|
+| `home-hero` | png | 1600 × 900 | The star-delta example while it runs. The motor turns in delta, wires are coloured by potential and current flow is on. Legend visible, no dialogs. |
+| `home-demo` | gif | 1280 × 720 crop | About 12 s, from an empty sheet. Place S1 (NO pushbutton), K1 (contactor) and H1 (lamp) from the component browser. Wire them, then press Space. Click S1 so K1 pulls in and H1 lights. Release S1. |
+| `home-logic` | gif | 1280 × 720 crop | The traffic-light logic example running, with the scope showing the three outputs. |
+| `home-ai` | gif | 1280 × 800 | The AI dock replaying a recorded conversation (no live model): "Build a self-holding contactor circuit". The AI edit preview appears and is accepted, then the circuit runs. |
+| `home-documentation` | png | 1280 × 800 | A multi-page project page on A4 with the page frame, title block, contact mirror and cross-references. |
+
+## Using the app
+
+| Scene | Kind | Shows |
+|---|---|---|
+| `main-window` | png | Main window with an example open, all default docks. (ported) |
+| `ribbon-home` | png | Ribbon, Home tab. (ported) |
+| `nav-pan-zoom` | gif | Wheel zoom on a part, drag empty space to pan, then **Fit**. |
+| `nav-sheet-tabs` | png | Several sheets in tabs, the navigator/project tree with sheets and block definitions. |
+| `command-palette` | png | Command palette with a search typed. (ported) |
+| `keyboard-settings-shortcuts` | png | Settings → keyboard shortcuts. (ported, file name of the old suite) |
+| `settings-appearance` | png | Settings → Appearance with the theme choice and the grid style. |
+| `project-new` | png | The new-project / new-sheet flow with a blueprint (page frame) choice. |
+| `file-open-example` | png | Opening an example. (ported) |
+| `component-browser` | png | Component browser. (ported) |
+| `properties-panel` | png | Properties panel. (ported) |
+| `libraries-component-browser`, `libraries-update` | png | Libraries. (ported) |
+| `library-manage` | png | Creating or importing a library and moving a part into it. |
+| `symbol-editor`, `symbol-editor-new-part`, `symbol-editor-rules` | png | Symbol editor. (ported) |
+| `symbol` | gif | Drawing a new part in the symbol editor. (ported animation) |
+| `page-frame-editor` | png | Designing a page frame: frame, zones and title block fields in the blueprint/frame editor. |
+| `page-frame-fields` | png | The title block fields filled from the project properties. |
+| `blueprints-browser` | png | Component browser, Blueprints group open: Supply 3/N/PE, Control 24 V DC, one own blueprint. |
+| `blueprint-save` | png | The Save as Blueprint dialog with name, description, category and icon preview. |
+| `grid-lines` | png | A sheet with the grid style Lines. |
+| `ai-dock` | png | The AI dock with a replayed conversation, provider and mode visible. |
+| `ai-edit-bar` | png | The AI edit bar above a sheet with the preview overlay (added parts in green), latch example. |
+| `ai-sim-strip` | png | The AI edit bar with the AI simulation strip over the latch example. |
+| `settings-ai` | png | Settings → AI, provider tab (no keys visible). |
+| `scripts-panel`, `scripts-api`, `scripts-macro`, `tests-panel`, `settings-scripts`, `ribbon-tools-automation` | png | Scripts. (ported) |
+
+## Simulation (all domains)
+
+| Scene | Kind | Shows |
+|---|---|---|
+| `simulation-ribbon`, `simulation-flow`, `simulation-probe`, `simulation-tunable`, `simulation-scope` | png | (ported) |
+| `simulate`, `scope` | gif | (ported animations) |
+| `simulation-controls` | gif | Start, Pause, Single Step, Speed 0.25×, Run Until. |
+
+## Electrical circuits
+
+| Scene | Kind | Shows |
+|---|---|---|
+| `first-circuit-placed`, `first-circuit-wired`, `first-circuit-running`, `bind-tool` | png | (ported) |
+| `place`, `wire`, `bind`, `stardelta`, `blocks`, `labels` | gif | (ported animations) |
+| `stardelta-star`, `stardelta-delta`, `stardelta-protection-scope`, `phasors`, `protection-trip`, `ac-measurement` | png | (ported) |
+| `parts-pushbutton-contacts`, `parts-linked-contacts`, `parts-lamp-colours`, `parts-new-parts`, `parts-protection` | png | (ported) |
+| `subpart-chain` | png | Placing an overload relay: F2 placed, its 95-96 hanging at the mouse, status bar *Esc skips, right click ends*. |
+| `subparts-properties` | png | Properties of an overload relay with the Subparts section (one placed with Go to, one not placed with Place). |
+| `destruction` | gif | A 24 V lamp on 230 V: it overheats and is destroyed, then the reset. |
+| `blocks-nested-example`, `blocks-breadcrumb`, `blocks-create-from-selection`, `blocks-parameters`, `blocks-split-view` | png | (ported) |
+| `doc-sheet-frame`, `doc-contact-mirror`, `doc-sheet-properties`, `doc-device-properties`, `doc-renumber`, `doc-labels`, `doc-move-label`, `doc-net-highlight`, `export-dialog`, `export-reports-dialog`, `pdf-bom-page` | png | (ported) |
+
+## Digital logic
+
+| Scene | Kind | Shows |
+|---|---|---|
+| `logic-component-browser`, `logic-and-gate`, `logic-clock-scope`, `logic-numeric-displays`, `logic-x-z`, `logic-value-badge`, `logic-dark-legend`, `logic-traffic-scope`, `logic-bridges`, `logic-function-blocks` | png | (ported; the file names the old suite wrote) |
+| `logic` | gif | (ported animation) |
+
+## Future domains
+
+Pneumatics (0.10.0), hydraulics (0.11.0), PLC (0.12.0) and electronics (0.13.0) get their scenes when their
+milestone is planned. Until then the roadmap page uses no screenshots.

@@ -58,6 +58,7 @@ extra_javascript:
 hooks:
   - hooks/check_front_matter.py
   - hooks/latest_release.py
+  - hooks/themed_media.py
 
 plugins:
   - search
@@ -110,11 +111,16 @@ plugins:
           nav_translations:
             Home: Startseite
             Getting started: Erste Schritte
-            Tutorials: Anleitungen
+            Using the app: Arbeiten mit der App
+            Drawing: Zeichnen
+            Projects and pages: Projekte und Seiten
+            Libraries and parts: Bibliotheken und Bauteile
             Simulation: Simulation
-            Logic: Logik
-            Documentation: Dokumentation
+            AI assistant: KI-Assistent
             Automation: Automatisierung
+            Electrical circuits: Elektrische Schaltungen
+            Digital logic: Digitale Logik
+            Roadmap: Roadmap
             Reference: Referenz
 
 markdown_extensions:
@@ -138,42 +144,69 @@ markdown_extensions:
       emoji_index: !!python/name:material.extensions.emoji.twemoji
       emoji_generator: !!python/name:material.extensions.emoji.to_svg
 
-# The page names follow the hints in the app's own docs (CircuitSimulator/docs/user/*.md,
-# "Docs site: Tutorials → ..."). Keep them when you rename or move a page.
+# Domains (Electrical circuits, Digital logic, later Pneumatics, Hydraulics, Electronics) each get
+# their own tab with the same layout: overview (index.md), tutorials, then the parts reference.
+# What every domain shares (drawing, projects, libraries, simulation, AI, scripts) is in "Using the app".
+# The app's own docs (CircuitSimulator/docs/user/*.md, lines "Docs site: ...") name these titles;
+# keep them in step when you rename or move a page (planning/DOMAINS.md).
 nav:
   - Home: index.md
   - Getting started:
       - getting-started/index.md
       - getting-started/first-circuit.md
+      - getting-started/tour.md
       - getting-started/examples-and-saving.md
       - getting-started/updates.md
-  - Tutorials:
-      - tutorials/index.md
-      - tutorials/drawing.md
-      - tutorials/blocks.md
+  - Using the app:
+      - app/index.md
+      - app/navigation.md
+      - Drawing:
+          - app/drawing.md
+          - app/blocks.md
+          - app/blueprints.md
+      - Projects and pages:
+          - app/projects.md
+          - app/documenting-a-project.md
+          - app/page-frames.md
+      - Libraries and parts:
+          - app/libraries.md
+          - app/custom-parts.md
       - Simulation:
-          - tutorials/running-a-simulation.md
-          - tutorials/scope-and-timing-diagram.md
-          - tutorials/ac-measurement.md
-          - tutorials/protection-devices.md
-      - Logic:
-          - tutorials/logic-circuits.md
-          - tutorials/connecting-logic.md
-          - tutorials/iec-function-blocks.md
-      - Documentation:
-          - tutorials/documenting-a-project.md
-          - tutorials/drawing-your-own-parts.md
+          - app/running-a-simulation.md
+          - app/scope-and-timing-diagram.md
+      - AI assistant:
+          - app/ai-assistant.md
       - Automation:
-          - tutorials/automation-with-scripts.md
-          - tutorials/test-scripts.md
-          - tutorials/grading-student-solutions.md
+          - app/automation-with-scripts.md
+          - app/test-scripts.md
+          - app/grading-student-solutions.md
+      - app/settings.md
+      - app/bug-reports.md
+  - Electrical circuits:
+      - electrical/index.md
+      - electrical/control-circuits.md
+      - electrical/star-delta.md
+      - electrical/protection-devices.md
+      - electrical/ac-measurement.md
+      - electrical/damage.md
+      - electrical/parts.md
+      - electrical/subparts.md
+  - Digital logic:
+      - logic/index.md
+      - logic/logic-circuits.md
+      - logic/signals-and-values.md
+      - logic/connecting-logic.md
+      - logic/iec-function-blocks.md
+      - logic/parts.md
   - Reference:
       - reference/index.md
-      - reference/standard-parts.md
-      - reference/logic-parts.md
-      - reference/signals-and-measurements.md
       - reference/commands.md
       - reference/shortcuts.md
+      - reference/signals-and-measurements.md
       - reference/script-api.md
       - reference/command-line.md
+      - reference/ai-tools.md
+      - reference/edit-connect.md
+      - reference/netlist-format.md
       - reference/glossary.md
+  - Roadmap: roadmap.md

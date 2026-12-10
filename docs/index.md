@@ -1,52 +1,186 @@
 ---
 title: "Circuit Simulator"
-description: "Draw an electrical control circuit, then switch it on and operate it live: what Circuit Simulator does and where to start."
+description: "Draw an electrical control circuit or a logic circuit, then switch it on and operate it live: what Circuit Simulator does and where to start."
 hide:
   - navigation
   - toc
 ---
 
+<div class="hero" markdown>
+
 # Circuit Simulator
 
-Draw a schematic, press Space and your circuit comes alive. Push the start button and the contactor pulls in, the motor runs and the lamp lights up. Wire it wrong and the fuse tells you. No sparks, no smoke, no ruined components.
+<p class="hero-tagline">Draw it. Switch it on. Watch it work.</p>
+
+Draw a schematic, press ++space++ and your circuit comes alive. Push the start button and the contactor pulls in, the motor runs and the lamp lights up. Wire it wrong and the fuse tells you. No sparks, no smoke, no ruined components.
+
+<div class="domain-chips" markdown>
+[:material-flash: Electrical circuits](electrical/index.md){ .domain-chip }
+[:material-gate-and: Digital logic](logic/index.md){ .domain-chip }
+[:material-weather-windy: Pneumatics](roadmap.md){ .domain-chip .is-planned title="Planned for 0.10" }
+[:material-water-pump: Hydraulics](roadmap.md){ .domain-chip .is-planned title="Planned for 0.11" }
+[:material-chip: Electronics](roadmap.md){ .domain-chip .is-planned title="Planned for 0.13" }
+</div>
 
 <div class="download-buttons" markdown>
 
 [:material-download: Download for Windows<small class="download-version">@@LATEST_VERSION@@</small>](@@DOWNLOAD_URL@@){ .md-button .md-button--primary .download-button }
+[:material-rocket-launch: Get started](getting-started/index.md){ .md-button }
 [![Buy Me a Coffee](assets/images/shared/buy-me-a-coffee.png){ .coffee-banner .no-zoom }](https://buymeacoffee.com/alexkrieg)
 
 </div>
 
+</div>
+
 <figure markdown="span">
-  ![A control circuit in Circuit Simulator while it runs: energised wires in colour, a lamp lit and a contactor pulled in](assets/images/placeholder.svg){ .hero width="800" }
-  <figcaption>Image missing: screenshots/home-hero.png</figcaption>
+  ![A star-delta starter in Circuit Simulator while it runs: the wires coloured by potential, current flowing, the motor turning](assets/media/light/home-hero.png){ .hero width="800" }
 </figure>
 
-<div class="grid cards" markdown>
+## See it in action
 
--   :material-pencil-ruler:{ .lg .middle } **Draw**
+=== ":material-pencil-ruler: Draw"
 
-    ---
+    <figure markdown="span">
+      ![From an empty sheet: a push button, a contactor and a lamp are placed and wired, the simulation starts and pressing the button lights the lamp](assets/media/light/home-demo.gif){ width="800" }
+    </figure>
 
-    - [Wires](tutorials/drawing.md) that follow your parts.
-    - [Blocks](tutorials/blocks.md) with ports, parameters and buses.
-    - [Your own parts](tutorials/drawing-your-own-parts.md) in the symbol editor.
+    Pick a part, drop it, drag a wire. Wires follow when you move a part, and the bind tool connects pins in one click. [Learn to draw :octicons-arrow-right-24:](app/drawing.md)
 
--   :material-play-circle:{ .lg .middle } **Simulate**
+=== ":material-play-circle-outline: Simulate"
 
-    ---
+    <figure markdown="span">
+      ![A star-delta starter switches from star to delta while it runs](assets/media/light/stardelta.gif){ width="800" }
+    </figure>
 
-    - [Operate the circuit live](tutorials/running-a-simulation.md), pause it, step through it.
-    - [Scope and timing diagram](tutorials/scope-and-timing-diagram.md), [AC power and phasors](tutorials/ac-measurement.md).
-    - [Logic circuits](tutorials/logic-circuits.md) and [IEC function blocks](tutorials/iec-function-blocks.md).
+    Operate buttons and switches with the mouse while the circuit runs. Pause it, step through it, record a timing diagram. [Run a simulation :octicons-arrow-right-24:](app/running-a-simulation.md)
 
--   :material-file-document-multiple:{ .lg .middle } **Document and test**
+=== ":material-gate-and: Digital logic"
 
-    ---
+    <figure markdown="span">
+      ![The traffic-light logic example running, with its three outputs drawn in the scope](assets/media/light/home-logic.gif){ width="800" }
+    </figure>
 
-    - [Sheets, title blocks, BOM and wire list](tutorials/documenting-a-project.md).
-    - [Test scripts](tutorials/test-scripts.md) that check a circuit by themselves.
-    - [Grade student solutions](tutorials/grading-student-solutions.md) on the command line.
+    Gates, timers, counters and IEC function blocks on the same sheet as your control circuit. [Explore digital logic :octicons-arrow-right-24:](logic/index.md)
+
+=== ":material-robot-outline: AI assistant"
+
+    <figure markdown="span">
+      ![The AI assistant builds a self-holding contactor circuit from a prompt; the change is previewed, accepted and the circuit runs](assets/media/light/home-ai.gif){ width="800" }
+    </figure>
+
+    Ask about your project or let the assistant build a circuit. You see every change first and decide whether it stays. It is off by default, and local models work too. [Meet the assistant :octicons-arrow-right-24:](app/ai-assistant.md)
+
+=== ":material-file-document-multiple-outline: Document"
+
+    <figure markdown="span">
+      ![A project page on A4 with the page frame, the title block, a contact mirror and cross-references](assets/media/light/home-documentation.png){ width="800" }
+    </figure>
+
+    Page frames, title blocks, device tags, cross-references, a parts list and a wire list, printed to PDF. [Document a project :octicons-arrow-right-24:](app/documenting-a-project.md)
+
+## Built for learning and for real work
+
+<div class="feature-row" markdown>
+<div class="feature-text" markdown>
+
+### Operate it live
+
+Click a push button and hold it. Watch the contactor pull in and its contacts change. Wire colours show each potential, moving dots show the current. Probe any wire for its voltage and current.
+
+[Running a simulation :octicons-arrow-right-24:](app/running-a-simulation.md)
+
+</div>
+<figure class="feature-media" markdown="span">
+  ![A running control circuit: energised wires in colour, current flow dots, a lamp lit](assets/media/light/simulation-flow.png){ width="600" }
+</figure>
+</div>
+
+<div class="feature-row feature-row--flip" markdown>
+<div class="feature-text" markdown>
+
+### Things break, like in real life
+
+Fuses blow, breakers and overload relays trip, an RCD sees the fault current. Put a 24 V lamp on 230 V and it burns out. Find the fault, fix it, reset.
+
+[Protection devices :octicons-arrow-right-24:](electrical/protection-devices.md) · [Overload and damage :octicons-arrow-right-24:](electrical/damage.md)
+
+</div>
+<figure class="feature-media" markdown="span">
+  ![A running circuit in which a protection device has tripped](assets/media/light/protection-trip.png){ width="600" }
+</figure>
+</div>
+
+<div class="feature-row" markdown>
+<div class="feature-text" markdown>
+
+### Make it your own
+
+Draw new parts in the symbol editor, with pins and animation rules, and simulate them right away. Design your own page frame and title block. Save a piece of a schematic as a blueprint and reuse it.
+
+[Creating custom components :octicons-arrow-right-24:](app/custom-parts.md) · [Custom page frames :octicons-arrow-right-24:](app/page-frames.md)
+
+</div>
+<figure class="feature-media" markdown="span">
+  ![The symbol editor with a part being drawn: its shapes, pins and animation rules](assets/media/light/symbol-editor.png){ width="600" }
+</figure>
+</div>
+
+<div class="feature-row feature-row--flip" markdown>
+<div class="feature-text" markdown>
+
+### Test and grade automatically
+
+Write a test script that presses the buttons and checks the lamps. Run it in the app or on the command line, and grade a whole class of student solutions in one go.
+
+[Test scripts :octicons-arrow-right-24:](app/test-scripts.md) · [Grading :octicons-arrow-right-24:](app/grading-student-solutions.md)
+
+</div>
+<figure class="feature-media" markdown="span">
+  ![The Tests panel with the results of a test script](assets/media/light/tests-panel.png){ width="600" }
+</figure>
+</div>
+
+## One simulator, many domains
+
+Each domain has its own parts and its own section in this documentation. Everything else, from drawing to scripts, works the same in all of them.
+
+<div class="grid" markdown>
+
+<div class="card domain-card" markdown>
+:material-flash:{ .lg } **[Electrical circuits](electrical/index.md)** <span class="status-badge">Available</span>
+
+AC and DC control circuits: contactors, motors, timers, protection and measurement.
+</div>
+
+<div class="card domain-card" markdown>
+:material-gate-and:{ .lg } **[Digital logic](logic/index.md)** <span class="status-badge">Available</span>
+
+Gates, flip-flops, counters, timers and IEC 61131-3 function blocks.
+</div>
+
+<div class="card domain-card is-planned" markdown>
+:material-weather-windy:{ .lg } **[Pneumatics](roadmap.md)** <span class="status-badge">Planned · 0.10</span>
+
+ISO 1219 valves and cylinders, displacement-step diagrams, electro-pneumatics.
+</div>
+
+<div class="card domain-card is-planned" markdown>
+:material-water-pump:{ .lg } **[Hydraulics](roadmap.md)** <span class="status-badge">Planned · 0.11</span>
+
+Pumps, valves, cylinders and motors on the same engine as pneumatics.
+</div>
+
+<div class="card domain-card is-planned" markdown>
+:material-cog-transfer-outline:{ .lg } **[PLC](roadmap.md)** <span class="status-badge">Planned · 0.12</span>
+
+PLC blocks with inputs and outputs, GRAFCET sequences.
+</div>
+
+<div class="card domain-card is-planned" markdown>
+:material-chip:{ .lg } **[Electronics](roadmap.md)** <span class="status-badge">Planned · 0.13</span>
+
+Semiconductors and analogue circuits with transient analysis.
+</div>
 
 </div>
 
@@ -62,22 +196,22 @@ Draw a schematic, press Space and your circuit comes alive. Push the start butto
 
     [:octicons-arrow-right-24: Getting started](getting-started/index.md)
 
--   :material-school:{ .lg .middle } **I want to learn a feature**
+-   :material-school:{ .lg .middle } **I want to learn the app**
 
     ---
 
-    Step-by-step guides, from wires to test scripts.
+    Navigation, projects, libraries, custom parts, simulation, AI and scripts.
 
-    [:octicons-arrow-right-24: Tutorials](tutorials/index.md)
+    [:octicons-arrow-right-24: Using the app](app/index.md)
 
 -   :material-book-open-variant:{ .lg .middle } **I need to look something up**
 
     ---
 
-    Parts, signals, commands, shortcuts and the script API.
+    Commands, shortcuts, signals, the script API and the AI tools.
 
     [:octicons-arrow-right-24: Reference](reference/index.md)
 
 </div>
 
-**Requirements:** Windows 10 or 11, 64-bit. Circuit Simulator is free software under the MIT licence.
+<p class="hero-meta">Windows 10 or 11, 64-bit · Free software under the MIT licence · English and German</p>

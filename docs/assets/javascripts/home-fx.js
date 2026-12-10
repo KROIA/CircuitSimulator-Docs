@@ -3,19 +3,21 @@
 // Runs only on the page with the hero picture, and not at all when the visitor asks for
 // reduced motion. Without this script the page simply shows everything at once.
 (function () {
-  const hero = document.querySelector("img.hero");
-  if (!hero || matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+  // Two hero pictures when a dark twin exists (hooks/themed_media.py); only the one of the theme shows.
+  const heroes = [...document.querySelectorAll("img.hero")];
+  if (!heroes.length || matchMedia("(prefers-reduced-motion: reduce)").matches) return;
   document.body.classList.add("home-fx");
 
   // Parallax: the picture is drawn 12% larger and moves inside its frame while it is on screen
-  const frame = hero.parentElement;
   let queued = false;
   const parallax = () => {
     queued = false;
-    const r = frame.getBoundingClientRect();
-    if (r.bottom < 0 || r.top > innerHeight) return;
-    const p = (innerHeight - r.top) / (innerHeight + r.height);   // 0 entering, 1 leaving
-    hero.style.setProperty("--hero-shift", ((p - 0.5) * r.height * 0.1).toFixed(1) + "px");
+    heroes.forEach(hero => {
+      const r = hero.parentElement.getBoundingClientRect();
+      if (r.height === 0 || r.bottom < 0 || r.top > innerHeight) return;   // hidden theme or off screen
+      const p = (innerHeight - r.top) / (innerHeight + r.height);   // 0 entering, 1 leaving
+      hero.style.setProperty("--hero-shift", ((p - 0.5) * r.height * 0.1).toFixed(1) + "px");
+    });
   };
   addEventListener("scroll", () => {
     if (!queued) { queued = true; requestAnimationFrame(parallax); }
@@ -45,7 +47,7 @@
   const seen = new IntersectionObserver(entries => entries.forEach(en => {
     if (en.isIntersecting) { en.target.classList.add("is-visible"); seen.unobserve(en.target); }
   }), { threshold: 0.15 });
-  const blocks = [...document.querySelectorAll(".md-content__inner > :not(h1):not(.grid)")];
+  const blocks = [...document.querySelectorAll(".md-content__inner > :not(h1):not(.grid):not(.hero)")];
   [...blocks, ...cards].forEach(el => {
     if (el.getBoundingClientRect().top < innerHeight) return;
     if (el.matches("li")) el.style.setProperty("--delay", [...el.parentElement.children].indexOf(el) * 0.1 + "s");

@@ -342,3 +342,188 @@
     display: none;
   }
 }
+
+/* Light and dark pictures (hooks/themed_media.py): Material hides the <img> of the other theme;
+   the zoom link around it (glightbox) has to go too, or it leaves an empty box. */
+[data-md-color-scheme="default"] .md-typeset a:has(> img[src$="#only-dark"]),
+[data-md-color-scheme="slate"] .md-typeset a:has(> img[src$="#only-light"]) {
+  display: none;
+}
+
+/* ---------- Home page ---------- */
+.md-typeset .hero {
+  text-align: center;
+  max-width: 46rem;
+  margin: 1.5rem auto 1rem;
+}
+.md-typeset .hero h1 {
+  margin-bottom: 0.2rem;
+  font-weight: 700;
+  font-size: 2.6rem;
+  letter-spacing: -0.01em;
+  color: var(--md-default-fg-color);
+}
+.md-typeset .hero-tagline {
+  margin: 0 0 1rem;
+  font-size: 1.25rem;
+  font-weight: 500;
+  color: var(--cs-blue);
+}
+.md-typeset .hero-meta {
+  text-align: center;
+  font-size: 0.7rem;
+  color: var(--md-default-fg-color--light);
+  margin-top: 2.5rem;
+}
+
+/* Domain chips under the tagline: square, like a terminal marker; planned ones dashed */
+.md-typeset .domain-chips {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.4rem;
+  margin: 1rem 0 1.2rem;
+}
+.md-typeset .domain-chips p {
+  display: contents;
+}
+.md-typeset a.domain-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3em;
+  padding: 0.2em 0.7em;
+  font-size: 0.72rem;
+  border: 1.5px solid var(--cs-edge);
+  color: var(--md-default-fg-color);
+  background: var(--cs-panel);
+}
+.md-typeset a.domain-chip:hover {
+  border-color: var(--md-accent-fg-color);
+  color: var(--md-accent-fg-color);
+}
+.md-typeset a.domain-chip.is-planned {
+  border-style: dashed;
+  opacity: 0.7;
+}
+
+/* Feature rows: text and picture side by side, every second row mirrored; stacked on small screens */
+.md-typeset .feature-row {
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+  gap: 2rem;
+  align-items: center;
+  margin: 2.5rem 0;
+}
+.md-typeset .feature-row--flip {
+  grid-template-columns: minmax(0, 3fr) minmax(0, 2fr);
+}
+.md-typeset .feature-row--flip > .feature-text {
+  order: 2;
+}
+.md-typeset .feature-row h3 {
+  margin-top: 0;
+  font-size: 1.1rem;
+  font-weight: 700;
+}
+.md-typeset .feature-row .feature-media {
+  margin: 0;
+}
+@media screen and (max-width: 60em) {
+  .md-typeset .feature-row,
+  .md-typeset .feature-row--flip {
+    grid-template-columns: 1fr;
+  }
+  .md-typeset .feature-row--flip > .feature-text {
+    order: 0;
+  }
+}
+
+/* Content tabs on the home page: the GIFs centred, the text under them */
+.md-typeset .tabbed-set {
+  margin-top: 1rem;
+}
+.md-typeset .tabbed-labels > label {
+  font-size: 0.75rem;
+}
+
+/* Domain cards: a status badge; planned domains dashed and a bit faded */
+.md-typeset .domain-card .status-badge {
+  display: inline-block;
+  margin-left: 0.4em;
+  padding: 0 0.5em;
+  font-size: 0.62rem;
+  font-weight: 700;
+  line-height: 1.6;
+  vertical-align: 0.15em;
+  color: #fff;
+  background: var(--cs-on);
+}
+.md-typeset .domain-card.is-planned {
+  border-style: dashed;
+  border-top-style: solid;
+  border-top-color: var(--md-default-fg-color--lighter);
+}
+.md-typeset .domain-card.is-planned .status-badge {
+  background: var(--md-default-fg-color--light);
+}
+.md-typeset .domain-card.is-planned > :not(p:first-child) {
+  opacity: 0.8;
+}
+
+/* Roadmap: a vertical wire with a junction per release; done = energised green, next = blue */
+.md-typeset .roadmap {
+  position: relative;
+  margin: 1.5rem 0;
+  padding-left: 1.8rem;
+  border-left: 3px solid var(--md-default-fg-color--lighter);
+}
+.md-typeset .roadmap-step {
+  position: relative;
+  margin-bottom: 1.4rem;
+}
+.md-typeset .roadmap-step::before {
+  content: "";
+  position: absolute;
+  left: calc(-1.8rem - 8px);
+  top: 0.3rem;
+  width: 13px;
+  height: 13px;
+  border-radius: 50%;
+  background: var(--md-default-bg-color);
+  border: 3px solid var(--md-default-fg-color--lighter);
+}
+.md-typeset .roadmap-step.is-done::before {
+  background: var(--cs-on);
+  border-color: var(--cs-on);
+}
+.md-typeset .roadmap-step.is-next::before {
+  background: var(--cs-blue);
+  border-color: var(--cs-blue);
+}
+.md-typeset .roadmap-step p {
+  margin: 0.2em 0;
+}
+.md-typeset .roadmap-version {
+  display: inline-block;
+  font-size: 0.68rem;
+  font-weight: 700;
+  padding: 0 0.5em;
+  border: 1.5px solid var(--cs-edge);
+  margin-bottom: 0.2em;
+}
+
+/* Secondary buttons readable in both themes (Material colours them navy, which vanishes on slate) */
+.md-typeset .md-button:not(.md-button--primary) {
+  color: var(--md-default-fg-color);
+}
+/* Big pictures on the home page stay a comfortable size on wide screens */
+.md-typeset .tabbed-block figure,
+.md-typeset figure:has(> a > img.hero),
+.md-typeset figure:has(> img.hero) {
+  max-width: 60rem;
+  margin-left: auto;
+  margin-right: auto;
+}
+.md-typeset .tabbed-block > p {
+  text-align: center;
+}
