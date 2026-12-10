@@ -5,8 +5,6 @@ description: "Aux contacts of overload relays, motor protection switches, RCDs a
 
 # Subparts (aux contacts of protection devices)
 
-*Add this to the parts reference (Reference → Standard parts → Protection), or link it from there.*
-
 Since version 0.8.0 the protection devices have their auxiliary contacts as **subparts** (German *Unterbauteile*): separate aux contact parts that belong to the device. A subpart has the device's tag, gets its terminal numbers by itself and switches in the same simulation step as the device.
 
 ![The placement chain: the overload relay's 95-96 at the mouse](../assets/media/light/subpart-chain.png)

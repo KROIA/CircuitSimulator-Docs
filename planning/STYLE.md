@@ -206,14 +206,57 @@ description: "One sentence."    # shown in search results and link previews
 - Optional: `hide: [toc]` on short pages, `hide: [navigation]` on the home page.
 - Optional: `tags: ["Fuse", "Breaker"]` = search keywords for words a reader types but the page doesn't use often. Use them sparingly: only on the page that answers the word.
 
-## 10. Translations
+## 10. Translations and German
 
-- English first. The app ships English and German, so German follows later.
-- English pages are `page.md`. A German page is `page.de.md` in the same folder (mkdocs-static-i18n, suffix layout). Images are shared. Never restructure folders for translation.
-- `de` has `build: false` in `mkdocs.yml` until the first translations exist; then set it to `true`.
-- Missing German pages fall back to English automatically. Nav titles are translated under the `de` language's `nav_translations`.
-- German GUI names come from `core/translations/CircuitSimulator_de.ts`.
-- Write English with translation in mind: short sentences, no idioms, no puns, GUI names in bold so the translator can swap them.
+### 10.1 Mechanics
+
+- English first, German second. The language switch in the header (next to the light/dark toggle) comes from mkdocs-static-i18n; English is the default, German lives under `/de/`.
+- English pages are `page.md`. A German page is `page.de.md` in the same folder (suffix layout). Never restructure folders for translation. A page without a German version shows the English text.
+- Front matter, headings, alt texts, captions, link texts and admonition titles are all translated. File names, anchors in links to other pages, code, script code, command lines, device tags, signal names and file paths are not.
+- Pictures: link the English light file as always (§7). On a German page `hooks/themed_media.py` takes `assets/media/de/light|dark/<name>` (the app with its German UI) when it exists.
+- Nav titles: under `nav_translations` of the `de` language in `mkdocs.yml`. Strings in `assets/javascripts/*.js` read `document.documentElement.lang`.
+- When an English page changes, change its German page in the same commit, or mark the German page's outdated section with `!!! info "Noch nicht aktualisiert"`.
+
+### 10.2 Write German, don't translate English
+
+A German page must read as if a German technical writer had written it from scratch. Translate the meaning of each paragraph, not each word or sentence. Typical machine-translation faults and what to do instead:
+
+| Don't (translated English) | Do (German) |
+|---|---|
+| Keep the English sentence order: *„Klicken Sie auf Start, um die Simulation zu starten.“* for every step | Vary as German does; put the goal first when it reads better: *„Die Simulation starten Sie mit **Start**.“* |
+| One English sentence = one German sentence, even when it gets clumsy | Merge or split sentences freely. German joins related steps with *und*, *dann*, *dabei*. |
+| Nominal style: *„Die Durchführung der Simulation erfolgt durch Drücken der Leertaste.“* | Verbs: *„Mit der Leertaste starten Sie die Simulation.“* |
+| *„Dies erlaubt Ihnen, …“*, *„Dies macht es möglich …“* | *„So können Sie …“*, *„Damit …“* |
+| *„Stellen Sie sicher, dass …“* for every "make sure" | *„Achten Sie darauf, dass …“*, or just say the condition: *„Die Leitung muss am Anschluss enden.“* |
+| *„Es gibt“* + English list rhythm, *„einfach“* / *„nur“* everywhere | Plain statements. Drop filler words. |
+| *„Sie werden sehen, dass …“* (future for everything) | Present tense: *„Die Lampe leuchtet.“* |
+| *„macht Sinn“*, *„in 2026“*, *„einmal mehr“*, *„am Ende des Tages“* | *„ist sinnvoll“*, *„2026“*, *„wieder“*, *„letztlich“* |
+| Possessives copied from English: *„Ihre Schaltung“, „Ihr Projekt“* in every sentence | Use the article where German does: *„die Schaltung“, „das Projekt“*. Keep *Ihr* only where ownership matters. |
+| Passive chains: *„Die Datei wird gespeichert und wird dann geöffnet.“* | Active with the app as subject: *„Circuit Simulator speichert die Datei und öffnet sie.“* |
+| English punctuation: comma before *„und“*, title case in headings | German rules: no comma before *und* in lists; headings in sentence case (*„Eine Simulation starten“*). |
+
+Read every German page aloud once before you commit it. If a sentence sounds like a manual translated by a machine, rewrite it.
+
+### 10.3 Address, tone and form
+
+- **„Sie“**, like the app's German UI. Imperatives with *Sie*: *„Klicken Sie …“*, in numbered steps also the short infinitive form is fine when a whole list uses it consistently (*„Bauteil auswählen.“*). Pick one form per page.
+- Short sentences, but German short: about 15–20 words. No *Man*-sentences.
+- Headings: verb phrases as infinitives (*„Eine Simulation starten“*, *„Eigene Bauteile erstellen“*), or nouns (*„Schutzgeräte“*).
+
+### 10.4 Words: German or English?
+
+1. **GUI names exactly as the German app shows them**, from `core/translations/CircuitSimulator_de.ts` in the app repo, in bold: **Bauteilbrowser**, **Eigenschaften**, **Oszilloskop**, **Ausführen bis**, **Anhalten bei**, **Einzelschritt**, **Befehlspalette**, **Vorlagen**, **Meldungen**, **Schaltung prüfen**, **Fehlerbericht erstellen**, **KI-Einstellungen**, **Übernehmen** / **Verwerfen**. Never invent a German GUI name, never use the English one on a German page.
+2. **Fixed terms of the app** (same as the `.ts`): Hauptebene (root), Betriebsmittelkennzeichen (BMK), Querverweis, Kontaktspiegel, Schriftfeld, Rahmen, Unterbrechungspunkt, Potenzial, Netzname, Stückliste, Verbindungsliste, Symboleditor, Blattformat, Blöcke, Darstellung, Anschluss (pin), Leitung (wire), Bauteil (part), Vorlage (blueprint), Skript, KI-Assistent.
+3. **Electrical trade terms as a German electrician says them:** Schütz, Hilfsschütz, Selbsthaltung, Verriegelung, Öffner, Schließer, Wechsler, Spule, Taster, Schalter, Leuchtmelder, Motorschutzschalter, Leitungsschutzschalter, FI-Schutzschalter (RCD), Überlastrelais, Sicherung, Stern-Dreieck-Anlauf, Hauptstromkreis, Steuerstromkreis, Schaltplan, Klemme. Logic: Gatter, Flipflop, Zähler, Zeitglied, Flanke, Funktionsbaustein, SPS.
+4. **English words that German readers use as they are** — keep them in English, with German grammar (capitalised, German plural and article): Download, Update, Feedback, Link, Browser, Tab (der Tab), Screenshot, Tooltip, Dark Mode / Light Mode (in text; the toggle itself says *dunkler/heller Modus*), Plugin, Workflow, Hotkey only if the app says so (the app says *Tastenkürzel*), Netlist only as a code term (`--netlist`; in text *Netzliste*), Release only in developer context (for users: *Version*), Chat, Prompt, Provider only where the app uses it (the app says *Anbieter*). When the app's `.ts` uses a German word, the German word wins.
+5. Don't over-germanise: no *Netzbrowser*, *Weltnetz*, *Zwischenablagekopie*. Don't under-germanise either: no *gesettet*, *upgedatet* in running text (*aktualisiert*), no *Wire*, *Sheet*, *Part* on German pages.
+6. Compounds join with a hyphen when an English part or an abbreviation is involved: *KI-Assistent*, *PDF-Export*, *DC-Motor*, *Download-Seite*, *Stern-Dreieck-Anlauf*; else write them as one word: *Schaltplanseite*, *Bauteilbibliothek*.
+
+### 10.5 Typography
+
+- Quotes „…“, inner ‚…‘. Decimal comma (*1,5 s*, *0,25×*), thousands with a thin space or dot only above 9 999 (*65 536 Token*). A space between number and unit (*24 V*, *230 V*, *3 s*), also for *%* (*35 %*).
+- *z. B.*, *d. h.*, *u. a.* with a space. Dash as a half-dash with spaces ( – ).
+- Keys with German names via quoted keys: `++"Strg"+s++`, `++"Umschalt"++`, `++"Entf"++`, `++"Leertaste"++`, `++"Eingabe"++`, `++"Esc"++`, `++f5++`. Menu paths with arrows as in English: **Datei** → **Öffnen**.
 
 ## 11. What never goes on the site
 

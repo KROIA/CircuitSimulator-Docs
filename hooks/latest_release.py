@@ -45,5 +45,7 @@ def on_config(config, **kwargs):
 def on_page_markdown(markdown, page, **kwargs):
     if "@@LATEST_VERSION@@" not in markdown and "@@DOWNLOAD_URL@@" not in markdown:
         return markdown
-    version = f"Version {_release['version']}" if _release["version"] else "Latest version"
+    german = page.file.src_uri.endswith(".de.md")
+    fallback = "Neueste Version" if german else "Latest version"
+    version = f"Version {_release['version']}" if _release["version"] else fallback
     return markdown.replace("@@LATEST_VERSION@@", version).replace("@@DOWNLOAD_URL@@", _release["url"])

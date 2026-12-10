@@ -5,7 +5,7 @@ site_url: https://kroia.github.io/CircuitSimulator-Docs/
 copyright: <a href="/CircuitSimulator-Docs/privacy/">Privacy</a>
 not_in_nav: |
   /privacy*.md
-  /stats.md
+  /stats*.md
 docs_dir: docs
 strict: true
 validation:
@@ -72,7 +72,8 @@ plugins:
       skip_classes:
         - no-zoom
   # German pages are page.de.md next to page.md; a page without one shows the English text.
-  # Set build: true for de when the first translations exist.
+  # The language switch in the header (next to the light/dark toggle) comes from this plugin
+  # (reconfigure_material). German style rules: planning/STYLE.md §10.
   - i18n:
       docs_structure: suffix
       fallback_to_default: true
@@ -84,8 +85,9 @@ plugins:
           build: true
         - locale: de
           name: Deutsch
-          build: false
-          site_description: Benutzerdokumentation für Circuit Simulator, den Simulator für elektrische Steuerungen.
+          build: true
+          site_name: Circuit Simulator
+          site_description: Benutzerdokumentation für Circuit Simulator, den Simulator für elektrische Steuerungen und Digitallogik.
           copyright: <a href="/CircuitSimulator-Docs/de/privacy/">Datenschutz</a>
           theme:
             palette:

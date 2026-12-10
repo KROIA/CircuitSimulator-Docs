@@ -5,8 +5,6 @@ description: "Every tool the AI assistant can call, with its arguments, mode and
 
 # AI tools
 
-*Replaces the T-252 version of this page (0.8.0 additions: `edit_placeSubpart`, `blueprint_insert`, `query_blueprints`, `sheet_add {blueprint}`, `edit_placeCircuit` with `lines` / `poles`, the AI simulation view).*
-
 The AI assistant works through Circuit Simulator's commands. Each command it may use is a **tool**. The tool name is the command id with `_` instead of `.` (`edit.place` → `edit_place`). The list is built from the command registry (`AiCatalog`).
 
 ## Groups and modes
