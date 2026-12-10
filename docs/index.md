@@ -68,7 +68,7 @@ Draw a schematic, press ++space++ and your circuit comes alive. Push the start b
       ![The AI assistant builds a self-holding contactor circuit from a prompt; the change is previewed, accepted and the circuit runs](assets/media/light/home-ai.gif){ width="800" }
     </figure>
 
-    Ask about your project or let the assistant build a circuit. You see every change first and decide whether it stays. It is off by default, and local models work too. [Meet the assistant :octicons-arrow-right-24:](app/ai-assistant.md)
+    Ask about your project or let the assistant build a circuit. You see every change first and decide whether it stays. It is off by default, needs a licence, and works with local models too. [Meet the assistant :octicons-arrow-right-24:](app/ai-assistant.md)
 
 === ":material-file-document-multiple-outline: Document"
 
@@ -214,4 +214,4 @@ Semiconductors and analogue circuits with transient analysis.
 
 </div>
 
-<p class="hero-meta">Windows 10 or 11, 64-bit · Free software under the MIT licence · English and German</p>
+<p class="hero-meta">Windows 10 or 11, 64-bit · Electrical circuits and digital logic are free · The AI assistant needs a licence · English and German</p>
