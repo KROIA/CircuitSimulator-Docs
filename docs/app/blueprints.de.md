@@ -29,7 +29,7 @@ Damit liegt L+ oben und M unten im Steuerteil. Netznamen behalten ihren Namen, d
 
 ## 3. Etwas zeichnen und speichern
 
-1. Zeichnen Sie zwischen L+ und M eine Start-Stopp-Schaltung: einen Taster S1 als Öffner, einen Taster S2 als Schließer, eine Schützspule K1 und ihren Selbsthaltekontakt.
+1. Zeichnen Sie zwischen L+ und M eine Start-Stopp-Schaltung: einen Taster S1 als Öffner, einen Taster S2 als Schliesser, eine Schützspule K1 und ihren Selbsthaltekontakt.
 2. Markieren Sie die Schaltung, aber nicht die Schienen.
 3. Klicken Sie mit der rechten Maustaste auf die Auswahl und wählen Sie **Als Vorlage speichern...**.
 4. Füllen Sie den Dialog aus:

@@ -16,20 +16,20 @@ Seit Version 0.8.0 haben die Schutzgeräte ihre Hilfskontakte als **Unterbauteil
 | Gerät | Unterbauteil | Art | Beim Platzieren angeboten |
 |---|---|---|---|
 | Motorschutzrelais (thermisch) | 95-96 | Öffner | ja |
-| | 97-98 | Schließer | ja |
-| Motorschutzschalter | 13-14 | Schließer | ja |
+| | 97-98 | Schliesser | ja |
+| Motorschutzschalter | 13-14 | Schliesser | ja |
 | | 21-22 | Öffner | nein |
 | FI-Schutzschalter (2- und 4-polig) | 21-22 | Öffner | ja |
-| | 13-14 | Schließer | nein |
-| Leitungsschutzschalter (1-, 2-, 3-polig und weitere) | 13-14 | Schließer | nein |
+| | 13-14 | Schliesser | nein |
+| Leitungsschutzschalter (1-, 2-, 3-polig und weitere) | 13-14 | Schliesser | nein |
 | | 21-22 | Öffner | nein |
-| Hauptschalter | 13-14 | Schließer | nein |
+| Hauptschalter | 13-14 | Schliesser | nein |
 | | 21-22 | Öffner | nein |
 
 **Wann sie schalten:**
 
 - Motorschutzrelais: Beim Auslösen öffnet 95-96 und 97-98 schließt; nach **Zurücksetzen** gehen beide in die Ruhelage zurück.
-- Motorschutzschalter, FI-Schutzschalter, Leitungsschutzschalter, Hauptschalter: Wird das Gerät eingeschaltet, schließt der Schließer und der Öffner öffnet; beim Auslösen gehen sie zurück.
+- Motorschutzschalter, FI-Schutzschalter, Leitungsschutzschalter, Hauptschalter: Wird das Gerät eingeschaltet, schließt der Schliesser und der Öffner öffnet; beim Auslösen gehen sie zurück.
 
 ## Platzieren
 
