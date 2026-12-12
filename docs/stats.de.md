@@ -10,6 +10,6 @@ hide:
 
 # Download-Statistik
 
-Downloads der Setup-Dateien, gezählt von GitHub: von dieser Website, von den Release-Seiten und über die Updates der App selbst. Kurz nach Mitternacht hält ein Job die Summen am Ende jedes Tages fest; ein Lauf von Hand fügt „heute bisher“ hinzu (Branch `stats`, Datei `stats/downloads.csv`). Nur die Klicks auf die Download-Schaltfläche, mit Uhrzeit, stehen im GoatCounter-Dashboard als Ereignis *download-setup*.
+Downloads der Setup-Dateien, gezählt von GitHub: von dieser Website, von den Release-Seiten und über die Updates der App selbst. Ein Job hält die Summen alle paar Stunden fest; jeder Tag behält den Wert seines letzten Laufs, der heutige Wert ist also „bisher“ (Branch `stats`, Datei `stats/downloads.csv`). Nur die Klicks auf die Download-Schaltfläche, mit Uhrzeit, stehen im GoatCounter-Dashboard als Ereignis *download-setup*.
 
 <div id="download-stats" markdown="0">Wird geladen…</div>

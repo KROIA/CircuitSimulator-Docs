@@ -10,6 +10,6 @@ hide:
 
 # Download statistics
 
-Downloads of the Setup files, counted by GitHub: from this site, from the release pages and from the app's own updates. Just after midnight a job records the totals at the end of each day (a run by hand adds "today so far") (branch `stats`, file `stats/downloads.csv`). Clicks on the download button alone, with time of day, are in the GoatCounter dashboard as the event *download-setup*.
+Downloads of the Setup files, counted by GitHub: from this site, from the release pages and from the app's own updates. A job records the totals every few hours; each day keeps the value of its last run, so today's value is "so far" (branch `stats`, file `stats/downloads.csv`). Clicks on the download button alone, with time of day, are in the GoatCounter dashboard as the event *download-setup*.
 
 <div id="download-stats" markdown="0">Loading…</div>
