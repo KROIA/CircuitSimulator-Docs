@@ -10,8 +10,8 @@
             "width": 1600
         },
         {
-            "durationMs": 21416,
-            "frames": 235,
+            "durationMs": 28333,
+            "frames": 312,
             "height": 720,
             "kind": "gif",
             "scene": "home-demo",
@@ -24,6 +24,15 @@
             "height": 720,
             "kind": "gif",
             "scene": "home-logic",
+            "theme": "light",
+            "width": 1280
+        },
+        {
+            "durationMs": 13000,
+            "frames": 99,
+            "height": 800,
+            "kind": "gif",
+            "scene": "home-ai",
             "theme": "light",
             "width": 1280
         },
@@ -129,7 +138,7 @@
         {
             "durationMs": 0,
             "frames": 1,
-            "height": 600,
+            "height": 626,
             "kind": "png",
             "scene": "keyboard-settings-shortcuts",
             "theme": "light",
@@ -165,7 +174,7 @@
         {
             "durationMs": 0,
             "frames": 1,
-            "height": 600,
+            "height": 626,
             "kind": "png",
             "scene": "settings-scripts",
             "theme": "light",
@@ -219,7 +228,7 @@
         {
             "durationMs": 0,
             "frames": 1,
-            "height": 600,
+            "height": 626,
             "kind": "png",
             "scene": "settings-appearance",
             "theme": "light",
@@ -287,6 +296,42 @@
             "scene": "grid-lines",
             "theme": "light",
             "width": 1280
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 900,
+            "kind": "png",
+            "scene": "ai-dock",
+            "theme": "light",
+            "width": 1600
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 900,
+            "kind": "png",
+            "scene": "ai-edit-bar",
+            "theme": "light",
+            "width": 1600
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 900,
+            "kind": "png",
+            "scene": "ai-sim-strip",
+            "theme": "light",
+            "width": 1600
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 752,
+            "kind": "png",
+            "scene": "settings-ai",
+            "theme": "light",
+            "width": 871
         },
         {
             "durationMs": 0,
@@ -641,7 +686,7 @@
         },
         {
             "durationMs": 12166,
-            "frames": 108,
+            "frames": 107,
             "height": 562,
             "kind": "gif",
             "scene": "place",
@@ -659,7 +704,7 @@
         },
         {
             "durationMs": 14416,
-            "frames": 109,
+            "frames": 92,
             "height": 472,
             "kind": "gif",
             "scene": "bind",
@@ -669,15 +714,15 @@
         {
             "durationMs": 11333,
             "frames": 119,
-            "height": 632,
+            "height": 648,
             "kind": "gif",
             "scene": "stardelta",
             "theme": "light",
-            "width": 686
+            "width": 1088
         },
         {
             "durationMs": 15666,
-            "frames": 115,
+            "frames": 125,
             "height": 562,
             "kind": "gif",
             "scene": "blocks",
@@ -687,11 +732,11 @@
         {
             "durationMs": 10500,
             "frames": 71,
-            "height": 428,
+            "height": 430,
             "kind": "gif",
             "scene": "labels",
             "theme": "light",
-            "width": 752
+            "width": 758
         },
         {
             "durationMs": 0,
@@ -829,8 +874,8 @@
             "width": 1600
         },
         {
-            "durationMs": 21416,
-            "frames": 235,
+            "durationMs": 28333,
+            "frames": 312,
             "height": 720,
             "kind": "gif",
             "scene": "home-demo",
@@ -843,6 +888,15 @@
             "height": 720,
             "kind": "gif",
             "scene": "home-logic",
+            "theme": "dark",
+            "width": 1280
+        },
+        {
+            "durationMs": 13000,
+            "frames": 99,
+            "height": 800,
+            "kind": "gif",
+            "scene": "home-ai",
             "theme": "dark",
             "width": 1280
         },
@@ -948,7 +1002,7 @@
         {
             "durationMs": 0,
             "frames": 1,
-            "height": 600,
+            "height": 626,
             "kind": "png",
             "scene": "keyboard-settings-shortcuts",
             "theme": "dark",
@@ -984,7 +1038,7 @@
         {
             "durationMs": 0,
             "frames": 1,
-            "height": 600,
+            "height": 626,
             "kind": "png",
             "scene": "settings-scripts",
             "theme": "dark",
@@ -1038,7 +1092,7 @@
         {
             "durationMs": 0,
             "frames": 1,
-            "height": 600,
+            "height": 626,
             "kind": "png",
             "scene": "settings-appearance",
             "theme": "dark",
@@ -1106,6 +1160,42 @@
             "scene": "grid-lines",
             "theme": "dark",
             "width": 1280
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 900,
+            "kind": "png",
+            "scene": "ai-dock",
+            "theme": "dark",
+            "width": 1600
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 900,
+            "kind": "png",
+            "scene": "ai-edit-bar",
+            "theme": "dark",
+            "width": 1600
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 900,
+            "kind": "png",
+            "scene": "ai-sim-strip",
+            "theme": "dark",
+            "width": 1600
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 752,
+            "kind": "png",
+            "scene": "settings-ai",
+            "theme": "dark",
+            "width": 871
         },
         {
             "durationMs": 0,
@@ -1460,7 +1550,7 @@
         },
         {
             "durationMs": 12166,
-            "frames": 107,
+            "frames": 108,
             "height": 562,
             "kind": "gif",
             "scene": "place",
@@ -1478,7 +1568,7 @@
         },
         {
             "durationMs": 14416,
-            "frames": 109,
+            "frames": 92,
             "height": 472,
             "kind": "gif",
             "scene": "bind",
@@ -1488,15 +1578,15 @@
         {
             "durationMs": 11333,
             "frames": 119,
-            "height": 632,
+            "height": 648,
             "kind": "gif",
             "scene": "stardelta",
             "theme": "dark",
-            "width": 686
+            "width": 1088
         },
         {
             "durationMs": 15666,
-            "frames": 115,
+            "frames": 125,
             "height": 562,
             "kind": "gif",
             "scene": "blocks",
@@ -1506,11 +1596,11 @@
         {
             "durationMs": 10500,
             "frames": 71,
-            "height": 428,
+            "height": 430,
             "kind": "gif",
             "scene": "labels",
             "theme": "dark",
-            "width": 752
+            "width": 758
         },
         {
             "durationMs": 0,
@@ -1637,100 +1727,11 @@
             "scene": "logic",
             "theme": "dark",
             "width": 1180
-        },
-        {
-            "durationMs": 13250,
-            "frames": 99,
-            "height": 800,
-            "kind": "gif",
-            "scene": "home-ai",
-            "theme": "light",
-            "width": 1280
-        },
-        {
-            "durationMs": 0,
-            "frames": 1,
-            "height": 900,
-            "kind": "png",
-            "scene": "ai-dock",
-            "theme": "light",
-            "width": 1600
-        },
-        {
-            "durationMs": 0,
-            "frames": 1,
-            "height": 900,
-            "kind": "png",
-            "scene": "ai-edit-bar",
-            "theme": "light",
-            "width": 1600
-        },
-        {
-            "durationMs": 0,
-            "frames": 1,
-            "height": 900,
-            "kind": "png",
-            "scene": "ai-sim-strip",
-            "theme": "light",
-            "width": 1600
-        },
-        {
-            "durationMs": 0,
-            "frames": 1,
-            "height": 720,
-            "kind": "png",
-            "scene": "settings-ai",
-            "theme": "light",
-            "width": 871
-        },
-        {
-            "durationMs": 13083,
-            "frames": 99,
-            "height": 800,
-            "kind": "gif",
-            "scene": "home-ai",
-            "theme": "dark",
-            "width": 1280
-        },
-        {
-            "durationMs": 0,
-            "frames": 1,
-            "height": 900,
-            "kind": "png",
-            "scene": "ai-dock",
-            "theme": "dark",
-            "width": 1600
-        },
-        {
-            "durationMs": 0,
-            "frames": 1,
-            "height": 900,
-            "kind": "png",
-            "scene": "ai-edit-bar",
-            "theme": "dark",
-            "width": 1600
-        },
-        {
-            "durationMs": 0,
-            "frames": 1,
-            "height": 900,
-            "kind": "png",
-            "scene": "ai-sim-strip",
-            "theme": "dark",
-            "width": 1600
-        },
-        {
-            "durationMs": 0,
-            "frames": 1,
-            "height": 720,
-            "kind": "png",
-            "scene": "settings-ai",
-            "theme": "dark",
-            "width": 871
         }
     ],
     "generator": "DocMediaGenerator",
     "language": "en",
-    "skipped": [],
+    "skipped": [
+    ],
     "version": "0.8.0"
 }

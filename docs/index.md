@@ -73,7 +73,7 @@ Draw a schematic, press ++space++ and your circuit comes alive. Push the start b
 === ":material-file-document-multiple-outline: Document"
 
     <figure markdown="span">
-      ![A project page on A4 with the page frame, the title block, a contact mirror and cross-references](assets/media/light/home-documentation.png){ width="800" }
+      ![A project page on A3 with the page frame, the title block, a contact mirror and cross-references](assets/media/light/home-documentation.png){ width="800" }
     </figure>
 
     Page frames, title blocks, device tags, cross-references, a parts list and a wire list, printed to PDF. [Document a project :octicons-arrow-right-24:](app/documenting-a-project.md)

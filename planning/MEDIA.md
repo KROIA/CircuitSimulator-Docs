@@ -31,7 +31,7 @@ Rules for every scene:
 | `home-demo` | gif | 1280 × 720 crop | About 12 s, from an empty sheet. Place S1 (NO pushbutton), K1 (contactor) and H1 (lamp) from the component browser. Wire them, then press Space. Click S1 so K1 pulls in and H1 lights. Release S1. |
 | `home-logic` | gif | 1280 × 720 crop | The traffic-light logic example running, with the scope showing the three outputs. |
 | `home-ai` | gif | 1280 × 800 | The AI dock replaying a recorded conversation (no live model): "Build a self-holding contactor circuit". The AI edit preview appears and is accepted, then the circuit runs. |
-| `home-documentation` | png | 1280 × 800 | A multi-page project page on A4 with the page frame, title block, contact mirror and cross-references. |
+| `home-documentation` | png | 1280 × 800 | A one-page project on A3 with the page frame, title block, contact mirrors and cross-references. |
 
 ## Using the app
 
@@ -61,7 +61,7 @@ Rules for every scene:
 | `ai-edit-bar` | png | The AI edit bar above a sheet with the preview overlay (added parts in green), latch example. |
 | `ai-sim-strip` | png | The AI edit bar with the AI simulation strip over the latch example. |
 | `settings-ai` | png | Settings → AI, provider tab (no keys visible). |
-| `scripts-panel`, `scripts-api`, `scripts-macro`, `tests-panel`, `settings-scripts`, `ribbon-tools-automation` | png | Scripts. (ported) |
+| `scripts-api`, `scripts-macro` (scene `scripts-panel`), `tests-panel`, `settings-scripts`, `ribbon-tools-automation` | png | Scripts. (ported) |
 
 ## Simulation (all domains)
 

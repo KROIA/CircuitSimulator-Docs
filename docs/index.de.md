@@ -73,7 +73,7 @@ Zeichnen Sie einen Schaltplan, drücken Sie ++"Leertaste"++ – und die Schaltun
 === ":material-file-document-multiple-outline: Dokumentieren"
 
     <figure markdown="span">
-      ![Eine Projektseite in A4 mit Rahmen, Schriftfeld, Kontaktspiegel und Querverweisen](assets/media/light/home-documentation.png){ width="800" }
+      ![Eine Projektseite in A3 mit Rahmen, Schriftfeld, Kontaktspiegel und Querverweisen](assets/media/light/home-documentation.png){ width="800" }
     </figure>
 
     Rahmen, Schriftfelder, Betriebsmittelkennzeichen, Querverweise, Stückliste und Verbindungsliste – als PDF ausgegeben. [Ein Projekt dokumentieren :octicons-arrow-right-24:](app/documenting-a-project.md)
