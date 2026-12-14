@@ -168,6 +168,7 @@ nav:
   - Using the app:
       - app/index.md
       - app/navigation.md
+      - app/several-documents.md
       - Drawing:
           - app/drawing.md
           - app/blocks.md

@@ -1727,6 +1727,114 @@
             "scene": "logic",
             "theme": "dark",
             "width": 1180
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 800,
+            "kind": "png",
+            "scene": "workspace-tabs",
+            "theme": "light",
+            "width": 1280
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 156,
+            "kind": "png",
+            "scene": "workspace-domain-chip",
+            "theme": "light",
+            "width": 1280
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 1028,
+            "kind": "png",
+            "scene": "workspace-own-window",
+            "theme": "light",
+            "width": 1688
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 800,
+            "kind": "png",
+            "scene": "frames-editor",
+            "theme": "light",
+            "width": 1280
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 800,
+            "kind": "png",
+            "scene": "symbol-editor-library",
+            "theme": "light",
+            "width": 1280
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 900,
+            "kind": "png",
+            "scene": "ai-per-tab",
+            "theme": "light",
+            "width": 1600
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 800,
+            "kind": "png",
+            "scene": "workspace-tabs",
+            "theme": "dark",
+            "width": 1280
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 156,
+            "kind": "png",
+            "scene": "workspace-domain-chip",
+            "theme": "dark",
+            "width": 1280
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 1028,
+            "kind": "png",
+            "scene": "workspace-own-window",
+            "theme": "dark",
+            "width": 1688
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 800,
+            "kind": "png",
+            "scene": "frames-editor",
+            "theme": "dark",
+            "width": 1280
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 800,
+            "kind": "png",
+            "scene": "symbol-editor-library",
+            "theme": "dark",
+            "width": 1280
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 900,
+            "kind": "png",
+            "scene": "ai-per-tab",
+            "theme": "dark",
+            "width": 1600
         }
     ],
     "generator": "DocMediaGenerator",

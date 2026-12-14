@@ -61,6 +61,10 @@ Rules for every scene:
 | `ai-edit-bar` | png | The AI edit bar above a sheet with the preview overlay (added parts in green), latch example. |
 | `ai-sim-strip` | png | The AI edit bar with the AI simulation strip over the latch example. |
 | `settings-ai` | png | Settings → AI, provider tab (no keys visible). |
+| `workspace-tabs`, `workspace-domain-chip`, `workspace-own-window` | png | Several documents (scene `workspace`): the latch example with a part file and a frame file beside it, three document tabs, project in front, Project panel with Documents; the ribbon of the frame tab with the Frame chip and the coloured Frame tab (ribbon only); the part tab in an own window beside the main window, both drawn on a plain background. |
+| `frames-editor` | png | A frame file in its frame tab: Frame ribbon tab, Frame Elements panel on the left, the frame, its settings in Properties on the right. |
+| `symbol-editor-library` | png | A library file in its library tab (parts by category) and its School contactor in the symbol editor, split to the right. |
+| `ai-per-tab` | png | 1600 × 900. The AI Chat beside a part file's tab with that tab's own conversation (fake local server, no live model); chip Part / Symbol. |
 | `scripts-api`, `scripts-macro` (scene `scripts-panel`), `tests-panel`, `settings-scripts`, `ribbon-tools-automation` | png | Scripts. (ported) |
 
 ## Simulation (all domains)
