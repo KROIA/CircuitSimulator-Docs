@@ -1835,6 +1835,78 @@
             "scene": "ai-per-tab",
             "theme": "dark",
             "width": 1600
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 330,
+            "kind": "png",
+            "scene": "library-sync",
+            "theme": "light",
+            "width": 1220
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 236,
+            "kind": "png",
+            "scene": "library-browser-parts",
+            "theme": "light",
+            "width": 400
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 300,
+            "kind": "png",
+            "scene": "library-history",
+            "theme": "light",
+            "width": 820
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 156,
+            "kind": "png",
+            "scene": "library-browser-frames",
+            "theme": "light",
+            "width": 400
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 330,
+            "kind": "png",
+            "scene": "library-sync",
+            "theme": "dark",
+            "width": 1220
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 236,
+            "kind": "png",
+            "scene": "library-browser-parts",
+            "theme": "dark",
+            "width": 400
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 300,
+            "kind": "png",
+            "scene": "library-history",
+            "theme": "dark",
+            "width": 820
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 156,
+            "kind": "png",
+            "scene": "library-browser-frames",
+            "theme": "dark",
+            "width": 400
         }
     ],
     "generator": "DocMediaGenerator",

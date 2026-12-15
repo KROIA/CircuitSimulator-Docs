@@ -1,0 +1,124 @@
+---
+title: "Eine Bibliothek mit der Klasse teilen"
+description: "Eine Lehrkraft erstellt eine Bibliothek und ein Projekt; die Lernenden öffnen das Projekt, beantworten den Bibliotheksabgleich und erhalten die Aktualisierungen der Lehrkraft, auch auf schreibgeschützten Schul-PCs."
+---
+
+# Eine Bibliothek mit der Klasse teilen
+
+In dieser Anleitung erstellt eine Lehrkraft eine Bibliothek mit den Bauteilen und Rahmen eines Kurses und gibt ein Projekt aus, das sie verwendet. Die Lernenden öffnen das Projekt, und Circuit Simulator bringt die Elemente der Lehrkraft mit dem Dialog **Bibliotheksabgleich** auf ihre PCs. Später ändert die Lehrkraft ein Bauteil, und die Lernenden erhalten die neue Version. Sie sehen auch, was geschieht, wenn eine Schülerin ein Bauteil der Lehrkraft selbst geändert hat, und wie alles auf Schul-PCs funktioniert, deren Bibliotheksordner schreibgeschützt ist. Das dauert etwa fünfzehn Minuten.
+
+<figure markdown="span">
+  ![Der Bibliotheksabgleich mit je einer Zeile jeder Art: Projekt neuer, PC neuer, auseinanderentwickelt, fehlt auf diesem PC und gleich](../assets/media/light/library-sync.png){ width="600" }
+</figure>
+
+## Bevor Sie beginnen
+
+- **Lehrkraft:** Circuit Simulator und einige eigene Bauteile oder ein eigener Rahmen (siehe [Eigene Bauteile erstellen](custom-parts.md) und [Eigene Rahmen](page-frames.md)).
+- **Lernende:** Circuit Simulator. Die Bibliotheksdatei brauchen sie nicht: Jedes Projekt enthält eine Kopie jedes Bibliothekselements, das es verwendet.
+
+Jedes Bibliothekselement (ein Bauteil, ein Block oder ein Rahmen) hat eine feste **ID**, eine **Revision**, die seine gespeicherten Änderungen zählt, und einen **Verlauf** seiner früheren Stände. Damit weiß Circuit Simulator, welche Kopie eines Elements neuer ist, auch wenn Sie es umbenennen. Elemente werden nie über ihren Namen verglichen.
+
+## 1. Lehrkraft: die Bibliothek erstellen
+
+1. Wählen Sie **Extras → Bibliotheken → Neue Bibliothek...** und speichern Sie die Datei, zum Beispiel `Schule.cslib`. Circuit Simulator nimmt ihren Ordner in Ihre Bibliotheksordner auf.
+2. Öffnen Sie eines Ihrer Bauteile, sodass es in einem **Bauteil**-Reiter erscheint. Klicken Sie im Menüband-Tab **Bauteil** in der Gruppe **Bibliothek** auf **In Bibliothek speichern...**.
+3. Wählen Sie Ihre neue Bibliothek, schreiben Sie einen **Änderungshinweis** (zum Beispiel *Erste Version*) und klicken Sie auf **Speichern**. Das Bauteil kommt mit allen Bauteilen und Rahmen, die es verwendet, in die Bibliothek.
+4. Für einen Rahmen: Öffnen Sie ihn in seinem **Rahmen**-Reiter und verwenden Sie **In Bibliothek speichern...** im Menüband-Tab **Bibliothek** des Rahmeneditors.
+
+Das Bibliotheksfenster zeigt Ihre Bibliothek mit ihren Elementen. In einem **Bauteil**-Reiter ist es die **Bauteilbibliothek**, in einem **Rahmen**-Reiter die **Rahmenbibliothek**. Schreibgeschützte Bibliotheken sind unter **In Bibliothek speichern...** ausgegraut; die mitgelieferten Bibliotheken sind immer schreibgeschützt.
+
+## 2. Lehrkraft: das Projekt erstellen und ausgeben
+
+1. Erstellen Sie das Projekt der Lektion und platzieren Sie die Bauteile Ihrer Bibliothek auf seinen Blättern. Verwenden Sie Ihren Rahmen auf den Seiten.
+2. Speichern Sie das Projekt und geben Sie die `.csim`-Datei aus, zum Beispiel im Schulnetz oder auf Ihrer Lernplattform.
+
+Das Projekt enthält eine Kopie jedes Bibliothekselements, das es verwendet. So öffnet es sich auf jedem PC gleich und sieht gleich aus, auch auf einem PC ohne Ihre Bibliotheken.
+
+## 3. Lernende: das Projekt öffnen
+
+1. Wählen Sie **Datei → Öffnen...** und öffnen Sie das Projekt der Lehrkraft.
+2. Circuit Simulator vergleicht jedes Bibliothekselement des Projekts mit den Bibliotheken auf diesem PC. Wenn sich etwas unterscheidet, öffnet sich der Dialog **Bibliotheksabgleich**.
+
+Der Dialog listet die Elemente nach Bibliothek, mit **Element**, **Art**, der Revision im **Projekt** und auf **Dieser PC**, der **Beziehung**, der **Aktion** und den **Änderungshinweisen** der neueren Seite.
+
+| Beziehung | Bedeutung | Vorgabe | Andere Wahl |
+|---|---|---|---|
+| **Fehlt auf diesem PC** | Die Schülerin hat das Element noch nicht. | **In meine Bibliotheken importieren** | **Ablehnen** |
+| **Projekt neuer** | Das Projekt der Lehrkraft hat eine neuere Version. | **Meine Bibliothek aktualisieren** | **Ablehnen** |
+| **PC neuer** | Auf dem PC liegt schon eine neuere Version. | **Das Projekt aktualisieren** | **Ablehnen** |
+| **Auseinanderentwickelt** | Beide Seiten haben das Element geändert. | **Ablehnen** | **Meine ersetzen (Sicherung)**, **Beide behalten** |
+| **Gleich** | Beide Kopien sind gleich. | **Verknüpft** | — |
+
+3. Prüfen Sie die Aktionen und klicken Sie auf **Anwenden**. Die Änderungen am Projekt sind ein Rückgängig-Schritt. Importierte Elemente kommen in `Imported.cslib` im ersten beschreibbaren Bibliotheksordner der Schülerin.
+
+**Später entscheiden** ändert nichts: Das Projekt verwendet seine eigenen Kopien, und der Dialog fragt beim nächsten Öffnen des Projekts wieder. Auch **Ablehnen** verliert nichts: Das Projekt behält seine Kopie, die Bibliothek bleibt, wie sie ist, und Circuit Simulator fragt erst wieder, wenn die Bibliothek eine andere Version anbietet.
+
+Sie können den Dialog jederzeit selbst öffnen: **Extras → Bibliotheken → Nach Bibliotheksaktualisierungen suchen**.
+
+## 4. Lehrkraft: ein Bauteil ändern, Lernende aktualisieren
+
+1. Die Lehrkraft ändert ein Bauteil und speichert es wieder mit **In Bibliothek speichern...** und einem **Änderungshinweis**, zum Beispiel *Spulenspannung 24 V DC*. Das Bauteil erhält die nächste Revision.
+2. Die Lehrkraft speichert das Projekt der nächsten Lektion mit dem neuen Bauteil.
+3. Ein Schüler öffnet dieses Projekt. Das Bauteil erscheint als **Projekt neuer**, der Änderungshinweis unter **Änderungshinweise**, und die Aktion ist **Meine Bibliothek aktualisieren**. **Anwenden** schreibt die neue Version in die Bibliothek des Schülers.
+
+Wer die Aktualisierungen der Lehrkraft künftig ohne Nachfrage übernehmen will, wählt einmal eine Zeile der Bibliothek der Lehrkraft und klickt auf **Aus dieser Bibliothek immer aktualisieren**. Circuit Simulator merkt sich das pro Bibliothek. Aktualisiert wird nur auf die neuere Version, nie auf eine ältere.
+
+**Auf alle aus dieser Bibliothek anwenden** übernimmt die gewählte Aktion für alle Elemente derselben Bibliothek.
+
+## 5. Wenn eine Schülerin ein Bauteil der Lehrkraft geändert hat
+
+Es gibt keine Sperre: Lernende dürfen ein Bauteil aus der Bibliothek der Lehrkraft ändern. Ändert die Lehrkraft dasselbe Bauteil ebenfalls, ist keine Kopie ein früherer Stand der anderen. Das Bauteil hat sich **auseinanderentwickelt**, und der Dialog bietet an:
+
+- **Ablehnen** (die Vorgabe): Das Projekt behält die Kopie der Lehrkraft, die Bibliothek der Schülerin ihre eigene.
+- **Meine ersetzen (Sicherung)**: Die Kopie der Lehrkraft ersetzt die der Schülerin in der Bibliothek. Die Version der Schülerin kommt vorher in eine Sicherung, in den Ordner `.backup` neben der Bibliotheksdatei.
+- **Beide behalten**: Die Kopie der Lehrkraft erhält eine neue ID und bleibt im Projekt, neben der Version der Schülerin in der Bibliothek.
+
+## 6. Schreibgeschützte Schul-PCs
+
+Auf einem verwalteten PC kann der Bibliotheksordner schreibgeschützt sein. Circuit Simulator schreibt nie in eine schreibgeschützte Bibliothek oder einen schreibgeschützten Ordner. Es prüft das nicht einmal durch einen Schreibversuch.
+
+- Importe und Aktualisierungen kommen in `Imported.cslib` im ersten Bibliotheksordner, den die Lernenden beschreiben dürfen.
+- Gibt es keinen solchen Ordner, legt Circuit Simulator den Ordner `Libraries` im Benutzerdatenordner an und nimmt ihn in die Bibliotheksordner auf.
+- Im Dialog heißt **Meine Bibliothek aktualisieren** dann **In „Imported“ importieren**, und **Meine ersetzen (Sicherung)** wird nicht angeboten.
+
+So können die Lernenden mit den Projekten der Lehrkraft arbeiten, auch wenn die Informatikabteilung die Kursbibliothek schreibgeschützt installiert hat. Die Bibliotheksordner stellen Sie unter **Extras → Bibliotheken → Ordner verwalten...** ein.
+
+## 7. Den Stand im Bibliotheksfenster sehen
+
+Das Bibliotheksfenster zeigt jedes Element mit **Name**, **Revision** und **Status**:
+
+| Status | Bedeutung |
+|---|---|
+| **Verknüpft** | Die Kopie des Projekts ist gleich wie die der Bibliothek. |
+| **Abgelehnt** | Sie haben gewählt, die Kopie des Projekts zu behalten. |
+| **Auseinanderentwickelt** | Projekt und Bibliothek haben dieses Element beide geändert. |
+
+<figure markdown="span">
+  ![Die Bauteilbibliothek mit der geöffneten Schulbibliothek: Elemente mit Revision und den Status Verknüpft, Abgelehnt und Auseinanderentwickelt](../assets/media/light/library-browser-parts.png){ width="400" }
+</figure>
+
+<figure markdown="span">
+  ![Die Rahmenbibliothek: der Schulrahmen verknüpft, darunter Meine Rahmen und die mitgelieferten Rahmen](../assets/media/light/library-browser-frames.png){ width="400" }
+</figure>
+
+Klicken Sie mit der rechten Maustaste auf ein Element und wählen Sie **Verlauf anzeigen...**, um den **Elementverlauf** zu öffnen. Er listet die Revisionen, die neueste zuerst, mit **Revision**, **Hash**, **Änderungshinweis** und **Zustand**: welche Revision **Dieses Dokument**, die **Bibliothek** und jede **Sicherungskopie** enthält. **Vergleichen** zeigt, in welchen Feldern sich eine Revision unterscheidet. **Als neue Revision wiederherstellen** schreibt eine Sicherung als nächste Revision zurück in die Bibliothek.
+
+<figure markdown="span">
+  ![Der Elementverlauf des Schützes: Revision 3 in diesem Dokument, Revision 2 in der Bibliothek, verglichen](../assets/media/light/library-history.png){ width="600" }
+</figure>
+
+## Wenn etwas nicht klappt
+
+| Meldung oder Anzeichen | Bedeutung | Was tun |
+|---|---|---|
+| Der Dialog öffnet sich bei jedem Öffnen des Projekts | Es wurde **Später entscheiden** gewählt. | Wählen Sie eine Aktion und klicken Sie auf **Anwenden**, oder **Ablehnen** Sie das Element. |
+| Die Bibliothek eines Schülers wird nicht aktualisiert | Die Bibliothek ist schreibgeschützt, oder diese Version wurde abgelehnt. | Suchen Sie das Element in `Imported.cslib`. Ein abgelehntes Element wird wieder angeboten, wenn die Bibliothek eine andere Version hat. |
+| Die Bibliothek ist unter **In Bibliothek speichern...** ausgegraut | Die Bibliothek ist schreibgeschützt (mitgeliefert, oder Datei oder Ordner schreibgeschützt). | Erstellen Sie mit **Neue Bibliothek...** eine eigene Bibliothek. |
+| Die eigenen Änderungen einer Schülerin sind nach **Meine ersetzen (Sicherung)** weg | Die Version der Lehrkraft hat sie ersetzt. | Öffnen Sie **Verlauf anzeigen...** und verwenden Sie **Als neue Revision wiederherstellen** auf der Sicherung. |
+
+## Verwandte Seiten
+
+- [Bibliotheken](libraries.md): der Bauteilkatalog und eigene Bibliotheken.
+- [Eigene Bauteile erstellen](custom-parts.md): Bauteile im Symboleditor zeichnen.
+- [Eigene Rahmen](page-frames.md): Rahmen, Zonen und Schriftfeld.
+- [Mit mehreren Dokumenten arbeiten](several-documents.md): Projekte, Bibliotheken, Bauteile und Rahmen in einem Fenster.

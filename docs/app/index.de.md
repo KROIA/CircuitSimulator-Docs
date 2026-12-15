@@ -41,6 +41,7 @@ Diese Seiten beschreiben, was in allen Fachgebieten gleich funktioniert: in elek
     ---
 
     - [Bibliotheken](libraries.md): Bauteile finden, ordnen und weitergeben.
+    - [Eine Bibliothek mit der Klasse teilen](library-sharing.md): eine Bibliothek und ihre Aktualisierungen ausgeben.
     - [Eigene Bauteile erstellen](custom-parts.md) im Symboleditor.
 
 -   :material-play-circle-outline:{ .lg .middle } **Simulieren**

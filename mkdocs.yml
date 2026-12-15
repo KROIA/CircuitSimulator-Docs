@@ -179,6 +179,7 @@ nav:
           - app/page-frames.md
       - Libraries and parts:
           - app/libraries.md
+          - app/library-sharing.md
           - app/custom-parts.md
       - Simulation:
           - app/running-a-simulation.md
