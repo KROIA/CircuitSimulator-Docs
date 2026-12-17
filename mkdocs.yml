@@ -181,6 +181,7 @@ nav:
           - app/libraries.md
           - app/library-sharing.md
           - app/custom-parts.md
+          - app/assembly-barrier.md
       - Simulation:
           - app/running-a-simulation.md
           - app/scope-and-timing-diagram.md

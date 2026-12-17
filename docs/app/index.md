@@ -43,6 +43,7 @@ These pages cover what works the same in every domain: electrical circuits, digi
     - [Libraries](libraries.md): find, organise and share parts.
     - [Sharing a library with a class](library-sharing.md): hand out a library and its updates.
     - [Creating custom components](custom-parts.md) in the symbol editor.
+    - [Building a barrier](assembly-barrier.md): draw a moving assembly, give it inputs and test it.
 
 -   :material-play-circle-outline:{ .lg .middle } **Simulate**
 

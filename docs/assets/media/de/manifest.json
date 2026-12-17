@@ -1907,6 +1907,114 @@
             "scene": "library-browser-frames",
             "theme": "dark",
             "width": 400
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 900,
+            "kind": "png",
+            "scene": "assembly-editor",
+            "theme": "light",
+            "width": 1600
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 309,
+            "kind": "png",
+            "scene": "assembly-shape-tree",
+            "theme": "light",
+            "width": 250
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 380,
+            "kind": "png",
+            "scene": "assembly-flow",
+            "theme": "light",
+            "width": 1600
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 643,
+            "kind": "png",
+            "scene": "assembly-gizmo",
+            "theme": "light",
+            "width": 978
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 695,
+            "kind": "png",
+            "scene": "assembly-interface",
+            "theme": "light",
+            "width": 360
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 663,
+            "kind": "png",
+            "scene": "assembly-simulate",
+            "theme": "light",
+            "width": 1600
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 900,
+            "kind": "png",
+            "scene": "assembly-editor",
+            "theme": "dark",
+            "width": 1600
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 309,
+            "kind": "png",
+            "scene": "assembly-shape-tree",
+            "theme": "dark",
+            "width": 250
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 380,
+            "kind": "png",
+            "scene": "assembly-flow",
+            "theme": "dark",
+            "width": 1600
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 643,
+            "kind": "png",
+            "scene": "assembly-gizmo",
+            "theme": "dark",
+            "width": 978
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 695,
+            "kind": "png",
+            "scene": "assembly-interface",
+            "theme": "dark",
+            "width": 360
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 663,
+            "kind": "png",
+            "scene": "assembly-simulate",
+            "theme": "dark",
+            "width": 1600
         }
     ],
     "generator": "DocMediaGenerator",
