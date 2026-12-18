@@ -207,6 +207,7 @@ nav:
       - logic/logic-circuits.md
       - logic/signals-and-values.md
       - logic/connecting-logic.md
+      - logic/plc-input-to-contactor.md
       - logic/iec-function-blocks.md
       - logic/parts.md
   - Reference:

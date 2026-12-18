@@ -5,7 +5,7 @@ description: "Simulate digital logic: gates, flip-flops, counters, timers and IE
 
 # Digital logic
 
-The logic domain simulates digital circuits event by event: gates, flip-flops, counters, timers and the IEC 61131-3 function blocks. Logic parts sit on the same sheets as electrical parts. Bridges connect the two, so a logic circuit can read a push button and switch a contactor.
+The logic domain simulates digital circuits event by event: gates, flip-flops, counters, timers and the IEC 61131-3 function blocks. Each sheet has one domain: **Electrical** or **Logic**. Logic parts go on Logic sheets, electrical parts on Electrical sheets. Interface pairs connect the two, so a logic circuit can read a push button and switch a contactor.
 
 <figure markdown="span">
   ![The traffic-light example running, with the three outputs in the scope](../assets/media/light/logic-traffic-scope.png){ width="600" }
@@ -17,7 +17,8 @@ The logic domain simulates digital circuits event by event: gates, flip-flops, c
 - **Gates**: AND, OR, NAND, NOR with 2 to 8 inputs, XOR and NOT.
 - **IEC function blocks**: 32 blocks: TON, TOF, TP, CTU, CTD, SR, RS, R_TRIG, F_TRIG, compare, arithmetic and type conversions. See [IEC function blocks](iec-function-blocks.md).
 - **Operating and display**: logic switches and buttons, constants, clock generators, indicators and numeric displays.
-- **Bridges**: an electrical signal into logic, and a logic output that drives a coil. See [Connecting logic](connecting-logic.md).
+- **Interface pairs**: one device with an electrical side on an Electrical sheet and a logic side on a Logic sheet. A digital input brings an electrical signal into logic; a digital output or relay output drives a coil. See [Connecting logic](connecting-logic.md).
+- **Older projects**: a project from CircuitSim 0.11.0 or older with logic and electrical parts on one sheet is split when it opens. Its bridges become interface pairs.
 
 ## Start here
 
@@ -39,7 +40,13 @@ The logic domain simulates digital circuits event by event: gates, flip-flops, c
 
     ---
 
-    Let logic read buttons and switch contactors.
+    Interface pairs: let logic read buttons and switch contactors.
+
+-   :material-electric-switch:{ .lg .middle } **[PLC input to contactor](plc-input-to-contactor.md)**
+
+    ---
+
+    Tutorial: a pushbutton through a digital input, a pulse timer and a contactor coil through a digital output.
 
 </div>
 

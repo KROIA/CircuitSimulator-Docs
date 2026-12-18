@@ -768,69 +768,6 @@
         {
             "durationMs": 0,
             "frames": 1,
-            "height": 716,
-            "kind": "png",
-            "scene": "logic-component-browser",
-            "theme": "light",
-            "width": 300
-        },
-        {
-            "durationMs": 0,
-            "frames": 1,
-            "height": 716,
-            "kind": "png",
-            "scene": "logic-function-blocks",
-            "theme": "light",
-            "width": 300
-        },
-        {
-            "durationMs": 0,
-            "frames": 1,
-            "height": 800,
-            "kind": "png",
-            "scene": "logic-and-gate",
-            "theme": "light",
-            "width": 1280
-        },
-        {
-            "durationMs": 0,
-            "frames": 1,
-            "height": 800,
-            "kind": "png",
-            "scene": "logic-clock-scope",
-            "theme": "light",
-            "width": 1280
-        },
-        {
-            "durationMs": 0,
-            "frames": 1,
-            "height": 800,
-            "kind": "png",
-            "scene": "logic-numeric-displays",
-            "theme": "light",
-            "width": 1280
-        },
-        {
-            "durationMs": 0,
-            "frames": 1,
-            "height": 588,
-            "kind": "png",
-            "scene": "logic-value-badge",
-            "theme": "light",
-            "width": 974
-        },
-        {
-            "durationMs": 0,
-            "frames": 1,
-            "height": 800,
-            "kind": "png",
-            "scene": "logic-x-z",
-            "theme": "light",
-            "width": 1280
-        },
-        {
-            "durationMs": 0,
-            "frames": 1,
             "height": 800,
             "kind": "png",
             "scene": "logic-dark-legend",
@@ -843,15 +780,6 @@
             "height": 900,
             "kind": "png",
             "scene": "logic-traffic-scope",
-            "theme": "light",
-            "width": 1280
-        },
-        {
-            "durationMs": 0,
-            "frames": 1,
-            "height": 800,
-            "kind": "png",
-            "scene": "logic-bridges",
             "theme": "light",
             "width": 1280
         },
@@ -1632,69 +1560,6 @@
         {
             "durationMs": 0,
             "frames": 1,
-            "height": 716,
-            "kind": "png",
-            "scene": "logic-component-browser",
-            "theme": "dark",
-            "width": 300
-        },
-        {
-            "durationMs": 0,
-            "frames": 1,
-            "height": 716,
-            "kind": "png",
-            "scene": "logic-function-blocks",
-            "theme": "dark",
-            "width": 300
-        },
-        {
-            "durationMs": 0,
-            "frames": 1,
-            "height": 800,
-            "kind": "png",
-            "scene": "logic-and-gate",
-            "theme": "dark",
-            "width": 1280
-        },
-        {
-            "durationMs": 0,
-            "frames": 1,
-            "height": 800,
-            "kind": "png",
-            "scene": "logic-clock-scope",
-            "theme": "dark",
-            "width": 1280
-        },
-        {
-            "durationMs": 0,
-            "frames": 1,
-            "height": 800,
-            "kind": "png",
-            "scene": "logic-numeric-displays",
-            "theme": "dark",
-            "width": 1280
-        },
-        {
-            "durationMs": 0,
-            "frames": 1,
-            "height": 588,
-            "kind": "png",
-            "scene": "logic-value-badge",
-            "theme": "dark",
-            "width": 974
-        },
-        {
-            "durationMs": 0,
-            "frames": 1,
-            "height": 800,
-            "kind": "png",
-            "scene": "logic-x-z",
-            "theme": "dark",
-            "width": 1280
-        },
-        {
-            "durationMs": 0,
-            "frames": 1,
             "height": 800,
             "kind": "png",
             "scene": "logic-dark-legend",
@@ -1707,15 +1572,6 @@
             "height": 900,
             "kind": "png",
             "scene": "logic-traffic-scope",
-            "theme": "dark",
-            "width": 1280
-        },
-        {
-            "durationMs": 0,
-            "frames": 1,
-            "height": 800,
-            "kind": "png",
-            "scene": "logic-bridges",
             "theme": "dark",
             "width": 1280
         },
@@ -2013,6 +1869,240 @@
             "height": 663,
             "kind": "png",
             "scene": "assembly-simulate",
+            "theme": "dark",
+            "width": 1600
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 216,
+            "kind": "png",
+            "scene": "older-format-dialog",
+            "theme": "light",
+            "width": 402
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 216,
+            "kind": "png",
+            "scene": "older-format-dialog",
+            "theme": "dark",
+            "width": 402
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 900,
+            "kind": "png",
+            "scene": "logic-sheet",
+            "theme": "light",
+            "width": 1600
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 900,
+            "kind": "png",
+            "scene": "interface-split",
+            "theme": "light",
+            "width": 1600
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 900,
+            "kind": "png",
+            "scene": "workspace-split-tab",
+            "theme": "light",
+            "width": 1600
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 250,
+            "kind": "png",
+            "scene": "interface-pair",
+            "theme": "light",
+            "width": 608
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 695,
+            "kind": "png",
+            "scene": "logic-component-browser",
+            "theme": "light",
+            "width": 300
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 695,
+            "kind": "png",
+            "scene": "logic-function-blocks",
+            "theme": "light",
+            "width": 300
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 800,
+            "kind": "png",
+            "scene": "logic-and-gate",
+            "theme": "light",
+            "width": 1280
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 800,
+            "kind": "png",
+            "scene": "logic-clock-scope",
+            "theme": "light",
+            "width": 1280
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 800,
+            "kind": "png",
+            "scene": "logic-numeric-displays",
+            "theme": "light",
+            "width": 1280
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 567,
+            "kind": "png",
+            "scene": "logic-value-badge",
+            "theme": "light",
+            "width": 974
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 800,
+            "kind": "png",
+            "scene": "logic-x-z",
+            "theme": "light",
+            "width": 1280
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 900,
+            "kind": "png",
+            "scene": "logic-bridges",
+            "theme": "light",
+            "width": 1600
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 900,
+            "kind": "png",
+            "scene": "logic-sheet",
+            "theme": "dark",
+            "width": 1600
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 900,
+            "kind": "png",
+            "scene": "interface-split",
+            "theme": "dark",
+            "width": 1600
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 900,
+            "kind": "png",
+            "scene": "workspace-split-tab",
+            "theme": "dark",
+            "width": 1600
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 250,
+            "kind": "png",
+            "scene": "interface-pair",
+            "theme": "dark",
+            "width": 608
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 695,
+            "kind": "png",
+            "scene": "logic-component-browser",
+            "theme": "dark",
+            "width": 300
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 695,
+            "kind": "png",
+            "scene": "logic-function-blocks",
+            "theme": "dark",
+            "width": 300
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 800,
+            "kind": "png",
+            "scene": "logic-and-gate",
+            "theme": "dark",
+            "width": 1280
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 800,
+            "kind": "png",
+            "scene": "logic-clock-scope",
+            "theme": "dark",
+            "width": 1280
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 800,
+            "kind": "png",
+            "scene": "logic-numeric-displays",
+            "theme": "dark",
+            "width": 1280
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 567,
+            "kind": "png",
+            "scene": "logic-value-badge",
+            "theme": "dark",
+            "width": 974
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 800,
+            "kind": "png",
+            "scene": "logic-x-z",
+            "theme": "dark",
+            "width": 1280
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 900,
+            "kind": "png",
+            "scene": "logic-bridges",
             "theme": "dark",
             "width": 1600
         }
