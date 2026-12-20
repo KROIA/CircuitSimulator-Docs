@@ -2105,6 +2105,114 @@
             "scene": "logic-bridges",
             "theme": "dark",
             "width": 1600
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 900,
+            "kind": "png",
+            "scene": "scene-tab",
+            "theme": "light",
+            "width": 1600
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 900,
+            "kind": "png",
+            "scene": "scene-link-lines",
+            "theme": "light",
+            "width": 1600
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 300,
+            "kind": "png",
+            "scene": "scene-signal-interface",
+            "theme": "light",
+            "width": 1600
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 900,
+            "kind": "png",
+            "scene": "scene-hover",
+            "theme": "light",
+            "width": 1600
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 848,
+            "kind": "png",
+            "scene": "scene-edge-port",
+            "theme": "light",
+            "width": 1992
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 514,
+            "kind": "png",
+            "scene": "scene-presentation",
+            "theme": "light",
+            "width": 1600
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 900,
+            "kind": "png",
+            "scene": "scene-tab",
+            "theme": "dark",
+            "width": 1600
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 900,
+            "kind": "png",
+            "scene": "scene-link-lines",
+            "theme": "dark",
+            "width": 1600
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 300,
+            "kind": "png",
+            "scene": "scene-signal-interface",
+            "theme": "dark",
+            "width": 1600
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 900,
+            "kind": "png",
+            "scene": "scene-hover",
+            "theme": "dark",
+            "width": 1600
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 848,
+            "kind": "png",
+            "scene": "scene-edge-port",
+            "theme": "dark",
+            "width": 1992
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 514,
+            "kind": "png",
+            "scene": "scene-presentation",
+            "theme": "dark",
+            "width": 1600
         }
     ],
     "generator": "DocMediaGenerator",

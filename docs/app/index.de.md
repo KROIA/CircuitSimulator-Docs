@@ -44,6 +44,7 @@ Diese Seiten beschreiben, was in allen Fachgebieten gleich funktioniert: in elek
     - [Eine Bibliothek mit der Klasse teilen](library-sharing.md): eine Bibliothek und ihre Aktualisierungen ausgeben.
     - [Eigene Bauteile erstellen](custom-parts.md) im Symboleditor.
     - [Eine Schranke bauen](assembly-barrier.md): eine bewegte Baugruppe zeichnen, ihr Eingänge geben und sie testen.
+    - [Eine Schranke aus dem Schaltplan bewegen](animate-barrier.md): die Schranke in eine Szene setzen und über Signalverknüpfungen mit der Schaltung verbinden.
 
 -   :material-play-circle-outline:{ .lg .middle } **Simulieren**
 

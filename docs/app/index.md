@@ -44,6 +44,7 @@ These pages cover what works the same in every domain: electrical circuits, digi
     - [Sharing a library with a class](library-sharing.md): hand out a library and its updates.
     - [Creating custom components](custom-parts.md) in the symbol editor.
     - [Building a barrier](assembly-barrier.md): draw a moving assembly, give it inputs and test it.
+    - [Animate a barrier from the schematic](animate-barrier.md): put the barrier on a scene and link it to the circuit.
 
 -   :material-play-circle-outline:{ .lg .middle } **Simulate**
 
