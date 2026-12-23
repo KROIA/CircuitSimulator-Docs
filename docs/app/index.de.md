@@ -59,6 +59,7 @@ Diese Seiten beschreiben, was in allen Fachgebieten gleich funktioniert: in elek
 
     - [KI-Assistent](ai-assistant.md): Schaltungen erfragen, bauen und prüfen lassen.
     - [Skripte](automation-with-scripts.md), [Testskripte](test-scripts.md) und [Bewerten](grading-student-solutions.md).
+    - [Übungen](exercises.md): verborgene Störungen zur Fehlersuche, eine Fassung für Lernende und das Bewerten.
 
 </div>
 

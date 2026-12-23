@@ -2213,6 +2213,60 @@
             "scene": "scene-presentation",
             "theme": "dark",
             "width": 1600
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 1000,
+            "kind": "png",
+            "scene": "exercise-teacher",
+            "theme": "light",
+            "width": 1600
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 1000,
+            "kind": "png",
+            "scene": "exercise-teacher",
+            "theme": "dark",
+            "width": 1600
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 900,
+            "kind": "png",
+            "scene": "exercise-student",
+            "theme": "light",
+            "width": 1600
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 900,
+            "kind": "png",
+            "scene": "exercise-student",
+            "theme": "dark",
+            "width": 1600
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 110,
+            "kind": "png",
+            "scene": "exercise-grading",
+            "theme": "light",
+            "width": 852
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 110,
+            "kind": "png",
+            "scene": "exercise-grading",
+            "theme": "dark",
+            "width": 852
         }
     ],
     "generator": "DocMediaGenerator",

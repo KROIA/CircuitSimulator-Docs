@@ -193,6 +193,7 @@ nav:
           - app/automation-with-scripts.md
           - app/test-scripts.md
           - app/grading-student-solutions.md
+      - app/exercises.md
       - app/settings.md
       - app/bug-reports.md
   - Electrical circuits:

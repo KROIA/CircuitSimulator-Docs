@@ -59,6 +59,7 @@ These pages cover what works the same in every domain: electrical circuits, digi
 
     - [AI assistant](ai-assistant.md): ask, build and check circuits.
     - [Scripts](automation-with-scripts.md), [test scripts](test-scripts.md) and [grading](grading-student-solutions.md).
+    - [Exercises](exercises.md): hidden faults for troubleshooting, a student copy and grading.
 
 </div>
 
