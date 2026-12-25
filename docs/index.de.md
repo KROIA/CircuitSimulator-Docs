@@ -17,6 +17,7 @@ Zeichnen Sie einen Schaltplan, drücken Sie ++"Leertaste"++ – und die Schaltun
 <div class="domain-chips" markdown>
 [:material-flash: Elektrische Schaltungen](electrical/index.md){ .domain-chip }
 [:material-gate-and: Digitale Logik](logic/index.md){ .domain-chip }
+[:material-cog-transfer-outline: SPS](plc/index.md){ .domain-chip }
 [:material-weather-windy: Pneumatik](roadmap.md){ .domain-chip .is-planned title="Geplant für 0.10" }
 [:material-water-pump: Hydraulik](roadmap.md){ .domain-chip .is-planned title="Geplant für 0.11" }
 [:material-chip: Elektronik](roadmap.md){ .domain-chip .is-planned title="Geplant für 0.13" }
@@ -158,6 +159,12 @@ Steuerungen mit Wechsel- und Gleichspannung: Schütze, Motoren, Zeitrelais, Schu
 Gatter, Flipflops, Zähler, Zeitglieder und Funktionsbausteine nach IEC 61131-3.
 </div>
 
+<div class="card domain-card" markdown>
+:material-cog-transfer-outline:{ .lg } **[SPS](plc/index.md)** <span class="status-badge">Verfügbar</span>
+
+Eine SPS-CPU mit E/A-Baugruppen, programmiert in KOP oder FUP, mit Beobachten und Forcen.
+</div>
+
 <div class="card domain-card is-planned" markdown>
 :material-weather-windy:{ .lg } **[Pneumatik](roadmap.md)** <span class="status-badge">Geplant · 0.10</span>
 
@@ -168,12 +175,6 @@ Ventile und Zylinder nach ISO 1219, Weg-Schritt-Diagramme, Elektropneumatik.
 :material-water-pump:{ .lg } **[Hydraulik](roadmap.md)** <span class="status-badge">Geplant · 0.11</span>
 
 Pumpen, Ventile, Zylinder und Motoren auf derselben Grundlage wie die Pneumatik.
-</div>
-
-<div class="card domain-card is-planned" markdown>
-:material-cog-transfer-outline:{ .lg } **[SPS](roadmap.md)** <span class="status-badge">Geplant · 0.12</span>
-
-SPS-Bausteine mit Ein- und Ausgängen, Ablaufsteuerungen nach GRAFCET.
 </div>
 
 <div class="card domain-card is-planned" markdown>

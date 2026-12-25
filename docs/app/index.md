@@ -5,7 +5,7 @@ description: "How to work with Circuit Simulator in every domain: navigation, dr
 
 # Using the app
 
-These pages cover what works the same in every domain: electrical circuits, digital logic and, later, pneumatics, hydraulics and electronics. Learn it once and use it everywhere. The domain sections ([Electrical circuits](../electrical/index.md), [Digital logic](../logic/index.md)) then explain the parts and the behaviour of each domain.
+These pages cover what works the same in every domain: electrical circuits, digital logic, PLC and, later, pneumatics, hydraulics and electronics. Learn it once and use it everywhere. The domain sections ([Electrical circuits](../electrical/index.md), [Digital logic](../logic/index.md), [PLC](../plc/index.md)) then explain the parts and the behaviour of each domain.
 
 <figure markdown="span">
   ![The main window with an example open: the ribbon at the top, the sheet in the middle, the component browser on the left and the properties on the right](../assets/media/light/main-window.png){ width="600" }

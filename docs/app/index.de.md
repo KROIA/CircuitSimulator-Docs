@@ -5,7 +5,7 @@ description: "So arbeiten Sie mit Circuit Simulator in jedem Fachgebiet: Navigat
 
 # Arbeiten mit der App
 
-Diese Seiten beschreiben, was in allen Fachgebieten gleich funktioniert: in elektrischen Schaltungen, in der digitalen Logik und später auch in Pneumatik, Hydraulik und Elektronik. Einmal gelernt, überall genutzt. Die Bauteile und das Verhalten der einzelnen Fachgebiete erklären deren eigene Abschnitte ([Elektrische Schaltungen](../electrical/index.md), [Digitale Logik](../logic/index.md)).
+Diese Seiten beschreiben, was in allen Fachgebieten gleich funktioniert: in elektrischen Schaltungen, in der digitalen Logik, in der SPS und später auch in Pneumatik, Hydraulik und Elektronik. Einmal gelernt, überall genutzt. Die Bauteile und das Verhalten der einzelnen Fachgebiete erklären deren eigene Abschnitte ([Elektrische Schaltungen](../electrical/index.md), [Digitale Logik](../logic/index.md), [SPS](../plc/index.md)).
 
 <figure markdown="span">
   ![Das Hauptfenster mit einem geöffneten Beispiel: oben das Menüband, in der Mitte das Blatt, links der Bauteilbrowser, rechts die Eigenschaften](../assets/media/light/main-window.png){ width="600" }

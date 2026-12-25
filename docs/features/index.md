@@ -13,6 +13,7 @@ Circuit Simulator is built from feature packages. Electrical circuits and digita
 | [:material-gate-and: Logic](logic.md) | Available, free | Free |
 | [:material-robot-outline: AI assistant](ai.md) | Available, needs a licence | Free for now |
 | [:material-movie-open-outline: Visualisation](visualisation.md) (assemblies, scenes) | Available, needs a licence to edit | Free for now |
+| [:material-memory: PLC](plc.md) (Ladder, FBD, I/O modules) | Available, needs a licence to edit | Free for now |
 | :material-weather-windy: Pneumatics | [Planned for 0.10](../roadmap.md) | – |
 | :material-water-pump: Hydraulics | [Planned for 0.11](../roadmap.md) | – |
 | :material-chip: Electronics | [Planned for 0.13](../roadmap.md) | – |
@@ -36,6 +37,12 @@ Circuit Simulator is built from feature packages. Electrical circuits and digita
     ---
 
     Ask about your project or let the assistant build a circuit. You decide what stays.
+
+-   :material-memory:{ .lg .middle } **[PLC](plc.md)**
+
+    ---
+
+    A PLC with I/O modules, programmed in Ladder or FBD, with monitoring and forcing.
 
 </div>
 

@@ -102,7 +102,13 @@ Rules for every scene:
 | `logic-component-browser`, `logic-and-gate`, `logic-clock-scope`, `logic-numeric-displays`, `logic-x-z`, `logic-value-badge`, `logic-dark-legend`, `logic-traffic-scope`, `logic-bridges`, `logic-function-blocks` | png | (ported; the file names the old suite wrote) Since 0.12.0 the scenes that draw on a new project set its sheet to Logic first; `logic-bridges` shows the logic contactor in a split tab, the Electrical sheet Main left and Main – Logic right (1600 × 900). |
 | `logic` | gif | (ported animation) |
 
+## PLC
+
+| Scene | Kind | Shows |
+|---|---|---|
+| `plc-hardware`, `plc-cpu-menu`, `plc-program-sheet`, `plc-symbol-table`, `plc-monitor`, `plc-forcing`, `plc-ribbon-simulation`, `plc-scope`, `plc-io-list` | png | PLC feature page, PLC overview and the tutorial Star-delta on a PLC (scene `plc`; the example plc-stardelta.csim, not made yet). The sheet Main zoomed on the PLC A1 (CPU, DI 8, DQ 4 relay) with the I/O labels `%I0.0 Stop` ... `%Q0.3 H1_Fault` and the wires to S0, S1, Q0 13-14, K1, K2, K3, H1 (1600 × 900); the CPU's context menu with New PLC Program and Symbol Table (crop about 400 × 300); the program sheet PLC A1 in edit mode with its five networks, the PLC ribbon on the Insert tab (groups Ladder, Boxes, Network), the Component Browser set to PLC and Properties of a contact with the Operand completion open (1600 × 900); the Symbol table panel in edit mode with the eight symbols and their comments (1600 × 380); PLC A1 while simulating in star (Q0 on, S1 pressed, about 2 s in): networks 1 and 3 conducting green, network 4 dashed, the TON's ET badge, the Symbol table's Monitor column (1600 × 900); the same sheet with `%I0.0` forced to 0 (the F marker at the contact Stop, K1 dropped, *Forcing active* in the status bar) and the Operate menu open on the contact with Force A1.%I0.0 to 1 / Unforce A1.%I0.0 (1600 × 900); the Simulation tab on PLC A1 with the group PLC: PLC RUN, PLC STOP (ribbon only); the Scope with the lanes A1.%Q0.1 and A1.%Q0.2 over 8 s, star then delta without overlap (1600 × 380); the I/O list page of the PDF export (12 rows: %I0.0..%I0.7, %Q0.0..%Q0.3; A4 page or table crop about 1200 × 500). |
+
 ## Future domains
 
-Pneumatics (0.10.0), hydraulics (0.11.0), PLC (0.12.0) and electronics (0.13.0) get their scenes when their
-milestone is planned. Until then the roadmap page uses no screenshots.
+Pneumatics, hydraulics and electronics get their scenes when their milestone is planned. Until then the roadmap
+page uses no screenshots.

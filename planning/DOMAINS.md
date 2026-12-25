@@ -8,7 +8,8 @@ projects, libraries, simulation control, scripts and the AI assistant are shared
 | Using the app | `docs/app/` | everything that works the same in every domain |
 | Electrical circuits | `docs/electrical/` | domain section |
 | Digital logic | `docs/logic/` | domain section |
-| Pneumatics (0.10), Hydraulics (0.11), PLC (0.12), Electronics (0.13) | `docs/pneumatics/`, `docs/hydraulics/`, `docs/plc/`, `docs/electronics/` | created when the domain ships; until then only `roadmap.md` mentions them |
+| PLC (0.18) | `docs/plc/` | domain section (overview and the tutorial Star-delta on a PLC; the feature page `features/plc.md` is the F1 page and holds the concept and reference parts for now) |
+| Pneumatics, Hydraulics, Electronics | `docs/pneumatics/`, `docs/hydraulics/`, `docs/electronics/` | created when the domain ships; until then only `roadmap.md` mentions them |
 
 ## Layout of a domain section
 

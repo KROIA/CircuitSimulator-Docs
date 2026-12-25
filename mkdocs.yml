@@ -123,6 +123,7 @@ plugins:
             Automation: Automatisierung
             Electrical circuits: Elektrische Schaltungen
             Digital logic: Digitale Logik
+            PLC: SPS
             Roadmap: Roadmap
             Reference: Referenz
 
@@ -147,7 +148,7 @@ markdown_extensions:
       emoji_index: !!python/name:material.extensions.emoji.twemoji
       emoji_generator: !!python/name:material.extensions.emoji.to_svg
 
-# Domains (Electrical circuits, Digital logic, later Pneumatics, Hydraulics, Electronics) each get
+# Domains (Electrical circuits, Digital logic, PLC, later Pneumatics, Hydraulics, Electronics) each get
 # their own tab with the same layout: overview (index.md), tutorials, then the parts reference.
 # What every domain shares (drawing, projects, libraries, simulation, AI, scripts) is in "Using the app".
 # The app's own docs (CircuitSimulator/docs/user/*.md, lines "Docs site: ...") name these titles;
@@ -160,6 +161,7 @@ nav:
       - features/logic.md
       - features/ai.md
       - features/visualisation.md
+      - features/plc.md
   - Getting started:
       - getting-started/index.md
       - getting-started/first-circuit.md
@@ -213,6 +215,9 @@ nav:
       - logic/plc-input-to-contactor.md
       - logic/iec-function-blocks.md
       - logic/parts.md
+  - PLC:
+      - plc/index.md
+      - plc/star-delta-on-a-plc.md
   - Reference:
       - reference/index.md
       - reference/commands.md

@@ -1,0 +1,47 @@
+---
+title: "PLC"
+description: "Simulate a PLC: a CPU with I/O modules on the Electrical sheet, its program in Ladder or FBD, the scan cycle, monitoring and forcing."
+---
+
+# PLC
+
+The PLC domain simulates a programmable logic controller. The **CPU** and its **I/O modules** are parts on the Electrical sheet, wired to buttons, contactors and lamps. The program is drawn in **Ladder** (LAD) or **FBD** on **program sheets** that belong to the CPU. The CPU runs it in a fixed scan cycle: read the inputs, run the networks, write the outputs.
+
+<figure markdown="span">
+  ![The program sheet PLC A1 of the example Star-delta on a PLC while the motor runs in star](../assets/media/light/plc-monitor.png){ width="600" }
+</figure>
+
+## What the PLC domain covers
+
+- **Hardware**: CPU 24 V DC, DI 8, DQ 8 (0.5 A), DQ 4 relay, AI 2 and AQ 2 (0–10 V). The CPU and its modules are one device with one tag, for example `A1`.
+- **Addresses**: `%I0.0`, `%Q0.0`, `%M0.0`, words `%IW64`, double words `%MD8`; outside the program `A1.%Q0.0` or `A1."Start"`.
+- **Symbol table**: names for addresses, filled from the wiring with **Symbols from Wiring**.
+- **Ladder and FBD**: contacts, coils, edges, timers, counters, flip-flops, compare, math and scaling.
+- **Simulation**: scan cycle, RUN/STOP with cold restart, monitoring, forcing, PLC operands in the Scope.
+- **Checks and reports**: PLC checks when the simulation starts, the I/O list in print, PDF, Excel and CSV.
+
+All details are on the feature page [PLC](../features/plc.md).
+
+## Start here
+
+<div class="grid cards" markdown>
+
+-   :material-ladder:{ .lg .middle } **[Star-delta on a PLC](star-delta-on-a-plc.md)**
+
+    ---
+
+    Tutorial: the star-delta starter with a PLC, its symbol table and five Ladder networks; monitor and force it.
+
+-   :material-memory:{ .lg .middle } **[PLC feature](../features/plc.md)**
+
+    ---
+
+    Hardware, addresses, symbol table, Ladder and FBD, scan cycle, forcing, I/O list and licence.
+
+</div>
+
+## Related pages
+
+- [Digital logic](../logic/index.md): logic circuits with interface pairs, without a scan cycle.
+- [Star-delta starter](../electrical/star-delta.md): the same starter with a timer relay.
+- [Scope and timing diagram](../app/scope-and-timing-diagram.md): record PLC operands over time.

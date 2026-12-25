@@ -1,0 +1,179 @@
+---
+title: "PLC"
+description: "Simulate a PLC: CPU and I/O modules on the schematic, a symbol table, programs in Ladder (LAD) and FBD, a fixed scan cycle, monitoring and forcing."
+---
+
+# PLC
+
+With the **PLC** feature, a programmable logic controller runs your control circuit. You place the CPU and its I/O modules on the Electrical sheet, give the addresses names in the **symbol table**, and draw the program in **Ladder** (LAD) or **FBD** on its own **program sheets**. When you simulate, the program shows its power flow and values, and you can force inputs and outputs.
+
+<figure markdown="span">
+  ![The program sheet PLC A1 of the example Star-delta on a PLC while the motor runs in star: the conducting contacts and coils are green, the TON shows its elapsed time](../assets/media/light/plc-monitor.png){ width="800" }
+</figure>
+
+## Highlights
+
+- **PLC hardware**: CPU 24 V DC, digital input module DI 8, transistor output module DQ 8 (0.5 A), relay output module DQ 4, analog modules AI 2 and AQ 2 (0–10 V).
+- **Addresses** as on a real PLC: `%I0.0`, `%Q1.7`, `%M0.0`, words `%IW64`, double words `%MD8`.
+- **Symbol table** per CPU, filled from the wiring with one click.
+- **Ladder (LAD) and FBD**: contacts, coils, set and reset coils, edges, TON, TOF, TP, CTU, CTD, CTUD, SR, RS, compare, math, MOVE, NORM_X and SCALE_X.
+- **Fixed scan cycle**: read inputs, run the networks, write outputs. Tests and grading always give the same result.
+- **Monitoring and forcing** while the simulation runs, RUN/STOP, and PLC operands in the Scope.
+- **I/O list** in print, PDF, Excel and CSV.
+
+## The hardware
+
+The PLC parts are in the standard library **Electrical basics**, category **PLC**. Place them on an Electrical sheet and wire them like other parts.
+
+| Part | What it does |
+|---|---|
+| PLC CPU 24 V DC | Runs the program. Supply L+ and M. It runs only from 19.2 V; below that it is in STOP. Parameter **Cycle time**, 1 to 1000 ms, default 10 ms. LEDs for RUN, STOP and forcing. |
+| PLC input module DI 8 × 24 V DC | 8 inputs: 1 from 15 V, 0 below 5 V. |
+| PLC output module DQ 8 × 24 V DC 0.5 A | 8 transistor outputs with their own L+ and M. An overload above 0.5 A switches the output off after 10 ms. |
+| PLC relay output module DQ 4 × relay | 4 relay contacts (n.11 to n.14). They close 10 ms after the output goes to 1 and open 5 ms after it goes to 0. |
+| PLC analog input module AI 2 × 0–10 V | 0 to 10 V reads as 0 to 27648. |
+| PLC analog output module AQ 2 × 0–10 V | 0 to 27648 gives 0 to 10 V. |
+
+The CPU and its modules are **one device** with one tag, for example **A1**. A new module joins the only CPU of the block and takes the next free **Start address** (digital from 0, analog from 64). You can change the start address in **Properties**. On the sheet each channel shows its address and symbol, for example `%I0.0 Stop`.
+
+<figure markdown="span">
+  ![The Electrical sheet of the example: the PLC A1 with CPU, DI 8 and DQ 4 relay, the I/O labels at the channels](../assets/media/light/plc-hardware.png){ width="800" }
+</figure>
+
+Right-click the CPU for **New PLC Program** and **Symbol Table**.
+
+<figure markdown="span">
+  ![The context menu of the CPU A1 with New PLC Program and Symbol Table](../assets/media/light/plc-cpu-menu.png){ width="400" }
+</figure>
+
+## Addresses
+
+| Address | Meaning |
+|---|---|
+| `%I0.0` | input bit: byte 0, bit 0 |
+| `%Q1.7` | output bit: byte 1, bit 7 |
+| `%M0.0` | marker bit: memory inside the CPU |
+| `%IW64`, `%QW64`, `%MW10` | word (INT); the byte number is even |
+| `%MD8` | double word (REAL); the byte number is divisible by 4 |
+
+Bytes go from 0 to 127, bits from 0 to 7. Words and bits of one area overlap: `%MW0` holds `%M0.0` to `%M1.7`. German PLCs write E and A instead of I and Q; Circuit Simulator always writes `%I` and `%Q`.
+
+Outside the program (Scope, scripts, stimulus files) you name an operand with the CPU's tag in front: `A1.%Q0.0`, or with a symbol in double quotes: `A1."K1_Line"`.
+
+In the program you can also write `TRUE`, `FALSE`, numbers and times such as `T#5s`.
+
+## Symbol table
+
+A symbol gives an address a name, for example `Start` for `%I0.1`. Open the table with **Symbol Table** on the CPU.
+
+<figure markdown="span">
+  ![The Symbol table panel of A1 with its eight symbols, addresses, types and comments](../assets/media/light/plc-symbol-table.png){ width="800" }
+</figure>
+
+- The columns are **Name**, **Address**, **Type** and **Comment**. The type follows from the address.
+- **Add** adds a symbol at the first free marker bit; **Remove** removes the selected ones.
+- **Symbols from Wiring** adds a symbol for every wired channel that has none, named after the device at the other end, for example `K1`.
+
+A symbol name has the letters A to Z, digits and `_`, at most 64 characters. It does not start with a digit. Names and addresses must be unique per CPU. When you rename a symbol, every operand of the program follows.
+
+## Program sheets and networks
+
+Each CPU has one or more **program sheets**. Make one with **New PLC Program** on the CPU, or with **Insert → Network → New Program Sheet** on a program sheet. On a program sheet the ribbon and the Component Browser switch to the **PLC** domain.
+
+<figure markdown="span">
+  ![The program sheet PLC A1 with five Ladder networks and the PLC ribbon with the groups Ladder, Boxes and Network](../assets/media/light/plc-program-sheet.png){ width="800" }
+</figure>
+
+A **network** is one group of connected elements. The CPU runs the networks of its program sheets in page order, on each sheet from top to bottom, then left to right. **New Network** places a new left and right rail below the last network.
+
+### Ladder (LAD)
+
+A Ladder network starts at the **left rail**. Contacts in series are AND, contacts in parallel are OR; the coil is at the right. The **Insert** tab has the groups:
+
+- **Ladder**: Left Rail, NO Contact, NC Contact, Coil; the arrow of a button lists all its elements: *Right rail* under Left Rail, the edge contacts under NO Contact, *Negated coil*, *Set coil* and *Reset coil* under Coil;
+- **Boxes**: TON (TOF, TP), CTU (CTD, CTUD), R_TRIG (F_TRIG), SR (RS);
+- **Network**: New Network, New Program Sheet.
+
+A Ladder network must be made of series and parallel connections. A bridge between two branches stops the start of the simulation, and the Messages panel shows where it is.
+
+### FBD
+
+In FBD you wire boxes: AND, OR, XOR, NOT, compare (EQ, NE, GT, GE, LT, LE), math (ADD, SUB, MUL, DIV, LIMIT), MOVE, NORM_X, SCALE_X, timers and counters. **Read variable** brings an operand into the network, **Write variable** writes a result. An FBD network runs in the order of its data flow; a loop without a memory element is refused.
+
+### Operands
+
+Each contact, coil and variable has the parameter **Operand** in **Properties**. Type an address or a symbol; the field suggests the symbols of the CPU.
+
+## The scan cycle
+
+The CPU works in a fixed **cycle**: it reads all inputs, runs all networks in order, and writes all outputs. The **Cycle time** sets how often. A change at an input reaches an output after at most one cycle time plus one simulation step. The scan takes no time, so a project always gives the same result.
+
+## RUN, STOP and cold restart
+
+The CPU starts in RUN. Click the CPU on the Electrical sheet while the simulation runs, or use **Simulation → PLC → PLC RUN** and **PLC STOP** on a program sheet.
+
+In STOP all outputs are 0; the inputs are still read. Going from STOP to RUN is a **cold restart**: markers, timers, counters and edges start from 0.
+
+## Monitoring
+
+While the simulation runs:
+
+- contacts and coils that pass power are solid green with a light background; the others are dashed blue;
+- words and real numbers show their value in a badge, for example the elapsed time of a timer;
+- the Symbol table has the column **Monitor** with the value of each symbol.
+
+## Forcing
+
+**Forcing** holds an input or output at a value, whatever the circuit or the program does.
+
+- Right-click a contact, coil or variable: **Force A1.%I0.0 to 0** (or 1), **Unforce A1.%I0.0**.
+- Or type a value in the **Force** column of the Symbol table, or use its buttons **Force** and **Unforce**.
+
+A forced input is set before the program runs, a forced output after it. Markers cannot be forced. A forced operand shows an **F**; the status bar shows **Forcing active**, and the force LED of the CPU is on. All forces end when the simulation stops. Forcing and RUN/STOP are recorded and replayed like your other operations.
+
+<figure markdown="span">
+  ![The input %I0.0 forced to 0: the contact shows the F marker, the status bar shows Forcing active](../assets/media/light/plc-forcing.png){ width="800" }
+</figure>
+
+## Scope
+
+**Add A1.%Q0.1 to Scope** in the context menu, or **Add to Scope** in the Symbol table, records an operand. A bit is a logic lane, a word a number lane. These lanes are for the current session only and are not saved.
+
+<figure markdown="span">
+  ![The Scope with the lanes A1.%Q0.1 and A1.%Q0.2: star for 5 s, then delta](../assets/media/light/plc-scope.png){ width="800" }
+</figure>
+
+## Checks
+
+These errors stop the start of the simulation: a Ladder network that is not series-parallel, an FBD loop, an unknown operand, and an FBD connection driven by two outputs.
+
+These warnings are listed in **Project Settings**, tab **ERC**, where you can set each to Off, Info, Warning or Error: *PLC program sheet without a CPU*, *PLC operand of the wrong type*, *PLC output written by several coils*, *PLC address without an I/O module*, *PLC I/O modules on the same addresses*.
+
+Spare module channels without a wire do not warn as unconnected pins.
+
+## I/O list
+
+The **I/O list** has one row per module channel: address, symbol, type, comment, module, terminal, connected device and location. Its pages follow the bill of materials and the wire list in print and PDF. **File → Export Reports...** with **BOM and wire list** adds it to the Excel workbook. On the command line: `CircuitSimCli --project my.csim --export-report plcio io.xlsx`.
+
+<figure markdown="span">
+  ![The I/O list of the example with 12 rows](../assets/media/light/plc-io-list.png){ width="800" }
+</figure>
+
+## AI assistant
+
+On a program sheet the AI assistant reads the program as text (for example `%Q0.0 := (%I0.1 OR %Q0.0) AND %I0.0`), the symbol table and the I/O list. It adds symbols and networks and places and wires contacts, coils and boxes, all as one AI edit that you accept or reject. In an exercise in **Tutor** mode it explains the program, but does not force or read the live values. See [AI assistant](../app/ai-assistant.md).
+
+## Example
+
+**File → Open Example → PLC → Star-delta on a PLC**: the star-delta starter with the PLC A1 (DI 8, DQ 4 relay) and five Ladder networks. The tutorial [Star-delta on a PLC](../plc/star-delta-on-a-plc.md) walks through it.
+
+## Licence
+
+Opening, viewing, simulating, monitoring, forcing, RUN/STOP, tests and grading are free. Editing program sheets and the symbol table, and placing PLC hardware, need a licence with the **PLC** feature; the feature is free of charge. Without it, the electrical circuit stays editable, so a project with a PLC never becomes view-only.
+
+## Related pages
+
+- [PLC overview](../plc/index.md): the PLC domain in short.
+- [Star-delta on a PLC](../plc/star-delta-on-a-plc.md): the tutorial.
+- [Digital logic](../logic/index.md): logic circuits with interface pairs, an alternative to a PLC.
+- [Scope and timing diagram](../app/scope-and-timing-diagram.md): record signals over time.

@@ -17,6 +17,7 @@ Draw a schematic, press ++space++ and your circuit comes alive. Push the start b
 <div class="domain-chips" markdown>
 [:material-flash: Electrical circuits](electrical/index.md){ .domain-chip }
 [:material-gate-and: Digital logic](logic/index.md){ .domain-chip }
+[:material-cog-transfer-outline: PLC](plc/index.md){ .domain-chip }
 [:material-weather-windy: Pneumatics](roadmap.md){ .domain-chip .is-planned title="Planned for 0.10" }
 [:material-water-pump: Hydraulics](roadmap.md){ .domain-chip .is-planned title="Planned for 0.11" }
 [:material-chip: Electronics](roadmap.md){ .domain-chip .is-planned title="Planned for 0.13" }
@@ -158,6 +159,12 @@ AC and DC control circuits: contactors, motors, timers, protection and measureme
 Gates, flip-flops, counters, timers and IEC 61131-3 function blocks.
 </div>
 
+<div class="card domain-card" markdown>
+:material-cog-transfer-outline:{ .lg } **[PLC](plc/index.md)** <span class="status-badge">Available</span>
+
+A PLC CPU with I/O modules, programmed in Ladder or FBD, with monitoring and forcing.
+</div>
+
 <div class="card domain-card is-planned" markdown>
 :material-weather-windy:{ .lg } **[Pneumatics](roadmap.md)** <span class="status-badge">Planned · 0.10</span>
 
@@ -168,12 +175,6 @@ ISO 1219 valves and cylinders, displacement-step diagrams, electro-pneumatics.
 :material-water-pump:{ .lg } **[Hydraulics](roadmap.md)** <span class="status-badge">Planned · 0.11</span>
 
 Pumps, valves, cylinders and motors on the same engine as pneumatics.
-</div>
-
-<div class="card domain-card is-planned" markdown>
-:material-cog-transfer-outline:{ .lg } **[PLC](roadmap.md)** <span class="status-badge">Planned · 0.12</span>
-
-PLC blocks with inputs and outputs, GRAFCET sequences.
 </div>
 
 <div class="card domain-card is-planned" markdown>
