@@ -2267,6 +2267,168 @@
             "scene": "exercise-grading",
             "theme": "dark",
             "width": 860
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 900,
+            "kind": "png",
+            "scene": "plc-hardware",
+            "theme": "light",
+            "width": 1600
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 900,
+            "kind": "png",
+            "scene": "plc-hardware",
+            "theme": "dark",
+            "width": 1600
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 504,
+            "kind": "png",
+            "scene": "plc-cpu-menu",
+            "theme": "light",
+            "width": 480
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 504,
+            "kind": "png",
+            "scene": "plc-cpu-menu",
+            "theme": "dark",
+            "width": 480
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 900,
+            "kind": "png",
+            "scene": "plc-program-sheet",
+            "theme": "light",
+            "width": 1600
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 900,
+            "kind": "png",
+            "scene": "plc-program-sheet",
+            "theme": "dark",
+            "width": 1600
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 340,
+            "kind": "png",
+            "scene": "plc-symbol-table",
+            "theme": "light",
+            "width": 1600
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 340,
+            "kind": "png",
+            "scene": "plc-symbol-table",
+            "theme": "dark",
+            "width": 1600
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 1000,
+            "kind": "png",
+            "scene": "plc-monitor",
+            "theme": "light",
+            "width": 1600
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 1000,
+            "kind": "png",
+            "scene": "plc-monitor",
+            "theme": "dark",
+            "width": 1600
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 1000,
+            "kind": "png",
+            "scene": "plc-forcing",
+            "theme": "light",
+            "width": 1600
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 1000,
+            "kind": "png",
+            "scene": "plc-forcing",
+            "theme": "dark",
+            "width": 1600
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 156,
+            "kind": "png",
+            "scene": "plc-ribbon-simulation",
+            "theme": "light",
+            "width": 1600
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 156,
+            "kind": "png",
+            "scene": "plc-ribbon-simulation",
+            "theme": "dark",
+            "width": 1600
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 192,
+            "kind": "png",
+            "scene": "plc-scope",
+            "theme": "light",
+            "width": 1600
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 192,
+            "kind": "png",
+            "scene": "plc-scope",
+            "theme": "dark",
+            "width": 1600
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 323,
+            "kind": "png",
+            "scene": "plc-io-list",
+            "theme": "light",
+            "width": 1516
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 323,
+            "kind": "png",
+            "scene": "plc-io-list",
+            "theme": "dark",
+            "width": 1516
         }
     ],
     "generator": "DocMediaGenerator",
