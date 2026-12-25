@@ -144,7 +144,7 @@ Mit ++"Strg"+z++ machen Sie die Änderung rückgängig.
 
 ## 10. Die E/A-Liste ausgeben
 
-**Datei → Exportieren...** mit **Stückliste und Verbindungsliste anhängen** hängt auch die E/A-Liste nach der Stückliste und der Verbindungsliste an. Sie hat eine Zeile je Kanal: Adresse, Symbol, Typ, Kommentar, Baugruppe, Anschluss, das angeschlossene Betriebsmittel und seinen Ort. Auf der Kommandozeile schreibt
+**Datei → Exportieren...** mit **Stückliste, Verbindungsliste und E/A-Liste anhängen** hängt auch die E/A-Liste nach der Stückliste und der Verbindungsliste an. Sie hat eine Zeile je Kanal: Adresse, Symbol, Typ, Kommentar, Baugruppe, Anschluss, das angeschlossene Betriebsmittel und seinen Ort. Auf der Kommandozeile schreibt
 
 ```
 CircuitSimCli --project :/examples/plc-stardelta.csim --export-report plcio ea.csv

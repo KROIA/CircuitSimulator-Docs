@@ -144,7 +144,7 @@ Press **Ctrl+Z** to undo the change.
 
 ## 10. Print the I/O list
 
-**File → Export...** with **Include BOM and wire list** adds the I/O list after the bill of materials and the wire list. It has one row per channel: address, symbol, type, comment, module, terminal, the connected device and its place. On the command line:
+**File → Export...** with **Include BOM, wire list and I/O list** adds the I/O list after the bill of materials and the wire list. It has one row per channel: address, symbol, type, comment, module, terminal, the connected device and its place. On the command line:
 
 ```
 CircuitSimCli --project :/examples/plc-stardelta.csim --export-report plcio io.csv
