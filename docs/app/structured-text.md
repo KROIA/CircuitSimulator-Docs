@@ -124,7 +124,7 @@ Fix the code, then switch the CPU to STOP and back to RUN, or start the simulati
 
 ## While the simulation runs
 
-- Each line of the ST editor shows its value after the last scan, for example `= 42.5`. The value is grey when the line did not run in the last scan, for example the other branch of an IF.
+- Each line of the ST editor shows its value after the last scan, for example `= 42.5`. A BOOL shows as `TRUE` or `FALSE`. An assignment shows the value it wrote; a line that calls a function block instance, such as `DryRun(IN := ..., PT := T#10s);`, shows the instance's main output (`Q`; `QU` for CTUD, `Q1` for SR and RS), not the last input it set. When the line did not run in the last scan, for example the other branch of an IF, it keeps the value of the scan it last ran in, drawn grey; a line that has not run since the start shows no value.
 - The ST block on the sheet shows **RUN** or **STOP** in its top right corner.
 - Right-click an operand in the editor. The menu names the operand in the CPU's notation, for example for `Ack`: **Force A1.%I0.0** (a bit to the opposite of its value, a word at its value), **Unforce A1.%I0.0** and **Add A1.%I0.0 to Scope**. Only inputs and outputs can be forced. Local variables cannot be forced and cannot go to the Scope; their values show only in the editor.
 

@@ -124,7 +124,7 @@ Korrigieren Sie den Code, schalten Sie dann die CPU auf STOP und wieder auf RUN,
 
 ## Während die Simulation läuft
 
-- Jede Zeile des ST-Editors zeigt ihren Wert nach dem letzten Zyklus, zum Beispiel `= 42,5`. Der Wert ist grau, wenn die Zeile im letzten Zyklus nicht ausgeführt wurde, zum Beispiel im anderen Zweig eines IF.
+- Jede Zeile des ST-Editors zeigt ihren Wert nach dem letzten Zyklus, zum Beispiel `= 42,5`. Ein BOOL erscheint als `TRUE` oder `FALSE`. Eine Zuweisung zeigt den geschriebenen Wert; eine Zeile, die eine Funktionsbaustein-Instanz aufruft, etwa `DryRun(IN := ..., PT := T#10s);`, zeigt den Hauptausgang der Instanz (`Q`; `QU` bei CTUD, `Q1` bei SR und RS), nicht den zuletzt gesetzten Eingang. Wurde die Zeile im letzten Zyklus nicht ausgeführt, zum Beispiel im anderen Zweig eines IF, behält sie grau den Wert des Zyklus, in dem sie zuletzt lief; eine Zeile, die seit dem Start noch nicht lief, zeigt keinen Wert.
 - Der ST-Baustein auf dem Blatt zeigt oben rechts **RUN** oder **STOP**.
 - Klicken Sie mit der rechten Maustaste auf einen Operanden im Editor. Das Menü nennt den Operanden in der Schreibweise der CPU, zum Beispiel für `Ack`: **A1.%I0.0 forcen** (ein Bit auf das Gegenteil seines Werts, ein Wort auf seinen Wert), **Forcen von A1.%I0.0 aufheben** und **A1.%I0.0 zum Oszilloskop hinzufügen**. Nur Eingänge und Ausgänge können geforct werden. Lokale Variablen können weder geforct werden noch ins Oszilloskop; ihre Werte stehen nur im Editor.
 
