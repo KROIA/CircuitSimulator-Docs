@@ -97,7 +97,13 @@ Save the project: since version 0.19, PLC lanes, steps included, are saved with 
 
 Switch `S2` on: when the chart is in step 0, it goes to step 7, and the amber car light flashes. A request with `S1` is now ignored, because `Request AND NOT Night` is false. Switch `S2` off: within 0.5 s the chart goes back to step 0, because the transition `NOT Night` after step 8 clears.
 
-You can also force the input instead of using the switch. Right-click the CPU of `A1` on the sheet **Main** and choose **Symbol Table**. In the row `Night`, type 1 in the column **Force**. The status bar shows **Forcing active**, and the chart goes to night mode, whatever `S2` says. Click **Unforce** to end the force. All forces end when you stop the simulation.
+You can also force the input instead of using the switch. On the sheet **PLC A1**, right-click the transition `Request AND NOT Night` after step 0 and choose **Force A1.%I0.1 to 1** (`%I0.1` is `Night`). The status bar shows **Forcing active**, and the chart goes to night mode, whatever `S2` says. Right-click the transition again and choose **Unforce A1.%I0.1** to end the force. All forces end when you stop the simulation.
+
+<figure markdown="span">
+  ![The context menu of the transition Request AND NOT Night while the simulation runs: Force to 1, Force to 0 and Add to Scope for A1.%I0.0 (Request) and for A1.%I0.1 (Night)](../assets/media/light/grafcet-transition-menu.png){ width="500" }
+</figure>
+
+The Symbol table does the same: right-click the CPU of `A1` on the sheet **Main**, choose **Symbol Table**, and type 1 in the column **Force** of the row `Night`.
 
 Steps themselves cannot be forced: you force the inputs, and the chart follows.
 

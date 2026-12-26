@@ -108,7 +108,7 @@ Each contact, coil and variable has the parameter **Operand** in **Properties**.
 
 ### GRAFCET and Structured Text
 
-The tab **GRAFCET / ST** of a program sheet has **New Chart**, **Append Step** (key ++n++), the GRAFCET elements and the **ST Block**. A chart and each ST block are networks of their own; they share a sheet with Ladder and FBD networks, but must not touch them.
+The tab **GRAFCET / ST** of a program sheet has **New GRAFCET Chart**, **Append Step** (key ++n++), the GRAFCET elements and **New ST Block**. A chart and each ST block are networks of their own; they share a sheet with Ladder and FBD networks, but must not touch them.
 
 <figure markdown="span">
   ![The GRAFCET / ST tab with the groups GRAFCET and ST](../assets/media/light/grafcet-ribbon.png){ width="800" }
@@ -160,7 +160,7 @@ A forced input is set before the program runs, a forced output after it. Markers
 
 These errors stop the start of the simulation: a Ladder network that is not series-parallel, an FBD loop, an unknown operand, and an FBD connection driven by two outputs.
 
-These warnings are listed in **Project Settings**, tab **ERC**, where you can set each to Off, Info, Warning or Error: *PLC program sheet without a CPU*, *PLC operand of the wrong type*, *PLC output written by several coils*, *PLC address without an I/O module*, *PLC I/O modules on the same addresses*.
+These warnings are listed in **Project Settings**, tab **ERC**, where you can set each to Off, Info, Warning or Error: *PLC program sheet without a CPU*, *PLC operand of the wrong type*, *PLC output written in several places* (coils, GRAFCET actions, ST assignments), *PLC address without an I/O module*, *PLC I/O modules on the same addresses*, and since 0.19 the GRAFCET and ST warnings *GRAFCET chart without an initial step*, *GRAFCET step no transition leads to*, *GRAFCET transition without a receptivity*, *PLC symbol named like a GRAFCET step* and *ST CASE label covered twice*.
 
 Spare module channels without a wire do not warn as unconnected pins.
 

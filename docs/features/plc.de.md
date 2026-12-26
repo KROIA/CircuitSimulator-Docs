@@ -108,7 +108,7 @@ Jeder Kontakt, jede Spule und jede Variable hat in **Eigenschaften** den Paramet
 
 ### GRAFCET und Strukturierter Text
 
-Die Registerkarte **GRAFCET / ST** eines Programmblatts hat **Neue Ablaufkette**, **Schritt anhängen** (Taste ++n++), die GRAFCET-Elemente und den **ST-Baustein**. Eine Ablaufkette und jeder ST-Baustein sind eigene Netzwerke; sie teilen sich ein Blatt mit KOP- und FUP-Netzwerken, dürfen sie aber nicht berühren.
+Die Registerkarte **GRAFCET / ST** eines Programmblatts hat **Neue GRAFCET-Ablaufkette**, **Schritt anhängen** (Taste ++n++), die GRAFCET-Elemente und **Neuer ST-Baustein**. Eine Ablaufkette und jeder ST-Baustein sind eigene Netzwerke; sie teilen sich ein Blatt mit KOP- und FUP-Netzwerken, dürfen sie aber nicht berühren.
 
 <figure markdown="span">
   ![Die Registerkarte GRAFCET / ST mit den Gruppen GRAFCET und ST](../assets/media/light/grafcet-ribbon.png){ width="800" }
@@ -160,7 +160,7 @@ Ein geforcter Eingang wird vor dem Programm gesetzt, ein geforcter Ausgang danac
 
 Diese Befunde verhindern den Start der Simulation: ein KOP-Netzwerk, das nicht aus Reihen- und Parallelschaltungen besteht, eine FUP-Schleife, ein unbekannter Operand und eine FUP-Verbindung, die von zwei Ausgängen getrieben wird.
 
-Diese Warnungen stehen in **Projekteinstellungen**, Registerkarte **ERC**, wo Sie jede auf Aus, Info, Warnung oder Fehler stellen: *SPS-Programmblatt ohne CPU*, *SPS-Operand mit falschem Typ*, *SPS-Ausgang von mehreren Spulen geschrieben*, *SPS-Adresse ohne E/A-Baugruppe*, *SPS-E/A-Baugruppen auf denselben Adressen*.
+Diese Warnungen stehen in **Projekteinstellungen**, Registerkarte **ERC**, wo Sie jede auf Aus, Info, Warnung oder Fehler stellen: *SPS-Programmblatt ohne CPU*, *SPS-Operand mit falschem Typ*, *SPS-Ausgang an mehreren Stellen geschrieben* (Spulen, GRAFCET-Aktionen, ST-Zuweisungen), *SPS-Adresse ohne E/A-Baugruppe*, *SPS-E/A-Baugruppen auf denselben Adressen*, und seit 0.19 die Warnungen zu GRAFCET und ST *GRAFCET-Ablaufkette ohne Anfangsschritt*, *GRAFCET-Schritt, zu dem keine Transition führt*, *GRAFCET-Transition ohne Weiterschaltbedingung*, *SPS-Symbol mit dem Namen eines GRAFCET-Schritts* und *ST-CASE-Marke doppelt abgedeckt*.
 
 Freie Kanäle einer Baugruppe ohne Draht melden keinen offenen Anschluss.
 

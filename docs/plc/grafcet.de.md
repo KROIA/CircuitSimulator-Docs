@@ -24,19 +24,21 @@ Um GRAFCET an einem Beispiel zu lernen, folgen Sie dem Tutorial [Eine Fußgänge
 Auf einem Programmblatt hat das Menüband die Registerkarte **GRAFCET / ST**, nach **Einfügen**. Während die Simulation läuft, ist sie ausgeblendet.
 
 <figure markdown="span">
-  ![Die Registerkarte GRAFCET / ST: die Gruppe GRAFCET mit Neue Ablaufkette, Schritt anhängen, Anfangsschritt, Schritt, Transition, Aktion, Parallelbalken und Sprung, und die Gruppe ST mit ST-Baustein](../assets/media/light/grafcet-ribbon.png){ width="800" }
+  ![Die Registerkarte GRAFCET / ST: die Gruppe GRAFCET mit Neue GRAFCET-Ablaufkette, Schritt anhängen, Anfangsschritt, Schritt, Transition, Aktion, Parallelbalken und Sprung, und die Gruppe ST mit Neuer ST-Baustein](../assets/media/light/grafcet-ribbon.png){ width="800" }
 </figure>
 
 | Schaltfläche | Was sie tut |
 |---|---|
-| **Neue Ablaufkette** | Setzt einen Anfangsschritt, eine Transition und einen Schritt, schon verbunden, unter das unterste Element des Blatts. Der neue Schritt ist ausgewählt. Das Blatt muss zu einer CPU gehören. |
+| **Neue GRAFCET-Ablaufkette** | Setzt einen Anfangsschritt, eine Transition und einen Schritt, schon verbunden, unter das unterste Element des Blatts. Der neue Schritt ist ausgewählt. Das Blatt muss zu einer CPU gehören. |
 | **Schritt anhängen** (++n++) | Setzt den Ablauf unter dem ausgewählten Schritt (eine Transition und ein Schritt) oder der ausgewählten Transition (ein Schritt) fort. Der neue Schritt ist ausgewählt, Sie drücken also für den nächsten wieder ++n++. |
 | **Anfangsschritt**, **Schritt**, **Transition**, **Sprung** | Setzen ein Element. |
 | **Aktion** | Setzt eine Aktion mit dem Bestimmungszeichen N. Der kleine Pfeil listet alle Bestimmungszeichen: N, S, R, P1, P0, D und L. |
 | **Parallelbalken** | Setzt einen Parallelbalken mit 2 Zweigen. Der kleine Pfeil hat die Balken mit 3 und 4 Zweigen. |
-| **ST-Baustein** | Setzt einen ST-Baustein, siehe [Strukturierter Text](../app/structured-text.md). |
+| **Neuer ST-Baustein** | Setzt einen neuen ST-Baustein (`ST1`, `ST2`, ...) unter das unterste Element des Blatts und wählt ihn aus, siehe [Strukturierter Text](../app/structured-text.md). |
 
-Der **Bauteilbrowser** hat dieselben Elemente in der Bibliothek **PLC basics**, Abschnitt **GRAFCET**.
+Der **Bauteilbrowser** hat dieselben Elemente in der Bibliothek **SPS-Grundlagen**, Abschnitt **GRAFCET**.
+
+Ist ein GRAFCET-Element ausgewählt oder die Registerkarte **GRAFCET / ST** aktiv, öffnet ++f1++ diese Seite.
 
 Schritt anhängen fügt am Ende eines Ablaufs an. Geht das ausgewählte Element unten schon weiter, sagt **Meldungen** das: Zeichnen Sie eine Verzweigung von Hand.
 
@@ -112,7 +114,7 @@ Bei D und L steht die Zeit unter dem Aktionskasten, zum Beispiel `T#1s`.
 
 Die **Zuweisungsbedingung** ist eine freiwillige Bedingung, geschrieben wie eine Weiterschaltbedingung. Die Aktion wirkt nur, solange sie wahr ist, zum Beispiel die Aktion `N Pump` mit der Bedingung `NOT Full`.
 
-Steuern mehrere aktive Schritte denselben Operanden mit N, D oder L an, ist der Operand 1, wenn einer von ihnen ihn ansteuert. Steuert ihn kein aktiver Schritt an, ist er 0. Eine KOP-Spule oder eine ST-Zuweisung, die denselben Operanden schreibt, gibt die Warnung *SPS-Ausgang von mehreren Spulen geschrieben*.
+Steuern mehrere aktive Schritte denselben Operanden mit N, D oder L an, ist der Operand 1, wenn einer von ihnen ihn ansteuert. Steuert ihn kein aktiver Schritt an, ist er 0. Eine KOP-Spule oder eine ST-Zuweisung, die denselben Operanden schreibt, gibt die Warnung *SPS-Ausgang an mehreren Stellen geschrieben*.
 
 ## Schrittvariablen
 
@@ -142,7 +144,7 @@ In jedem Zyklus folgt der GRAFCET den Regeln der IEC 60848:
 7. **Stabile Situation.** Die kontinuierlichen Aktionen folgen den Schritten, die am Ende aktiv sind. Dann läuft das nächste Netzwerk.
 8. **Flanken.** `P(a)` und `N(a)` sind nur in der ersten Prüfung eines Zyklus wahr. Ein Tastendruck kann also nicht zwei Transitionen nacheinander schalten.
 
-Schalten die Transitionen fortlaufend im Kreis, zum Beispiel zwei Transitionen mit der Weiterschaltbedingung `1` in einem Ring, hält der GRAFCET nach einer Anzahl Prüfungen an und behält seine Schritte. **Meldungen** zeigt die Warnung *Der GRAFCET erreicht keine stabile Situation: seine Transitionen schalten fortlaufend im Kreis.* Die CPU läuft weiter.
+Schalten die Transitionen fortlaufend im Kreis, zum Beispiel zwei Transitionen mit der Weiterschaltbedingung `1` in einem Ring, hält der GRAFCET nach einer Anzahl Prüfungen an und behält seine Schritte. **Meldungen** zeigt eine Warnung mit der CPU und den Schritten, zum Beispiel *SPS A1: der GRAFCET erreicht keine stabile Situation: seine Transitionen schalten fortlaufend im Kreis. Er hält nach 3 Entwicklungen in einem Zyklus an, aktive Schritte: X1, X2.* Die CPU läuft weiter.
 
 ## Während die Simulation läuft
 
@@ -156,6 +158,17 @@ Klicken Sie mit der rechten Maustaste auf einen Schritt und wählen Sie **A1.X3 
 
 <figure markdown="span">
   ![Das Kontextmenü eines aktiven Schritts während der Simulation, mit A1.X4 zum Oszilloskop hinzufügen und A1.X4.T zum Oszilloskop hinzufügen](../assets/media/light/grafcet-step-menu.png){ width="500" }
+</figure>
+
+Auch Aktionen und Transitionen haben ein Menü:
+
+- Eine **Aktion** bietet ihren Operanden an wie eine Spule: **A1.%Q0.1 auf 1 forcen**, **A1.%Q0.1 auf 0 forcen**, **Forcen von A1.%Q0.1 aufheben** (solange er geforct ist) und **A1.%Q0.1 zum Oszilloskop hinzufügen**. Bei P1 und P0 ist der Operand das Ziel der Zuweisung. Ein Merker (`%M`) kann nicht geforct werden; er hat nur den Eintrag für das Oszilloskop.
+- Eine **Transition** bietet dieselben Einträge für jeden Operanden ihrer Weiterschaltbedingung, der Reihe nach. Ein Schritt darin (`X3`) hat nur den Eintrag für das Oszilloskop, eine Schrittzeit (`3s/X1`) keinen.
+
+Die Menüs nennen jeden Operanden in der Schreibweise der CPU (Kennzeichen und Adresse), auch wenn der GRAFCET ein Symbol verwendet.
+
+<figure markdown="span">
+  ![Das Kontextmenü der Transition Request AND NOT Night während der Simulation: auf 1 forcen, auf 0 forcen und zum Oszilloskop hinzufügen für A1.%I0.0 und für A1.%I0.1](../assets/media/light/grafcet-transition-menu.png){ width="500" }
 </figure>
 
 ## Prüfungen
@@ -180,6 +193,8 @@ Diese sind Warnungen; die Simulation startet trotzdem:
 | *diese Transition hat keine Weiterschaltbedingung* | sie schaltet nie |
 | *das Symbol ... trägt den Namen eines Schritts* | der Name liest das Symbol, nicht den Schritt |
 
+**Projekteinstellungen**, Registerkarte **ERC**, listet diese Warnungen als *GRAFCET-Ablaufkette ohne Anfangsschritt*, *GRAFCET-Schritt, zu dem keine Transition führt*, *GRAFCET-Transition ohne Weiterschaltbedingung* und *SPS-Symbol mit dem Namen eines GRAFCET-Schritts*; dort stellen Sie jede auf Aus, Info, Warnung oder Fehler.
+
 **Meldungen** zeigt jede Meldung an ihrem Element. Doppelklicken Sie auf die Zeile, um dorthin zu gehen.
 
 ## Dateien, Skripte und der KI-Assistent
@@ -192,7 +207,7 @@ Diese sind Warnungen; die Simulation startet trotzdem:
 
 | Anzeichen | Bedeutung | Was Sie tun |
 |---|---|---|
-| **Neue Ablaufkette** setzt nichts, und eine Meldung sagt, dass das Blatt zu keiner CPU gehört | Das Programmblatt hat keine CPU. | Legen Sie das Programmblatt mit **Neues SPS-Programm** an der CPU an. |
+| **Neue GRAFCET-Ablaufkette** setzt nichts, und eine Meldung sagt, dass das Blatt zu keiner CPU gehört | Das Programmblatt hat keine CPU. | Legen Sie das Programmblatt mit **Neues SPS-Programm** an der CPU an. |
 | Der GRAFCET bleibt in seinem Anfangsschritt | Die Weiterschaltbedingung ist falsch, oder die Transition ist nicht freigegeben. | Suchen Sie eine gelbe Transition: Sie wartet auf ihre Weiterschaltbedingung. |
 | Beide Zweige einer Alternativverzweigung starten | Beide Bedingungen waren im selben Zyklus wahr. | Machen Sie sie gegenseitig ausschließend, zum Beispiel `a AND NOT b` und `b`. |
 | Ein Ausgang bleibt nach seinem Schritt an | Er wurde mit S gesetzt. | Setzen Sie ihn in einem späteren Schritt mit einer Aktion R zurück. |

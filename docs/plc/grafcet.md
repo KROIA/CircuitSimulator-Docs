@@ -24,19 +24,21 @@ To learn GRAFCET with an example, follow the tutorial [A pedestrian crossing in 
 On a program sheet, the ribbon has the tab **GRAFCET / ST**, after **Insert**. It is hidden while the simulation runs.
 
 <figure markdown="span">
-  ![The GRAFCET / ST tab: the group GRAFCET with New Chart, Append Step, Initial Step, Step, Transition, Action, AND Bar and Jump, and the group ST with ST Block](../assets/media/light/grafcet-ribbon.png){ width="800" }
+  ![The GRAFCET / ST tab: the group GRAFCET with New GRAFCET Chart, Append Step, Initial Step, Step, Transition, Action, AND Bar and Jump, and the group ST with New ST Block](../assets/media/light/grafcet-ribbon.png){ width="800" }
 </figure>
 
 | Button | What it does |
 |---|---|
-| **New Chart** | Places an initial step, a transition and a step, already linked, below the lowest element of the sheet. The new step is selected. The sheet must belong to a CPU. |
+| **New GRAFCET Chart** | Places an initial step, a transition and a step, already linked, below the lowest element of the sheet. The new step is selected. The sheet must belong to a CPU. |
 | **Append Step** (++n++) | Continues the sequence below the selected step (a transition and a step) or the selected transition (a step). The new step is selected, so you press ++n++ again for the next one. |
 | **Initial Step**, **Step**, **Transition**, **Jump** | Place one element. |
 | **Action** | Places an action with the qualifier N. The small arrow lists all qualifiers: N, S, R, P1, P0, D and L. |
 | **AND Bar** | Places an AND bar with 2 branches. The small arrow has the bars with 3 and 4 branches. |
-| **ST Block** | Places an ST block, see [Structured Text](../app/structured-text.md). |
+| **New ST Block** | Places a new ST block (`ST1`, `ST2`, ...) below the lowest element of the sheet and selects it, see [Structured Text](../app/structured-text.md). |
 
 The **Component Browser** has the same elements in the library **PLC basics**, section **GRAFCET**.
+
+With a GRAFCET element selected, or with the tab **GRAFCET / ST** current, ++f1++ opens this page.
 
 Append Step adds to the end of a sequence. When the selected element already continues below, **Messages** says so: draw a divergence by hand.
 
@@ -112,7 +114,7 @@ For D and L, the time shows below the action box, for example `T#1s`.
 
 The **Assignment condition** is an optional condition, written like a receptivity. The action acts only while it is true, for example the action `N Pump` with the condition `NOT Full`.
 
-When several active steps drive the same operand with N, D or L, the operand is 1 if any of them drives it. When no active step drives it, it is 0. A Ladder coil or an ST assignment that writes the same operand gives the warning *PLC output written by several coils*.
+When several active steps drive the same operand with N, D or L, the operand is 1 if any of them drives it. When no active step drives it, it is 0. A Ladder coil or an ST assignment that writes the same operand gives the warning *PLC output written in several places*.
 
 ## Step variables
 
@@ -142,7 +144,7 @@ In each scan, the chart follows the rules of IEC 60848:
 7. **Stable situation.** The continuous actions follow the steps that are active at the end. Then the next network runs.
 8. **Edges.** `P(a)` and `N(a)` are true only in the first check of a scan, so one press of a button cannot clear two transitions one after the other.
 
-When the transitions keep clearing in a loop, for example two transitions with the receptivity `1` in a circle, the chart stops after a number of checks and keeps its steps. **Messages** shows the warning *The GRAFCET does not reach a stable situation: its transitions keep clearing in a loop.* The CPU keeps running.
+When the transitions keep clearing in a loop, for example two transitions with the receptivity `1` in a circle, the chart stops after a number of checks and keeps its steps. **Messages** shows a warning that names the CPU and the steps, for example *PLC A1: the GRAFCET does not reach a stable situation: its transitions keep clearing in a loop. It stops after 3 evolutions in one scan with the steps X1, X2 active.* The CPU keeps running.
 
 ## While the simulation runs
 
@@ -156,6 +158,17 @@ Right-click a step and choose **Add A1.X3 to Scope** or **Add A1.X3.T to Scope**
 
 <figure markdown="span">
   ![The context menu of an active step while the simulation runs, with Add A1.X4 to Scope and Add A1.X4.T to Scope](../assets/media/light/grafcet-step-menu.png){ width="500" }
+</figure>
+
+Actions and transitions have a menu too:
+
+- An **action** offers its operand as a coil does: **Force A1.%Q0.1 to 1**, **Force A1.%Q0.1 to 0**, **Unforce A1.%Q0.1** (while it is forced) and **Add A1.%Q0.1 to Scope**. For P1 and P0 the operand is the target of the assignment. A marker (`%M`) cannot be forced; it gets only its Scope entry.
+- A **transition** offers the same entries for each operand of its receptivity, in order. A step in it (`X3`) gets only its Scope entry, a step time (`3s/X1`) none.
+
+The menus name each operand in the CPU's notation (tag and address), also when the chart uses a symbol.
+
+<figure markdown="span">
+  ![The context menu of the transition Request AND NOT Night while the simulation runs: Force to 1, Force to 0 and Add to Scope for A1.%I0.0 and for A1.%I0.1](../assets/media/light/grafcet-transition-menu.png){ width="500" }
 </figure>
 
 ## Checks
@@ -180,6 +193,8 @@ These are warnings; the simulation still starts:
 | *this transition has no receptivity* | it never clears |
 | *the symbol ... has the name of a step* | the name reads the symbol, not the step |
 
+**Project Settings**, tab **ERC**, lists these warnings as *GRAFCET chart without an initial step*, *GRAFCET step no transition leads to*, *GRAFCET transition without a receptivity* and *PLC symbol named like a GRAFCET step*; there you can set each one to Off, Info, Warning or Error.
+
 **Messages** shows each finding at its element. Double-click the row to go there.
 
 ## Files, scripts and the AI assistant
@@ -192,7 +207,7 @@ These are warnings; the simulation still starts:
 
 | Symptom | What it means | What to do |
 |---|---|---|
-| **New Chart** places nothing, and a message says that the sheet belongs to no CPU | The program sheet has no CPU. | Make the program sheet with **New PLC Program** on the CPU. |
+| **New GRAFCET Chart** places nothing, and a message says that the sheet belongs to no CPU | The program sheet has no CPU. | Make the program sheet with **New PLC Program** on the CPU. |
 | The chart stays in its initial step | The receptivity is false, or the transition is not enabled. | Look for an amber transition: it waits for its receptivity. |
 | Both branches of an OR divergence start | Both receptivities were true in the same scan. | Make them exclude each other, for example `a AND NOT b` and `b`. |
 | An output stays on after its step | It was set with S. | Reset it with an R action in a later step. |

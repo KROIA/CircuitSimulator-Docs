@@ -8,7 +8,7 @@ description: "Write PLC code in Structured Text (IEC 61131-3): the ST block, the
 **Structured Text** (ST, IEC 61131-3) is the text language of a PLC. In Circuit Simulator you write it in an **ST block** on a program sheet of a CPU. The CPU runs the block in its scan, together with its Ladder, FBD and GRAFCET networks, so a project always gives the same result.
 
 <figure markdown="span">
-  ![The ST editor with the code of the example Tank level (ST): line numbers, colours for keywords, operands and comments](../assets/media/light/st-editor.png){ width="800" }
+  ![The ST editor with the code of the example Tank level (ST): line numbers, colours for keywords, operands and comments, and a red mark at a line with an error](../assets/media/light/st-editor.png){ width="800" }
 </figure>
 
 ## Before you start
@@ -19,7 +19,7 @@ description: "Write PLC code in Structured Text (IEC 61131-3): the ST block, the
 
 ## The ST block
 
-On a program sheet, choose **GRAFCET / ST → ST Block** and click on the sheet. The block has no pins: its code reads and writes the operands of the CPU directly. On the sheet it shows **ST**, its name and the first lines of its code. A new block is named `ST1`, `ST2`, and so on; change the name in **Properties**.
+On a program sheet, choose **GRAFCET / ST → New ST Block**: the new block goes below the lowest element of the sheet and is selected, so the ST editor shows it. Or pick the ST block in the library **PLC basics** of the **Component Browser** and click on the sheet. The block has no pins: its code reads and writes the operands of the CPU directly. On the sheet it shows **ST**, its name and the first lines of its code. A new block is named `ST1`, `ST2`, and so on; change the name in **Properties**.
 
 Each ST block is one network of its own. The CPU runs it at its place in the network order (page order, top to bottom, left to right). An ST block must not touch other elements: an ST block in the same network as Ladder, FBD or GRAFCET elements stops the start of the simulation.
 
@@ -35,7 +35,7 @@ The **ST editor** is a panel at the bottom, next to **Messages**. Open it:
 - with **Edit in ST Editor** in **Properties**, when an ST block is selected;
 - with **View → ST Editor**.
 
-The editor shows the selected ST block. Its name and CPU are at the top, for example *Tank on A1*.
+The editor shows the selected ST block. Its name and CPU are at the top, for example *Tank (A1)*.
 
 ### Writing code
 
@@ -56,7 +56,7 @@ Each apply is one undo step, so ++ctrl+z++ takes it back.
 
 The editor is read-only, with a note at the top, while the simulation runs, without the **PLC** feature, while the project is view-only, and for a student when the block or its sheet is locked in the exercise. On a sheet without a CPU you can type, but the code is not checked.
 
-++f1++ in the ST editor opens this page.
+++f1++ in the ST editor, or with an ST block selected on the sheet, opens this page.
 
 ## The language
 
@@ -116,7 +116,9 @@ Arrays, structures, strings, the types TIME and DATE, pointers, your own functio
 
 A scan runs at most **100 000** ST instructions. A loop that does not end, for example `WHILE TRUE DO END_WHILE;` or a FOR loop with `BY 0`, would hold the scan forever. So the CPU goes to **STOP**: all outputs go to 0, the ST block shows **STOP** in the warning colour, and **Messages** says:
 
-*PLC CPU in STOP: one scan ran more than 100000 instructions (a loop that does not end?), at line ...*
+*PLC A1 in STOP: one scan ran more than 100000 instructions (a loop that does not end?), in Tank at line 12. Switch the CPU to STOP and back to RUN to restart it.*
+
+The message names the CPU, the ST block and the line.
 
 Fix the code, then switch the CPU to STOP and back to RUN, or start the simulation again.
 
@@ -124,7 +126,7 @@ Fix the code, then switch the CPU to STOP and back to RUN, or start the simulati
 
 - Each line of the ST editor shows its value after the last scan, for example `= 42.5`. The value is grey when the line did not run in the last scan, for example the other branch of an IF.
 - The ST block on the sheet shows **RUN** or **STOP** in its top right corner.
-- Right-click an operand in the editor. The menu names the word under the mouse: **Force Ack** (a bit to the opposite of its value, a word at its value), **Unforce Ack** and **Add Ack to Scope**. Only inputs and outputs can be forced. Local variables cannot be forced and cannot go to the Scope; their values show only in the editor.
+- Right-click an operand in the editor. The menu names the operand in the CPU's notation, for example for `Ack`: **Force A1.%I0.0** (a bit to the opposite of its value, a word at its value), **Unforce A1.%I0.0** and **Add A1.%I0.0 to Scope**. Only inputs and outputs can be forced. Local variables cannot be forced and cannot go to the Scope; their values show only in the editor.
 
 <figure markdown="span">
   ![The ST editor while the simulation runs: each line shows its value; the lines of the branch that did not run are grey](../assets/media/light/st-editor-monitor.png){ width="800" }

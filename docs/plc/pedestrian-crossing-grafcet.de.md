@@ -97,7 +97,13 @@ Speichern Sie das Projekt: Seit Version 0.19 werden SPS-Spuren, auch die der Sch
 
 Schalten Sie `S2` ein: Ist der GRAFCET in Schritt 0, geht er zu Schritt 7, und das gelbe Licht der Autoampel blinkt. Eine Anforderung mit `S1` wird jetzt nicht beachtet, weil `Request AND NOT Night` falsch ist. Schalten Sie `S2` aus: Innerhalb von 0,5 s geht der GRAFCET zurück zu Schritt 0, weil die Transition `NOT Night` nach Schritt 8 schaltet.
 
-Statt des Schalters können Sie auch den Eingang forcen. Klicken Sie auf dem Blatt **Main** mit der rechten Maustaste auf die CPU von `A1` und wählen Sie **Symboltabelle**. Tippen Sie in der Zeile `Night` in der Spalte **Forcen** eine 1. Die Statusleiste zeigt **Forcen aktiv**, und der GRAFCET geht in den Nachtbetrieb, egal was `S2` sagt. Klicken Sie auf **Forcen aufheben**, um das Forcen zu beenden. Alle Forcen enden, wenn Sie die Simulation anhalten.
+Statt des Schalters können Sie auch den Eingang forcen. Klicken Sie auf dem Blatt **PLC A1** mit der rechten Maustaste auf die Transition `Request AND NOT Night` nach Schritt 0 und wählen Sie **A1.%I0.1 auf 1 forcen** (`%I0.1` ist `Night`). Die Statusleiste zeigt **Forcen aktiv**, und der GRAFCET geht in den Nachtbetrieb, egal was `S2` sagt. Klicken Sie wieder mit der rechten Maustaste auf die Transition und wählen Sie **Forcen von A1.%I0.1 aufheben**, um das Forcen zu beenden. Alle Forcen enden, wenn Sie die Simulation anhalten.
+
+<figure markdown="span">
+  ![Das Kontextmenü der Transition Request AND NOT Night während der Simulation: auf 1 forcen, auf 0 forcen und zum Oszilloskop hinzufügen für A1.%I0.0 (Request) und für A1.%I0.1 (Night)](../assets/media/light/grafcet-transition-menu.png){ width="500" }
+</figure>
+
+Die Symboltabelle kann dasselbe: Klicken Sie auf dem Blatt **Main** mit der rechten Maustaste auf die CPU von `A1`, wählen Sie **Symboltabelle** und tippen Sie in der Zeile `Night` in der Spalte **Forcen** eine 1.
 
 Schritte selbst können nicht geforct werden: Sie forcen die Eingänge, und der GRAFCET folgt.
 

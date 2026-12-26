@@ -2429,6 +2429,168 @@
             "scene": "plc-io-list",
             "theme": "dark",
             "width": 1516
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 156,
+            "kind": "png",
+            "scene": "grafcet-ribbon",
+            "theme": "light",
+            "width": 1600
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 1120,
+            "kind": "png",
+            "scene": "grafcet-chart",
+            "theme": "light",
+            "width": 1292
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 1120,
+            "kind": "png",
+            "scene": "grafcet-monitor",
+            "theme": "light",
+            "width": 1292
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 202,
+            "kind": "png",
+            "scene": "grafcet-step-menu",
+            "theme": "light",
+            "width": 541
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 255,
+            "kind": "png",
+            "scene": "grafcet-transition-menu",
+            "theme": "light",
+            "width": 483
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 220,
+            "kind": "png",
+            "scene": "grafcet-scope",
+            "theme": "light",
+            "width": 1600
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 560,
+            "kind": "png",
+            "scene": "st-editor",
+            "theme": "light",
+            "width": 1280
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 325,
+            "kind": "png",
+            "scene": "st-block",
+            "theme": "light",
+            "width": 672
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 560,
+            "kind": "png",
+            "scene": "st-editor-monitor",
+            "theme": "light",
+            "width": 1280
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 156,
+            "kind": "png",
+            "scene": "grafcet-ribbon",
+            "theme": "dark",
+            "width": 1600
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 1120,
+            "kind": "png",
+            "scene": "grafcet-chart",
+            "theme": "dark",
+            "width": 1292
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 1120,
+            "kind": "png",
+            "scene": "grafcet-monitor",
+            "theme": "dark",
+            "width": 1292
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 202,
+            "kind": "png",
+            "scene": "grafcet-step-menu",
+            "theme": "dark",
+            "width": 541
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 255,
+            "kind": "png",
+            "scene": "grafcet-transition-menu",
+            "theme": "dark",
+            "width": 483
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 220,
+            "kind": "png",
+            "scene": "grafcet-scope",
+            "theme": "dark",
+            "width": 1600
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 560,
+            "kind": "png",
+            "scene": "st-editor",
+            "theme": "dark",
+            "width": 1280
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 325,
+            "kind": "png",
+            "scene": "st-block",
+            "theme": "dark",
+            "width": 672
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 560,
+            "kind": "png",
+            "scene": "st-editor-monitor",
+            "theme": "dark",
+            "width": 1280
         }
     ],
     "generator": "DocMediaGenerator",

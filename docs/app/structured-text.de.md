@@ -8,7 +8,7 @@ description: "SPS-Code in Strukturiertem Text (IEC 61131-3) schreiben: der ST-Ba
 **Strukturierter Text** (ST, IEC 61131-3) ist die Textsprache einer SPS. In Circuit Simulator schreiben Sie ihn in einen **ST-Baustein** auf einem Programmblatt einer CPU. Die CPU führt den Baustein in ihrem Zyklus aus, zusammen mit ihren Netzwerken in KOP, FUP und GRAFCET. Ein Projekt gibt deshalb immer dasselbe Ergebnis.
 
 <figure markdown="span">
-  ![Der ST-Editor mit dem Code des Beispiels Füllstand eines Behälters (ST): Zeilennummern, Farben für Schlüsselwörter, Operanden und Kommentare](../assets/media/light/st-editor.png){ width="800" }
+  ![Der ST-Editor mit dem Code des Beispiels Füllstand eines Behälters (ST): Zeilennummern, Farben für Schlüsselwörter, Operanden und Kommentare und eine rote Marke an einer Zeile mit einem Fehler](../assets/media/light/st-editor.png){ width="800" }
 </figure>
 
 ## Bevor Sie beginnen
@@ -19,7 +19,7 @@ description: "SPS-Code in Strukturiertem Text (IEC 61131-3) schreiben: der ST-Ba
 
 ## Der ST-Baustein
 
-Wählen Sie auf einem Programmblatt **GRAFCET / ST → ST-Baustein** und klicken Sie auf das Blatt. Der Baustein hat keine Anschlüsse: Sein Code liest und schreibt die Operanden der CPU direkt. Auf dem Blatt zeigt er **ST**, seinen Namen und die ersten Zeilen seines Codes. Ein neuer Baustein heißt `ST1`, `ST2` und so weiter; den Namen ändern Sie unter **Eigenschaften**.
+Wählen Sie auf einem Programmblatt **GRAFCET / ST → Neuer ST-Baustein**: Der neue Baustein kommt unter das unterste Element des Blatts und ist ausgewählt, der ST-Editor zeigt ihn also. Oder wählen Sie den ST-Baustein in der Bibliothek **SPS-Grundlagen** im **Bauteilbrowser** und klicken Sie auf das Blatt. Der Baustein hat keine Anschlüsse: Sein Code liest und schreibt die Operanden der CPU direkt. Auf dem Blatt zeigt er **ST**, seinen Namen und die ersten Zeilen seines Codes. Ein neuer Baustein heißt `ST1`, `ST2` und so weiter; den Namen ändern Sie unter **Eigenschaften**.
 
 Jeder ST-Baustein ist ein eigenes Netzwerk. Die CPU führt ihn an seiner Stelle in der Reihenfolge der Netzwerke aus (Seitenreihenfolge, von oben nach unten, von links nach rechts). Ein ST-Baustein darf keine anderen Elemente berühren: Liegt er im selben Netzwerk wie Elemente in KOP, FUP oder GRAFCET, startet die Simulation nicht.
 
@@ -35,7 +35,7 @@ Der **ST-Editor** ist ein Bereich unten, neben **Meldungen**. Sie öffnen ihn:
 - mit **Im ST-Editor bearbeiten** unter **Eigenschaften**, wenn ein ST-Baustein ausgewählt ist;
 - mit **Ansicht → ST-Editor**.
 
-Der Editor zeigt den ausgewählten ST-Baustein. Oben stehen sein Name und seine CPU, zum Beispiel *Tank auf A1*.
+Der Editor zeigt den ausgewählten ST-Baustein. Oben stehen sein Name und seine CPU, zum Beispiel *Tank (A1)*.
 
 ### Code schreiben
 
@@ -56,7 +56,7 @@ Jedes Übernehmen ist ein Rückgängig-Schritt; ++"Strg"+z++ nimmt es zurück.
 
 Der Editor ist schreibgeschützt, mit einem Hinweis oben, solange die Simulation läuft, ohne die Funktion **SPS**, solange das Projekt nur zur Ansicht ist, und für Lernende, wenn der Baustein oder sein Blatt in der Übung gesperrt ist. Auf einem Blatt ohne CPU können Sie tippen, aber der Code wird nicht geprüft.
 
-++f1++ im ST-Editor öffnet diese Seite.
+++f1++ im ST-Editor, oder wenn ein ST-Baustein auf dem Blatt ausgewählt ist, öffnet diese Seite.
 
 ## Die Sprache
 
@@ -116,15 +116,17 @@ Felder, Strukturen, Zeichenketten, die Typen TIME und DATE, Zeiger, eigene Funkt
 
 Ein Zyklus führt höchstens **100 000** ST-Anweisungen aus. Eine Schleife, die nicht endet, zum Beispiel `WHILE TRUE DO END_WHILE;` oder eine FOR-Schleife mit `BY 0`, würde den Zyklus für immer anhalten. Deshalb geht die CPU in **STOP**: Alle Ausgänge gehen auf 0, der ST-Baustein zeigt **STOP** in der Warnfarbe, und **Meldungen** sagt:
 
-*SPS-CPU in STOP: ein Zyklus hat mehr als 100000 Anweisungen ausgeführt (eine Schleife, die nicht endet?), in Zeile ...*
+*SPS A1 in STOP: ein Zyklus hat mehr als 100000 Anweisungen ausgeführt (eine Schleife, die nicht endet?), in Tank in Zeile 12. Schalten Sie die CPU auf STOP und wieder auf RUN, um sie neu zu starten.*
+
+Die Meldung nennt die CPU, den ST-Baustein und die Zeile.
 
 Korrigieren Sie den Code, schalten Sie dann die CPU auf STOP und wieder auf RUN, oder starten Sie die Simulation neu.
 
 ## Während die Simulation läuft
 
-- Jede Zeile des ST-Editors zeigt ihren Wert nach dem letzten Zyklus, zum Beispiel `= 42.5`. Der Wert ist grau, wenn die Zeile im letzten Zyklus nicht ausgeführt wurde, zum Beispiel im anderen Zweig eines IF.
+- Jede Zeile des ST-Editors zeigt ihren Wert nach dem letzten Zyklus, zum Beispiel `= 42,5`. Der Wert ist grau, wenn die Zeile im letzten Zyklus nicht ausgeführt wurde, zum Beispiel im anderen Zweig eines IF.
 - Der ST-Baustein auf dem Blatt zeigt oben rechts **RUN** oder **STOP**.
-- Klicken Sie mit der rechten Maustaste auf einen Operanden im Editor. Das Menü nennt das Wort unter der Maus: **Ack forcen** (ein Bit auf das Gegenteil seines Werts, ein Wort auf seinen Wert), **Forcen von Ack aufheben** und **Ack zum Oszilloskop hinzufügen**. Nur Eingänge und Ausgänge können geforct werden. Lokale Variablen können weder geforct werden noch ins Oszilloskop; ihre Werte stehen nur im Editor.
+- Klicken Sie mit der rechten Maustaste auf einen Operanden im Editor. Das Menü nennt den Operanden in der Schreibweise der CPU, zum Beispiel für `Ack`: **A1.%I0.0 forcen** (ein Bit auf das Gegenteil seines Werts, ein Wort auf seinen Wert), **Forcen von A1.%I0.0 aufheben** und **A1.%I0.0 zum Oszilloskop hinzufügen**. Nur Eingänge und Ausgänge können geforct werden. Lokale Variablen können weder geforct werden noch ins Oszilloskop; ihre Werte stehen nur im Editor.
 
 <figure markdown="span">
   ![Der ST-Editor während der Simulation: jede Zeile zeigt ihren Wert; die Zeilen des Zweigs, der nicht lief, sind grau](../assets/media/light/st-editor-monitor.png){ width="800" }
