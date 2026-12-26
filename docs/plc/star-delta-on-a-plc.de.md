@@ -101,7 +101,7 @@ Die CPU arbeitet alle 10 ms einen Zyklus ab (ihre **Zykluszeit**). Eine Änderun
 2. Klicken Sie mit der rechten Maustaste auf die Spule `K2_Star` und wählen Sie **A1.%Q0.1 zum Oszilloskop hinzufügen**. Machen Sie dasselbe für `K3_Delta` (**A1.%Q0.2 zum Oszilloskop hinzufügen**).
 3. Schalten Sie `Q0` ein und drücken Sie `S1`.
 
-Das Oszilloskop zeigt 5 s lang `%Q0.1`, dann `%Q0.2`. Die beiden Spuren überlappen nie. SPS-Spuren werden nicht mit dem Projekt gespeichert.
+Das Oszilloskop zeigt 5 s lang `%Q0.1`, dann `%Q0.2`. Die beiden Spuren überlappen nie. Seit Version 0.19 werden SPS-Spuren mit dem Projekt gespeichert.
 
 <figure markdown="span">
   ![Das Oszilloskop mit A1.%Q0.1 und A1.%Q0.2: 5 s Stern, dann Dreieck](../assets/media/light/plc-scope.png){ width="800" }
@@ -164,7 +164,7 @@ die 12 Zeilen als CSV-Datei. Mit `--test :/examples/plc-stardelta.test.js` läuf
 | Die CPU bleibt in STOP | Ihre Versorgung L+ gegen M liegt unter 19,2 V, oder sie wurde in STOP geschaltet. | Lesen Sie den Bereich **Meldungen**; klicken Sie auf **SPS RUN**. |
 | Die Simulation startet nicht; **Meldungen** nennt ein Netzwerk | Das Netzwerk besteht nicht aus Reihen- und Parallelschaltungen, oder ein Operand ist unbekannt. | Korrigieren Sie das Netzwerk oder den Operanden, den die Meldung nennt. |
 | Sie können das Programm nicht ändern | Die Lizenz hat die Funktion **SPS** nicht, oder die Simulation läuft. | Stoppen Sie die Simulation; siehe [Lizenz](../features/plc.md#lizenz). |
-| Die Oszilloskop-Spuren fehlen nach dem erneuten Öffnen | SPS-Spuren gelten nur für die aktuelle Sitzung. | Fügen Sie sie wieder hinzu. |
+| Die Oszilloskop-Spuren fehlen nach dem erneuten Öffnen | Version 0.18 hat SPS-Spuren nur für die aktuelle Sitzung behalten. | Fügen Sie sie wieder hinzu und speichern Sie; seit 0.19 werden sie gespeichert. |
 
 ## Verwandte Seiten
 

@@ -162,7 +162,7 @@ Gatter, Flipflops, Zähler, Zeitglieder und Funktionsbausteine nach IEC 61131-3.
 <div class="card domain-card" markdown>
 :material-cog-transfer-outline:{ .lg } **[SPS](plc/index.md)** <span class="status-badge">Verfügbar</span>
 
-Eine SPS-CPU mit E/A-Baugruppen, programmiert in KOP oder FUP, mit Beobachten und Forcen.
+Eine SPS-CPU mit E/A-Baugruppen, programmiert in KOP, FUP, GRAFCET oder Strukturiertem Text, mit Beobachten und Forcen.
 </div>
 
 <div class="card domain-card is-planned" markdown>

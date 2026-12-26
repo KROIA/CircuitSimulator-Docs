@@ -218,6 +218,10 @@ nav:
   - PLC:
       - plc/index.md
       - plc/star-delta-on-a-plc.md
+      - plc/grafcet.md
+      # app/structured-text/ is the F1 target of the app's ST editor (HelpDialog.cpp); keep the path.
+      - app/structured-text.md
+      - plc/pedestrian-crossing-grafcet.md
   - Reference:
       - reference/index.md
       - reference/commands.md

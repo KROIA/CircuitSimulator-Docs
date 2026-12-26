@@ -101,7 +101,7 @@ The CPU scans every 10 ms (its **Cycle time**). A change at an input reaches an 
 2. Right-click the coil `K2_Star` and choose **Add A1.%Q0.1 to Scope**. Do the same for `K3_Delta` (**Add A1.%Q0.2 to Scope**).
 3. Switch `Q0` on and press `S1`.
 
-The Scope shows `%Q0.1` for 5 s, then `%Q0.2`. The two lanes never overlap. PLC lanes are not saved with the project.
+The Scope shows `%Q0.1` for 5 s, then `%Q0.2`. The two lanes never overlap. Since version 0.19, PLC lanes are saved with the project.
 
 <figure markdown="span">
   ![The Scope with A1.%Q0.1 and A1.%Q0.2: star for 5 s, then delta](../assets/media/light/plc-scope.png){ width="800" }
@@ -164,7 +164,7 @@ writes the 12 rows as a CSV file. With `--test :/examples/plc-stardelta.test.js`
 | The CPU stays in STOP | Its supply L+ to M is below 19.2 V, or it was switched to STOP. | Read the Messages panel; click **PLC RUN**. |
 | The simulation does not start; the Messages panel names a network | The network is not made of series and parallel connections, or an operand is unknown. | Fix the network or the operand that the message names. |
 | You can't change the program | The licence has no **PLC** feature, or the simulation runs. | Stop the simulation; see [Licence](../features/plc.md#licence). |
-| The Scope lanes are gone after reopening | PLC lanes are for the current session only. | Add them again. |
+| The Scope lanes are gone after reopening | Version 0.18 kept PLC lanes for the current session only. | Add them again and save; since 0.19 they are saved. |
 
 ## Related pages
 

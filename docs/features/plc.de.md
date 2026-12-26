@@ -1,11 +1,11 @@
 ---
 title: "SPS"
-description: "Eine SPS simulieren: CPU und E/A-Baugruppen im Schaltplan, eine Symboltabelle, Programme in KOP und FUP, ein fester Zyklus, Beobachten und Forcen."
+description: "Eine SPS simulieren: CPU und E/A-Baugruppen im Schaltplan, eine Symboltabelle, Programme in KOP, FUP, GRAFCET und Strukturiertem Text, ein fester Zyklus, Beobachten und Forcen."
 ---
 
 # SPS
 
-Mit der Funktion **SPS** steuert eine speicherprogrammierbare Steuerung Ihren Steuerstromkreis. Sie setzen die CPU und ihre E/A-Baugruppen auf das Elektrik-Blatt, geben den Adressen in der **Symboltabelle** Namen und zeichnen das Programm im **Kontaktplan** (KOP) oder im **Funktionsplan** (FUP) auf eigenen **Programmblättern**. Beim Simulieren zeigt das Programm den Stromfluss und die Werte, und Sie können Eingänge und Ausgänge forcen.
+Mit der Funktion **SPS** steuert eine speicherprogrammierbare Steuerung Ihren Steuerstromkreis. Sie setzen die CPU und ihre E/A-Baugruppen auf das Elektrik-Blatt, geben den Adressen in der **Symboltabelle** Namen und zeichnen das Programm im **Kontaktplan** (KOP) oder im **Funktionsplan** (FUP) auf eigenen **Programmblättern**. Seit Version 0.19 kann das Programm auch **GRAFCET**-Ablaufketten und Bausteine in **Strukturiertem Text** (ST) enthalten. Beim Simulieren zeigt das Programm den Stromfluss und die Werte, und Sie können Eingänge und Ausgänge forcen.
 
 <figure markdown="span">
   ![Das Programmblatt PLC A1 des Beispiels Stern-Dreieck mit SPS, während der Motor im Stern läuft: die leitenden Kontakte und Spulen sind grün, der TON zeigt seine abgelaufene Zeit](../assets/media/light/plc-monitor.png){ width="800" }
@@ -17,6 +17,8 @@ Mit der Funktion **SPS** steuert eine speicherprogrammierbare Steuerung Ihren St
 - **Adressen** wie an einer echten SPS: `%I0.0`, `%Q1.7`, `%M0.0`, Wörter `%IW64`, Doppelwörter `%MD8`.
 - **Symboltabelle** je CPU, mit einem Klick aus der Verdrahtung gefüllt.
 - **KOP und FUP**: Kontakte, Spulen, Setz- und Rücksetzspulen, Flanken, TON, TOF, TP, CTU, CTD, CTUD, SR, RS, Vergleicher, Rechenbausteine, MOVE, NORM_X und SCALE_X.
+- **GRAFCET** (IEC 60848): Schritte, Transitionen, Aktionen N, S, R, P1, P0, D und L, Alternativ- und Parallelverzweigungen, Sprünge; die Schrittvariablen `X3` und `X3.T`.
+- **Strukturierter Text** (IEC 61131-3): ST-Bausteine mit IF, CASE, FOR, WHILE, REPEAT, Zeiten und Zählern, und ein ST-Editor mit Vervollständigung und aktuellen Werten.
 - **Fester Zyklus**: Eingänge lesen, Netzwerke ausführen, Ausgänge schreiben. Tests und Bewertungen ergeben immer dasselbe.
 - **Beobachten und Forcen** während der Simulation, RUN/STOP und SPS-Operanden im Oszilloskop.
 - **E/A-Liste** im Druck, als PDF, Excel und CSV.
@@ -104,6 +106,17 @@ Im FUP verdrahten Sie Bausteine: UND, ODER, XOR, NICHT, Vergleicher (EQ, NE, GT,
 
 Jeder Kontakt, jede Spule und jede Variable hat in **Eigenschaften** den Parameter **Operand**. Geben Sie eine Adresse oder ein Symbol ein; das Feld schlägt die Symbole der CPU vor.
 
+### GRAFCET und Strukturierter Text
+
+Die Registerkarte **GRAFCET / ST** eines Programmblatts hat **Neue Ablaufkette**, **Schritt anhängen** (Taste ++n++), die GRAFCET-Elemente und den **ST-Baustein**. Eine Ablaufkette und jeder ST-Baustein sind eigene Netzwerke; sie teilen sich ein Blatt mit KOP- und FUP-Netzwerken, dürfen sie aber nicht berühren.
+
+<figure markdown="span">
+  ![Die Registerkarte GRAFCET / ST mit den Gruppen GRAFCET und ST](../assets/media/light/grafcet-ribbon.png){ width="800" }
+</figure>
+
+- [GRAFCET](../plc/grafcet.md): Schritte, Transitionen, Weiterschaltbedingungen, Aktionen, Verzweigungen, Sprünge und wie eine Ablaufkette abläuft.
+- [Strukturierter Text](../app/structured-text.md): der ST-Baustein, der ST-Editor und die ST-Sprache dieser Version.
+
 ## Der Zyklus
 
 Die CPU arbeitet in einem festen **Zyklus**: Sie liest alle Eingänge, führt alle Netzwerke der Reihe nach aus und schreibt alle Ausgänge. Die **Zykluszeit** legt fest, wie oft. Eine Änderung an einem Eingang erreicht einen Ausgang spätestens nach einer Zykluszeit und einem Simulationsschritt. Der Zyklus selbst braucht keine Zeit, daher ergibt ein Projekt immer dasselbe.
@@ -137,7 +150,7 @@ Ein geforcter Eingang wird vor dem Programm gesetzt, ein geforcter Ausgang danac
 
 ## Oszilloskop
 
-**A1.%Q0.1 zum Oszilloskop hinzufügen** im Kontextmenü oder **Zum Oszilloskop hinzufügen** in der Symboltabelle zeichnet einen Operanden auf. Ein Bit ist eine Logikspur, ein Wort eine Zahlenspur. Diese Spuren gelten nur für die aktuelle Sitzung und werden nicht gespeichert.
+**A1.%Q0.1 zum Oszilloskop hinzufügen** im Kontextmenü oder **Zum Oszilloskop hinzufügen** in der Symboltabelle zeichnet einen Operanden auf. Ein Bit ist eine Logikspur, ein Wort eine Zahlenspur. Seit Version 0.19 werden diese Spuren mit dem Projekt gespeichert. GRAFCET-Schritte kommen als `A1.X3` und `A1.X3.T` ins Oszilloskop.
 
 <figure markdown="span">
   ![Das Oszilloskop mit den Spuren A1.%Q0.1 und A1.%Q0.2: 5 s Stern, dann Dreieck](../assets/media/light/plc-scope.png){ width="800" }
@@ -151,6 +164,8 @@ Diese Warnungen stehen in **Projekteinstellungen**, Registerkarte **ERC**, wo Si
 
 Freie Kanäle einer Baugruppe ohne Draht melden keinen offenen Anschluss.
 
+Die Prüfungen von Ablaufketten und ST-Bausteinen stehen auf den Seiten [GRAFCET](../plc/grafcet.md#prufungen) und [Strukturierter Text](../app/structured-text.md#prufungen).
+
 ## E/A-Liste
 
 Die **E/A-Liste** hat eine Zeile je Kanal einer Baugruppe: Adresse, Symbol, Typ, Kommentar, Baugruppe, Anschluss, angeschlossenes Betriebsmittel und Ort. Ihre Seiten folgen im Druck und im PDF auf die Stückliste und die Verbindungsliste. **Datei → Berichte exportieren...** mit **Stückliste und Verbindungsliste** fügt sie der Excel-Arbeitsmappe hinzu. Auf der Kommandozeile: `CircuitSimCli --project mein.csim --export-report plcio ea.xlsx`.
@@ -161,19 +176,23 @@ Die **E/A-Liste** hat eine Zeile je Kanal einer Baugruppe: Adresse, Symbol, Typ,
 
 ## KI-Assistent
 
-Auf einem Programmblatt liest der KI-Assistent das Programm als Text (zum Beispiel `%Q0.0 := (%I0.1 OR %Q0.0) AND %I0.0`), die Symboltabelle und die E/A-Liste. Er legt Symbole und Netzwerke an und setzt und verdrahtet Kontakte, Spulen und Bausteine, alles als eine KI-Änderung, die Sie annehmen oder verwerfen. In einer Übung im Modus **Tutor** erklärt er das Programm, forct aber nicht und liest keine aktuellen Werte. Siehe [KI-Assistent](../app/ai-assistant.md).
+Auf einem Programmblatt liest der KI-Assistent das Programm als Text (zum Beispiel `%Q0.0 := (%I0.1 OR %Q0.0) AND %I0.0`), die Symboltabelle und die E/A-Liste. Er legt Symbole und Netzwerke an und setzt und verdrahtet Kontakte, Spulen und Bausteine, alles als eine KI-Änderung, die Sie annehmen oder verwerfen. Er baut auch GRAFCET-Ablaufketten, schreibt ST-Bausteine und prüft Weiterschaltbedingungen und ST-Code, bevor er sie verwendet. In einer Übung im Modus **Tutor** erklärt er das Programm, forct aber nicht und liest keine aktuellen Werte. Siehe [KI-Assistent](../app/ai-assistant.md).
 
 ## Beispiel
 
-**Datei → Beispiel öffnen → SPS → Stern-Dreieck mit SPS**: der Stern-Dreieck-Anlauf mit der SPS A1 (DI 8, DQ 4 Relais) und fünf KOP-Netzwerken. Das Tutorial [Stern-Dreieck mit SPS](../plc/star-delta-on-a-plc.md) führt durch das Beispiel.
+- **Datei → Beispiel öffnen → SPS → Stern-Dreieck mit SPS**: der Stern-Dreieck-Anlauf mit der SPS A1 (DI 8, DQ 4 Relais) und fünf KOP-Netzwerken. Das Tutorial [Stern-Dreieck mit SPS](../plc/star-delta-on-a-plc.md) führt durch das Beispiel.
+- **Datei → Beispiel öffnen → SPS → Fußgängerampel (GRAFCET)**: eine Fußgängerampel als eine GRAFCET-Ablaufkette. Das Tutorial [Eine Fußgängerampel in GRAFCET](../plc/pedestrian-crossing-grafcet.md) führt durch das Beispiel.
+- **Datei → Beispiel öffnen → SPS → Füllstand eines Behälters (ST)**: eine Pumpensteuerung mit Hysterese und Trockenlaufalarm in einem ST-Baustein (siehe [Strukturierter Text](../app/structured-text.md#das-beispiel-fullstand-eines-behalters-st)).
 
 ## Lizenz
 
-Öffnen, Ansehen, Simulieren, Beobachten, Forcen, RUN/STOP, Tests und Bewertungen sind frei. Zum Bearbeiten von Programmblättern und der Symboltabelle und zum Setzen von SPS-Hardware brauchen Sie eine Lizenz mit der Funktion **SPS**; die Funktion ist kostenlos. Ohne sie bleibt die elektrische Schaltung bearbeitbar, ein Projekt mit SPS ist also nie nur zur Ansicht.
+Öffnen, Ansehen, Simulieren, Beobachten, Forcen, RUN/STOP, Tests, Bewertungen und das Prüfen von ST-Code sind frei. Zum Bearbeiten von Programmblättern (auch GRAFCET-Ablaufketten und ST-Bausteinen) und der Symboltabelle und zum Setzen von SPS-Hardware brauchen Sie eine Lizenz mit der Funktion **SPS**; die Funktion ist kostenlos. Ohne sie bleibt die elektrische Schaltung bearbeitbar, ein Projekt mit SPS ist also nie nur zur Ansicht.
 
 ## Verwandte Seiten
 
 - [SPS-Übersicht](../plc/index.md): die SPS-Domäne in Kürze.
 - [Stern-Dreieck mit SPS](../plc/star-delta-on-a-plc.md): das Tutorial.
+- [GRAFCET](../plc/grafcet.md) und [Strukturierter Text](../app/structured-text.md): die beiden anderen Sprachen.
+- [Eine Fußgängerampel in GRAFCET](../plc/pedestrian-crossing-grafcet.md): das GRAFCET-Tutorial.
 - [Digitale Logik](../logic/index.md): Logikschaltungen mit Schnittstellenpaaren, eine Alternative zur SPS.
 - [Oszilloskop und Zeitdiagramm](../app/scope-and-timing-diagram.md): Signale über die Zeit aufzeichnen.

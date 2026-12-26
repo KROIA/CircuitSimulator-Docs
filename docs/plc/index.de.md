@@ -1,11 +1,11 @@
 ---
 title: "SPS"
-description: "Eine SPS simulieren: eine CPU mit E/A-Baugruppen auf dem Elektrik-Blatt, ihr Programm in KOP oder FUP, der Zyklus, Beobachten und Forcen."
+description: "Eine SPS simulieren: eine CPU mit E/A-Baugruppen auf dem Elektrik-Blatt, ihr Programm in KOP, FUP, GRAFCET oder Strukturiertem Text, der Zyklus, Beobachten und Forcen."
 ---
 
 # SPS
 
-Die SPS-Domäne simuliert eine speicherprogrammierbare Steuerung. Die **CPU** und ihre **E/A-Baugruppen** sind Bauteile auf dem Elektrik-Blatt, verdrahtet mit Tastern, Schützen und Leuchtmeldern. Das Programm zeichnen Sie im **Kontaktplan** (KOP) oder im **Funktionsplan** (FUP) auf **Programmblättern**, die zur CPU gehören. Die CPU führt es in einem festen Zyklus aus: Eingänge lesen, Netzwerke ausführen, Ausgänge schreiben.
+Die SPS-Domäne simuliert eine speicherprogrammierbare Steuerung. Die **CPU** und ihre **E/A-Baugruppen** sind Bauteile auf dem Elektrik-Blatt, verdrahtet mit Tastern, Schützen und Leuchtmeldern. Das Programm zeichnen Sie im **Kontaktplan** (KOP), im **Funktionsplan** (FUP) oder als **GRAFCET**, oder Sie schreiben es in **Strukturiertem Text** (ST), auf **Programmblättern**, die zur CPU gehören. Die CPU führt es in einem festen Zyklus aus: Eingänge lesen, Netzwerke ausführen, Ausgänge schreiben.
 
 <figure markdown="span">
   ![Das Programmblatt PLC A1 des Beispiels Stern-Dreieck mit SPS, während der Motor im Stern läuft](../assets/media/light/plc-monitor.png){ width="600" }
@@ -17,7 +17,9 @@ Die SPS-Domäne simuliert eine speicherprogrammierbare Steuerung. Die **CPU** un
 - **Adressen**: `%I0.0`, `%Q0.0`, `%M0.0`, Wörter `%IW64`, Doppelwörter `%MD8`; außerhalb des Programms `A1.%Q0.0` oder `A1."Start"`.
 - **Symboltabelle**: Namen für Adressen, aus der Verdrahtung gefüllt mit **Symbole aus Verdrahtung**.
 - **KOP und FUP**: Kontakte, Spulen, Flanken, Zeiten, Zähler, Flipflops, Vergleicher, Rechnen und Skalieren.
-- **Simulation**: Zyklus, RUN/STOP mit Kaltstart, Beobachten, Forcen, SPS-Operanden im Oszilloskop.
+- **GRAFCET** (seit 0.19): Abläufe mit Schritten, Transitionen, Aktionen, parallelen Zweigen und Sprüngen; Schrittvariablen `X3` und `X3.T`.
+- **Strukturierter Text** (seit 0.19): ST-Bausteine mit IF, CASE und Schleifen, geschrieben im ST-Editor mit Vervollständigung und Live-Werten.
+- **Simulation**: Zyklus, RUN/STOP mit Kaltstart, Beobachten, Forcen, SPS-Operanden und Schritte im Oszilloskop.
 - **Prüfungen und Berichte**: SPS-Prüfungen beim Start der Simulation, die E/A-Liste im Druck, als PDF, Excel und CSV.
 
 Alle Einzelheiten stehen auf der Funktionsseite [SPS](../features/plc.md).
@@ -31,6 +33,24 @@ Alle Einzelheiten stehen auf der Funktionsseite [SPS](../features/plc.md).
     ---
 
     Tutorial: der Stern-Dreieck-Anlauf mit einer SPS, ihre Symboltabelle und fünf KOP-Netzwerke; beobachten und forcen.
+
+-   :material-traffic-light:{ .lg .middle } **[Eine Fußgängerampel in GRAFCET](pedestrian-crossing-grafcet.md)**
+
+    ---
+
+    Tutorial: eine Fußgängerampel als ein GRAFCET; die Schritte beobachten, im Oszilloskop aufzeichnen, den Nachtbetrieb forcen.
+
+-   :material-sitemap:{ .lg .middle } **[GRAFCET](grafcet.md)**
+
+    ---
+
+    Schritte, Transitionen, Weiterschaltbedingungen, Aktionen mit Bestimmungszeichen, Parallelbalken, Sprünge und wie ein GRAFCET abläuft.
+
+-   :material-code-braces:{ .lg .middle } **[Strukturierter Text](../app/structured-text.md)**
+
+    ---
+
+    Der ST-Baustein, der ST-Editor, die ST-Sprache dieser Version und das Beispiel Füllstand eines Behälters (ST).
 
 -   :material-memory:{ .lg .middle } **[Funktion SPS](../features/plc.md)**
 

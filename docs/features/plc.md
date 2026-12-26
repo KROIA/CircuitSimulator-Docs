@@ -1,11 +1,11 @@
 ---
 title: "PLC"
-description: "Simulate a PLC: CPU and I/O modules on the schematic, a symbol table, programs in Ladder (LAD) and FBD, a fixed scan cycle, monitoring and forcing."
+description: "Simulate a PLC: CPU and I/O modules on the schematic, a symbol table, programs in Ladder (LAD), FBD, GRAFCET and Structured Text, a fixed scan cycle, monitoring and forcing."
 ---
 
 # PLC
 
-With the **PLC** feature, a programmable logic controller runs your control circuit. You place the CPU and its I/O modules on the Electrical sheet, give the addresses names in the **symbol table**, and draw the program in **Ladder** (LAD) or **FBD** on its own **program sheets**. When you simulate, the program shows its power flow and values, and you can force inputs and outputs.
+With the **PLC** feature, a programmable logic controller runs your control circuit. You place the CPU and its I/O modules on the Electrical sheet, give the addresses names in the **symbol table**, and draw the program in **Ladder** (LAD) or **FBD** on its own **program sheets**. Since version 0.19 the program can also hold **GRAFCET** charts and **Structured Text** (ST) blocks. When you simulate, the program shows its power flow and values, and you can force inputs and outputs.
 
 <figure markdown="span">
   ![The program sheet PLC A1 of the example Star-delta on a PLC while the motor runs in star: the conducting contacts and coils are green, the TON shows its elapsed time](../assets/media/light/plc-monitor.png){ width="800" }
@@ -17,6 +17,8 @@ With the **PLC** feature, a programmable logic controller runs your control circ
 - **Addresses** as on a real PLC: `%I0.0`, `%Q1.7`, `%M0.0`, words `%IW64`, double words `%MD8`.
 - **Symbol table** per CPU, filled from the wiring with one click.
 - **Ladder (LAD) and FBD**: contacts, coils, set and reset coils, edges, TON, TOF, TP, CTU, CTD, CTUD, SR, RS, compare, math, MOVE, NORM_X and SCALE_X.
+- **GRAFCET** (IEC 60848): steps, transitions, actions N, S, R, P1, P0, D and L, OR and AND branches, jumps; the step variables `X3` and `X3.T`.
+- **Structured Text** (IEC 61131-3): ST blocks with IF, CASE, FOR, WHILE, REPEAT, timers and counters, and an ST editor with completion and live values.
 - **Fixed scan cycle**: read inputs, run the networks, write outputs. Tests and grading always give the same result.
 - **Monitoring and forcing** while the simulation runs, RUN/STOP, and PLC operands in the Scope.
 - **I/O list** in print, PDF, Excel and CSV.
@@ -104,6 +106,17 @@ In FBD you wire boxes: AND, OR, XOR, NOT, compare (EQ, NE, GT, GE, LT, LE), math
 
 Each contact, coil and variable has the parameter **Operand** in **Properties**. Type an address or a symbol; the field suggests the symbols of the CPU.
 
+### GRAFCET and Structured Text
+
+The tab **GRAFCET / ST** of a program sheet has **New Chart**, **Append Step** (key ++n++), the GRAFCET elements and the **ST Block**. A chart and each ST block are networks of their own; they share a sheet with Ladder and FBD networks, but must not touch them.
+
+<figure markdown="span">
+  ![The GRAFCET / ST tab with the groups GRAFCET and ST](../assets/media/light/grafcet-ribbon.png){ width="800" }
+</figure>
+
+- [GRAFCET](../plc/grafcet.md): steps, transitions, receptivities, actions, branches, jumps and how a chart runs.
+- [Structured Text](../app/structured-text.md): the ST block, the ST editor and the ST language of this version.
+
 ## The scan cycle
 
 The CPU works in a fixed **cycle**: it reads all inputs, runs all networks in order, and writes all outputs. The **Cycle time** sets how often. A change at an input reaches an output after at most one cycle time plus one simulation step. The scan takes no time, so a project always gives the same result.
@@ -137,7 +150,7 @@ A forced input is set before the program runs, a forced output after it. Markers
 
 ## Scope
 
-**Add A1.%Q0.1 to Scope** in the context menu, or **Add to Scope** in the Symbol table, records an operand. A bit is a logic lane, a word a number lane. These lanes are for the current session only and are not saved.
+**Add A1.%Q0.1 to Scope** in the context menu, or **Add to Scope** in the Symbol table, records an operand. A bit is a logic lane, a word a number lane. Since version 0.19 these lanes are saved with the project. GRAFCET steps go to the Scope as `A1.X3` and `A1.X3.T`.
 
 <figure markdown="span">
   ![The Scope with the lanes A1.%Q0.1 and A1.%Q0.2: star for 5 s, then delta](../assets/media/light/plc-scope.png){ width="800" }
@@ -151,6 +164,8 @@ These warnings are listed in **Project Settings**, tab **ERC**, where you can se
 
 Spare module channels without a wire do not warn as unconnected pins.
 
+The checks of charts and ST blocks are on the pages [GRAFCET](../plc/grafcet.md#checks) and [Structured Text](../app/structured-text.md#checks).
+
 ## I/O list
 
 The **I/O list** has one row per module channel: address, symbol, type, comment, module, terminal, connected device and location. Its pages follow the bill of materials and the wire list in print and PDF. **File → Export Reports...** with **BOM and wire list** adds it to the Excel workbook. On the command line: `CircuitSimCli --project my.csim --export-report plcio io.xlsx`.
@@ -161,19 +176,23 @@ The **I/O list** has one row per module channel: address, symbol, type, comment,
 
 ## AI assistant
 
-On a program sheet the AI assistant reads the program as text (for example `%Q0.0 := (%I0.1 OR %Q0.0) AND %I0.0`), the symbol table and the I/O list. It adds symbols and networks and places and wires contacts, coils and boxes, all as one AI edit that you accept or reject. In an exercise in **Tutor** mode it explains the program, but does not force or read the live values. See [AI assistant](../app/ai-assistant.md).
+On a program sheet the AI assistant reads the program as text (for example `%Q0.0 := (%I0.1 OR %Q0.0) AND %I0.0`), the symbol table and the I/O list. It adds symbols and networks and places and wires contacts, coils and boxes, all as one AI edit that you accept or reject. It also builds GRAFCET charts and writes ST blocks, and it checks receptivities and ST code before it uses them. In an exercise in **Tutor** mode it explains the program, but does not force or read the live values. See [AI assistant](../app/ai-assistant.md).
 
 ## Example
 
-**File → Open Example → PLC → Star-delta on a PLC**: the star-delta starter with the PLC A1 (DI 8, DQ 4 relay) and five Ladder networks. The tutorial [Star-delta on a PLC](../plc/star-delta-on-a-plc.md) walks through it.
+- **File → Open Example → PLC → Star-delta on a PLC**: the star-delta starter with the PLC A1 (DI 8, DQ 4 relay) and five Ladder networks. The tutorial [Star-delta on a PLC](../plc/star-delta-on-a-plc.md) walks through it.
+- **File → Open Example → PLC → Pedestrian crossing (GRAFCET)**: a pedestrian crossing as one GRAFCET chart. The tutorial [A pedestrian crossing in GRAFCET](../plc/pedestrian-crossing-grafcet.md) walks through it.
+- **File → Open Example → PLC → Tank level (ST)**: a pump control with hysteresis and a dry-run alarm in one ST block (see [Structured Text](../app/structured-text.md#the-example-tank-level-st)).
 
 ## Licence
 
-Opening, viewing, simulating, monitoring, forcing, RUN/STOP, tests and grading are free. Editing program sheets and the symbol table, and placing PLC hardware, need a licence with the **PLC** feature; the feature is free of charge. Without it, the electrical circuit stays editable, so a project with a PLC never becomes view-only.
+Opening, viewing, simulating, monitoring, forcing, RUN/STOP, tests, grading and checking ST code are free. Editing program sheets (also GRAFCET charts and ST blocks) and the symbol table, and placing PLC hardware, need a licence with the **PLC** feature; the feature is free of charge. Without it, the electrical circuit stays editable, so a project with a PLC never becomes view-only.
 
 ## Related pages
 
 - [PLC overview](../plc/index.md): the PLC domain in short.
 - [Star-delta on a PLC](../plc/star-delta-on-a-plc.md): the tutorial.
+- [GRAFCET](../plc/grafcet.md) and [Structured Text](../app/structured-text.md): the two other languages.
+- [A pedestrian crossing in GRAFCET](../plc/pedestrian-crossing-grafcet.md): the GRAFCET tutorial.
 - [Digital logic](../logic/index.md): logic circuits with interface pairs, an alternative to a PLC.
 - [Scope and timing diagram](../app/scope-and-timing-diagram.md): record signals over time.

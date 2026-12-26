@@ -1,11 +1,11 @@
 ---
 title: "PLC"
-description: "Simulate a PLC: a CPU with I/O modules on the Electrical sheet, its program in Ladder or FBD, the scan cycle, monitoring and forcing."
+description: "Simulate a PLC: a CPU with I/O modules on the Electrical sheet, its program in Ladder, FBD, GRAFCET or Structured Text, the scan cycle, monitoring and forcing."
 ---
 
 # PLC
 
-The PLC domain simulates a programmable logic controller. The **CPU** and its **I/O modules** are parts on the Electrical sheet, wired to buttons, contactors and lamps. The program is drawn in **Ladder** (LAD) or **FBD** on **program sheets** that belong to the CPU. The CPU runs it in a fixed scan cycle: read the inputs, run the networks, write the outputs.
+The PLC domain simulates a programmable logic controller. The **CPU** and its **I/O modules** are parts on the Electrical sheet, wired to buttons, contactors and lamps. The program is drawn in **Ladder** (LAD), **FBD** or **GRAFCET**, or written in **Structured Text** (ST), on **program sheets** that belong to the CPU. The CPU runs it in a fixed scan cycle: read the inputs, run the networks, write the outputs.
 
 <figure markdown="span">
   ![The program sheet PLC A1 of the example Star-delta on a PLC while the motor runs in star](../assets/media/light/plc-monitor.png){ width="600" }
@@ -17,7 +17,9 @@ The PLC domain simulates a programmable logic controller. The **CPU** and its **
 - **Addresses**: `%I0.0`, `%Q0.0`, `%M0.0`, words `%IW64`, double words `%MD8`; outside the program `A1.%Q0.0` or `A1."Start"`.
 - **Symbol table**: names for addresses, filled from the wiring with **Symbols from Wiring**.
 - **Ladder and FBD**: contacts, coils, edges, timers, counters, flip-flops, compare, math and scaling.
-- **Simulation**: scan cycle, RUN/STOP with cold restart, monitoring, forcing, PLC operands in the Scope.
+- **GRAFCET** (since 0.19): sequences with steps, transitions, actions, parallel branches and jumps; step variables `X3` and `X3.T`.
+- **Structured Text** (since 0.19): ST blocks with IF, CASE and loops, written in the ST editor with completion and live values.
+- **Simulation**: scan cycle, RUN/STOP with cold restart, monitoring, forcing, PLC operands and steps in the Scope.
 - **Checks and reports**: PLC checks when the simulation starts, the I/O list in print, PDF, Excel and CSV.
 
 All details are on the feature page [PLC](../features/plc.md).
@@ -31,6 +33,24 @@ All details are on the feature page [PLC](../features/plc.md).
     ---
 
     Tutorial: the star-delta starter with a PLC, its symbol table and five Ladder networks; monitor and force it.
+
+-   :material-traffic-light:{ .lg .middle } **[A pedestrian crossing in GRAFCET](pedestrian-crossing-grafcet.md)**
+
+    ---
+
+    Tutorial: a pedestrian crossing as one GRAFCET chart; watch the steps, record them in the Scope, force night mode.
+
+-   :material-sitemap:{ .lg .middle } **[GRAFCET](grafcet.md)**
+
+    ---
+
+    Steps, transitions, receptivities, actions with qualifiers, AND bars, jumps and how a chart runs.
+
+-   :material-code-braces:{ .lg .middle } **[Structured Text](../app/structured-text.md)**
+
+    ---
+
+    The ST block, the ST editor, the ST language of this version and the example Tank level (ST).
 
 -   :material-memory:{ .lg .middle } **[PLC feature](../features/plc.md)**
 

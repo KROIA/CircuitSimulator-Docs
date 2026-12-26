@@ -162,7 +162,7 @@ Gates, flip-flops, counters, timers and IEC 61131-3 function blocks.
 <div class="card domain-card" markdown>
 :material-cog-transfer-outline:{ .lg } **[PLC](plc/index.md)** <span class="status-badge">Available</span>
 
-A PLC CPU with I/O modules, programmed in Ladder or FBD, with monitoring and forcing.
+A PLC CPU with I/O modules, programmed in Ladder, FBD, GRAFCET or Structured Text, with monitoring and forcing.
 </div>
 
 <div class="card domain-card is-planned" markdown>
