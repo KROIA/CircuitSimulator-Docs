@@ -9,7 +9,7 @@ Eine **Übung** ist ein Projekt, das eine Lehrperson für Lernende vorbereitet. 
 
 Die Lehrperson arbeitet in der **Masterdatei**. Sie enthält die Aufgabe, die Störungen, die Hinweise, die Prüfungen und die Musterlösung. Daraus exportiert die Lehrperson eine **Fassung für Lernende** und gibt sie aus. Die Lernenden lösen sie, speichern sie und geben sie zurück. Bewertet werden alle Fassungen auf einmal, gegen die Masterdatei.
 
-Zum Erstellen und Ändern einer Übung braucht die Lizenz die Funktion **Ausbildung** (kostenlos). Übungen öffnen und lösen, messen, die Punkte im Übungsmodus und das Bewerten gehen ohne Lizenz.
+Zum Erstellen und Ändern einer Übung braucht die Lizenz die Funktion **Ausbildung**. Die Funktion kostet zurzeit nichts (Preis *Kostenlos*), braucht aber eine Lizenzdatei: **Hilfe › Lizenz...** in der App. Übungen öffnen und lösen, messen, die Punkte im Übungsmodus und das Bewerten gehen ohne Lizenz.
 
 ## Eine Übung erstellen
 
@@ -65,6 +65,11 @@ Jede Störung erhält eine ID (`F1`, `F2`, ...) und erscheint in der Masterdatei
 - **Mit Störungen simulieren** schaltet die Störungen für Ihre eigene Simulation ein oder aus, ab dem nächsten Start.
 - **Als Lernende ansehen** zeigt das Projekt so, wie die Lernenden es sehen: schreibgeschützt und ohne Marken. Ein zweiter Klick beendet die Ansicht.
 - **Für Lernende exportieren...** schreibt die Fassung für Lernende, standardmässig als `<master>-student.csim`. Prüfungen und Lösung bleiben in der Masterdatei, ausser im Übungsmodus.
+- **Prüfungen testen** führt die Prüfungen zweimal aus, ohne die Übung zu ändern: mit der **Masterschaltung ohne Antwort** (eine Fehlersuche sollte hier wenige oder keine Punkte erhalten) und mit einer **Musterantwort**, die jede Störung markiert und jede Messung protokolliert, nach der die Prüfungen fragen (sie sollte alle Punkte erhalten). Der Bereich zeigt eine Zeile pro Prüfung, zum Beispiel *Störung F1 gefunden* oder *Gemessen zwischen S1:2 und S2:2*, mit *bestanden* oder *NICHT BESTANDEN* und dem Grund.
+
+<figure markdown="span">
+  ![Prüfungen testen im Bereich Übung der Selbsthaltungs-Masterdatei: die Masterschaltung ohne Antwort und die Musterantwort, mit einer Zeile pro Prüfung](../assets/media/light/exercise-test-checks.png){ width="600" }
+</figure>
 
 !!! warning "Die Masterdatei aufbewahren"
     Zum Bewerten braucht es die Masterdatei. Wenn Sie nach dem Ausgeben die Störungen oder die Sperren ändern, werden die früheren Fassungen als `tampered` bewertet. Exportieren Sie dann neu und geben Sie die neue Fassung aus.
@@ -89,6 +94,16 @@ Die Fassung für Lernende verbirgt die Störungen und, ausser im Übungsmodus, d
 Im Übungsmodus führt **Abgeben** die Prüfungen sofort aus und zeigt *Punkte: x von y.*, auf Wunsch der Lehrperson auch die Musterlösung.
 
 ## Antworten bewerten
+
+### In der App
+
+Öffnen Sie die Masterdatei und klicken Sie auf **Abgaben bewerten...** (im Register **Übung**, im Bereich Übung oder unter **Extras → Übung**). Klicken Sie auf **Dateien...**, um die Fassungen der Lernenden zu wählen, oder auf **Ordner...**, um jede `.csim`-Datei eines Ordners zu bewerten. Die Bewertung läuft im Hintergrund; **Abbrechen** hält sie an. Die Tabelle hat eine Zeile pro Datei mit **Punkte**, **Max.**, **Ergebnis**, **Manipuliert** und einer **Bemerkung**; klappen Sie eine Zeile auf, um ihre Prüfungen zu sehen. **Exportieren...** schreibt den Bewertungsbericht als Excel-Arbeitsmappe oder CSV-Datei. Das Bewerten ändert nichts an der Masterdatei.
+
+<figure markdown="span">
+  ![Der Dialog Abgaben bewerten mit drei bewerteten Fassungen: Punkte, Max., Ergebnis und Manipuliert pro Datei und die Prüfungszeilen der aufgeklappten Fassungen](../assets/media/light/exercise-grading-dialog.png){ width="600" }
+</figure>
+
+### Auf der Kommandozeile
 
 Legen Sie die gespeicherten Fassungen der Lernenden in einen Ordner und führen Sie aus:
 

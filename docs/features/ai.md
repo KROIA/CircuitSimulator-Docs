@@ -48,4 +48,4 @@ Have it draft a motor self-holding circuit from one sentence, find out why a cir
 
 ## How to get it
 
-The AI assistant needs a licence. **For now the licence is free of charge.** Request it in the app under **Settings › License › Request a License...**, then activate it there. See [Features](index.md#how-to-get-a-licence) for the steps.
+The AI assistant needs a licence file with the **AI** feature. **It costs nothing at the moment** (price *No charge*). In the app, open **Help › License...**, click **Request a License...**, then activate the licence there. See [Features](index.md#how-to-get-a-licence) for the steps.

@@ -14,7 +14,7 @@ In diesem Tutorial steuert eine SPS einen Stern-Dreieck-Anlauf. Sie sehen sich d
 ## Bevor Sie beginnen
 
 - Circuit Simulator 0.18 oder neuer.
-- Öffnen, Simulieren, Beobachten und Forcen sind frei. Zum Ändern des Programms (Schritt 9) brauchen Sie eine Lizenz mit der Funktion **SPS**; sie ist kostenlos.
+- Öffnen, Simulieren, Beobachten und Forcen sind frei. Zum Ändern des Programms (Schritt 9) brauchen Sie eine Lizenz mit der Funktion **SPS**. Sie kostet zurzeit nichts (Preis *Kostenlos*), braucht aber eine Lizenzdatei: **Hilfe › Lizenz...** in der App.
 - Es hilft, den Stern-Dreieck-Anlauf zu kennen: siehe [Stern-Dreieck-Anlauf](../electrical/star-delta.md).
 
 ## 1. Das Beispiel öffnen

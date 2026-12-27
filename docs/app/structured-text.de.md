@@ -15,7 +15,7 @@ description: "SPS-Code in Strukturiertem Text (IEC 61131-3) schreiben: der ST-Ba
 
 - Circuit Simulator 0.19 oder neuer.
 - Eine CPU mit einem Programmblatt (siehe [SPS](../features/plc.md#programmblatter-und-netzwerke)).
-- Öffnen, Simulieren und Prüfen von ST-Code sind frei. Zum Schreiben oder Ändern von ST-Code brauchen Sie eine Lizenz mit der Funktion **SPS**; sie ist kostenlos.
+- Öffnen, Simulieren und Prüfen von ST-Code sind frei. Zum Schreiben oder Ändern von ST-Code brauchen Sie eine Lizenz mit der Funktion **SPS**. Sie kostet zurzeit nichts (Preis *Kostenlos*), braucht aber eine Lizenzdatei: **Hilfe › Lizenz...** in der App.
 
 ## Der ST-Baustein
 

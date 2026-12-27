@@ -123,9 +123,19 @@ The CPU works in a fixed **cycle**: it reads all inputs, runs all networks in or
 
 ## RUN, STOP and cold restart
 
-The CPU starts in RUN. Click the CPU on the Electrical sheet while the simulation runs, or use **Simulation → PLC → PLC RUN** and **PLC STOP** on a program sheet.
+The CPU starts in RUN. While the simulation runs, click the CPU on the Electrical sheet, or click the switch **Simulation → PLC → PLC RUN/STOP**. The switch is in the Simulation tab of a program sheet and, while the project has a CPU, of the Electrical sheets. It is pressed while the CPU is on RUN; its tooltip shows the position (*A1 is on RUN. Click to switch it to STOP.*). It switches the CPU of the program sheet shown, else the selected CPU or the only one.
 
-In STOP all outputs are 0; the inputs are still read. Going from STOP to RUN is a **cold restart**: markers, timers, counters and edges start from 0.
+In STOP all outputs are 0; the inputs are still read. A program sheet of a CPU in STOP shows the badge **A1: STOP** at its top right (**A1: STOP - no supply** without enough supply voltage, **A1: STOP - scan time exceeded** after a scan took too long) and draws the whole program grey: nothing conducts. Going from STOP to RUN is a **cold restart**: markers, timers, counters and edges start from 0.
+
+<figure markdown="span">
+  ![The program sheet PLC A1 with the CPU in STOP: the badge A1: STOP at the top right, and all networks grey](../assets/media/light/plc-stop-badge.png){ width="800" }
+</figure>
+
+**Tools → PLC** has the PLC commands in one place: New PLC Program Sheet, New Network, New GRAFCET Chart, New ST Block, Check ST, Symbols from Wiring, PLC RUN/STOP, Unforce All and the Symbol Table and ST Editor panels. An entry that cannot run now is greyed; its tooltip says why.
+
+<figure markdown="span">
+  ![The Tools → PLC menu](../assets/media/light/plc-tools-menu.png){ width="600" }
+</figure>
 
 ## Monitoring
 
@@ -141,11 +151,16 @@ While the simulation runs:
 
 - Right-click a contact, coil or variable: **Force A1.%I0.0 to 0** (or 1), **Unforce A1.%I0.0**.
 - Or type a value in the **Force** column of the Symbol table, or use its buttons **Force** and **Unforce**.
+- **Unforce All** removes every force of the CPU. It is in the context menu, in **Simulation → PLC**, in **Tools → PLC** and below the Symbol table.
 
-A forced input is set before the program runs, a forced output after it. Markers cannot be forced. A forced operand shows an **F**; the status bar shows **Forcing active**, and the force LED of the CPU is on. All forces end when the simulation stops. Forcing and RUN/STOP are recorded and replayed like your other operations.
+A forced input is set before the program runs, a forced output after it. Markers cannot be forced. A forced operand shows an **F**; the status bar shows **Forcing active**, and the force LED of the CPU is on. Click **Forcing active** to open the Symbol table with **Forced Only** on: it lists only the forced symbols, and forced addresses without a symbol below the table. All forces end when the simulation stops. Forcing and RUN/STOP are recorded and replayed like your other operations.
 
 <figure markdown="span">
   ![The input %I0.0 forced to 0: the contact shows the F marker, the status bar shows Forcing active](../assets/media/light/plc-forcing.png){ width="800" }
+</figure>
+
+<figure markdown="span">
+  ![The Symbol table after a click on Forcing active: Forced Only is on, so it lists only the forced symbols](../assets/media/light/plc-forced-only.png){ width="600" }
 </figure>
 
 ## Scope
@@ -186,7 +201,7 @@ On a program sheet the AI assistant reads the program as text (for example `%Q0.
 
 ## Licence
 
-Opening, viewing, simulating, monitoring, forcing, RUN/STOP, tests, grading and checking ST code are free. Editing program sheets (also GRAFCET charts and ST blocks) and the symbol table, and placing PLC hardware, need a licence with the **PLC** feature; the feature is free of charge. Without it, the electrical circuit stays editable, so a project with a PLC never becomes view-only.
+Opening, viewing, simulating, monitoring, forcing, RUN/STOP, tests, grading and checking ST code are free. Editing program sheets (also GRAFCET charts and ST blocks) and the symbol table, and placing PLC hardware, need a licence with the **PLC** feature. The feature costs nothing at the moment (price *No charge*), but it needs a licence file: **Help › License...** in the app. Without it, the electrical circuit stays editable, so a project with a PLC never becomes view-only.
 
 ## Related pages
 

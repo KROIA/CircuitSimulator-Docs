@@ -9,7 +9,7 @@ An **exercise** is a project that a teacher prepares for students. In a **troubl
 
 The teacher works in the **master** file. It holds the task, the faults, the hints, the checks and the sample solution. The teacher exports a **student copy** and hands it out. The students solve it, save it and hand it back. The teacher grades all copies at once against the master.
 
-Making and changing an exercise needs the **Education** feature of the license (free of charge). Opening and solving an exercise, measuring, the practice points and grading need no license.
+Making and changing an exercise needs the **Education** feature of the license. The feature costs nothing at the moment (price *No charge*), but it needs a licence file: **Help › License...** in the app. Opening and solving an exercise, measuring, the practice points and grading need no license.
 
 ## Make an exercise
 
@@ -65,6 +65,11 @@ Each fault gets an id (`F1`, `F2`, ...) and shows in the master as a red cross w
 - **Simulate with Faults** switches the faults on or off for your own simulation, from the next start.
 - **Preview as Student** shows the project as the students see it, read-only and without the markers. Click it again to edit.
 - **Export for Students...** writes the student copy, by default `<master>-student.csim`. The checks and the solution stay in the master, except in a practice copy.
+- **Test Checks** runs the checks twice, without changing the exercise: on the **master circuit without an answer** (a troubleshooting exercise should get few or no points here) and on a **sample answer** that marks every fault and logs each measurement the checks ask for (it should get every point). The panel shows one row per check, for example *Fault F1 found* or *Measured between S1:2 and S2:2*, with *pass* or *FAIL* and the reason.
+
+<figure markdown="span">
+  ![Test Checks in the Exercise panel of the latch master: the master circuit without an answer and the sample answer, with one row per check](../assets/media/light/exercise-test-checks.png){ width="600" }
+</figure>
 
 !!! warning "Keep the master"
     Grading needs the master. If you change the faults or the locks after you handed out the copies, the earlier copies grade as `tampered`. Export again and hand out the new copy.
@@ -89,6 +94,16 @@ The student copy hides the faults, and (unless it is a practice copy) the checks
 In a practice copy, **Submit** runs the checks at once and shows *Points: x of y.*, and the sample solution if the teacher allows it.
 
 ## Grade the answers
+
+### In the app
+
+Open the master and click **Grade Submissions...** (on the **Exercise** tab, in the Exercise panel or in **Tools → Exercise**). Click **Files...** to pick the students' copies, or **Folder...** to grade every `.csim` file of a folder. The grading runs in the background; **Cancel** stops it. The table has one row per file with **Points**, **Max**, **Result**, **Tampered** and a **Note**; expand a row to see its checks. **Export...** writes the grading report as an Excel workbook or a CSV file. Grading changes nothing in the master.
+
+<figure markdown="span">
+  ![The Grade Submissions dialog with three graded copies: points, max, result and tampered per file, and the check rows of the expanded copies](../assets/media/light/exercise-grading-dialog.png){ width="600" }
+</figure>
+
+### On the command line
 
 Put the saved student copies into one folder and run:
 

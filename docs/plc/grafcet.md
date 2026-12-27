@@ -15,7 +15,7 @@ description: "Draw a sequence as a GRAFCET chart (IEC 60848) on a PLC program sh
 
 - Circuit Simulator 0.19 or newer.
 - A CPU with a program sheet (see [PLC](../features/plc.md#program-sheets-and-networks)).
-- Opening, simulating, monitoring and forcing are free. Drawing or changing a chart needs a licence with the **PLC** feature; it is free of charge.
+- Opening, simulating, monitoring and forcing are free. Drawing or changing a chart needs a licence with the **PLC** feature. It costs nothing at the moment (price *No charge*), but it needs a licence file: **Help › License...** in the app.
 
 To learn GRAFCET with an example, follow the tutorial [A pedestrian crossing in GRAFCET](pedestrian-crossing-grafcet.md).
 

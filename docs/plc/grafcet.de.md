@@ -15,7 +15,7 @@ description: "Einen Ablauf als GRAFCET (IEC 60848) auf einem SPS-Programmblatt z
 
 - Circuit Simulator 0.19 oder neuer.
 - Eine CPU mit einem Programmblatt (siehe [SPS](../features/plc.md#programmblatter-und-netzwerke)).
-- Öffnen, Simulieren, Beobachten und Forcen sind frei. Zum Zeichnen oder Ändern eines GRAFCET brauchen Sie eine Lizenz mit der Funktion **SPS**; sie ist kostenlos.
+- Öffnen, Simulieren, Beobachten und Forcen sind frei. Zum Zeichnen oder Ändern eines GRAFCET brauchen Sie eine Lizenz mit der Funktion **SPS**. Sie kostet zurzeit nichts (Preis *Kostenlos*), braucht aber eine Lizenzdatei: **Hilfe › Lizenz...** in der App.
 
 Um GRAFCET an einem Beispiel zu lernen, folgen Sie dem Tutorial [Eine Fußgängerampel in GRAFCET](pedestrian-crossing-grafcet.md).
 
@@ -144,7 +144,7 @@ In jedem Zyklus folgt der GRAFCET den Regeln der IEC 60848:
 7. **Stabile Situation.** Die kontinuierlichen Aktionen folgen den Schritten, die am Ende aktiv sind. Dann läuft das nächste Netzwerk.
 8. **Flanken.** `P(a)` und `N(a)` sind nur in der ersten Prüfung eines Zyklus wahr. Ein Tastendruck kann also nicht zwei Transitionen nacheinander schalten.
 
-Schalten die Transitionen fortlaufend im Kreis, zum Beispiel zwei Transitionen mit der Weiterschaltbedingung `1` in einem Ring, hält der GRAFCET nach einer Anzahl Prüfungen an und behält seine Schritte. **Meldungen** zeigt eine Warnung mit der CPU und den Schritten, zum Beispiel *SPS A1: der GRAFCET erreicht keine stabile Situation: seine Transitionen schalten fortlaufend im Kreis. Er hält nach 3 Entwicklungen in einem Zyklus an, aktive Schritte: X1, X2.* Die CPU läuft weiter.
+Schalten die Transitionen fortlaufend im Kreis, zum Beispiel zwei Transitionen mit der Weiterschaltbedingung `1` in einem Ring, hält die Ablaufkette nach einer Anzahl Prüfungen an und behält ihre Schritte. **Meldungen** zeigt eine Warnung mit der CPU und den Schritten, zum Beispiel *SPS A1: die Ablaufkette erreicht keine stabile Situation: ihre Transitionen schalten fortlaufend im Kreis. Sie hält nach 3 Entwicklungen in einem SPS-Zyklus an, aktive Schritte: X1, X2.* Die CPU läuft weiter.
 
 ## Während die Simulation läuft
 

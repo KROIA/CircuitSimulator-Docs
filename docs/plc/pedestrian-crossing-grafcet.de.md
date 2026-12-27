@@ -14,7 +14,7 @@ In diesem Tutorial steuert eine SPS die Ampel eines Fußgängerüberwegs mit ein
 ## Bevor Sie beginnen
 
 - Circuit Simulator 0.19 oder neuer.
-- Öffnen, Simulieren, Beobachten und Forcen sind frei. Zum Ändern des GRAFCET (Schritt 9) brauchen Sie eine Lizenz mit der Funktion **SPS**; sie ist kostenlos.
+- Öffnen, Simulieren, Beobachten und Forcen sind frei. Zum Ändern des GRAFCET (Schritt 9) brauchen Sie eine Lizenz mit der Funktion **SPS**. Sie kostet zurzeit nichts (Preis *Kostenlos*), braucht aber eine Lizenzdatei: **Hilfe › Lizenz...** in der App.
 - Es hilft, die Grundlagen der SPS zu kennen: siehe das Tutorial [Stern-Dreieck mit SPS](star-delta-on-a-plc.md). Die Elemente eines GRAFCET erklärt die Seite [GRAFCET](grafcet.md).
 
 ## 1. Das Beispiel öffnen

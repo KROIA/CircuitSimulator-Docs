@@ -52,9 +52,9 @@ Free features need nothing: install the app and start.
 
 For a licensed feature such as the AI assistant:
 
-1. In Circuit Simulator, open **Settings › License** (German UI: *Einstellungen › Lizenz*).
-2. Click **Request a License...** (German UI: *Lizenz anfordern*). A wizard asks for the licence type (online or offline), the features, your name and the number of PCs.
+1. In Circuit Simulator, open **Help › License...** (German UI: *Hilfe › Lizenz...*). It opens the License page of the settings.
+2. Click **Request a License...** (German UI: *Lizenz anfordern...*). A wizard asks for the licence type (online or offline), the features, your name and the number of PCs.
 3. The wizard writes an email text for you. Send it as it says. Circuit Simulator itself sends nothing.
-4. You get a product key or a licence file. Enter it under **Settings › License** and click **Activate**. The features turn on at once.
+4. You get a product key or a licence file. Enter it on the same page (**Help › License...**) and click **Activate**. The features turn on at once.
 
-The same window opens at the first start when no licence is present. You can add a licence at any time later.
+Circuit Simulator asks nothing about a licence when it starts. You can add a licence at any time.

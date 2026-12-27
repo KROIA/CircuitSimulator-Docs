@@ -52,9 +52,9 @@ Kostenlose Funktionen brauchen nichts: App installieren und loslegen.
 
 Für eine lizenzierte Funktion wie den KI-Assistenten:
 
-1. Öffnen Sie in Circuit Simulator **Einstellungen › Lizenz**.
-2. Klicken Sie auf **Lizenz anfordern**. Ein Assistent fragt nach der Lizenzart (online oder offline), den Funktionen, Ihrem Namen und der Anzahl PCs.
+1. Öffnen Sie in Circuit Simulator **Hilfe › Lizenz...**. Es öffnet die Seite Lizenz der Einstellungen.
+2. Klicken Sie auf **Lizenz anfordern...**. Ein Assistent fragt nach der Lizenzart (online oder offline), den Funktionen, Ihrem Namen und der Anzahl PCs.
 3. Der Assistent erstellt einen E-Mail-Text. Senden Sie ihn wie angegeben. Circuit Simulator selbst sendet nichts.
-4. Sie erhalten einen Produktschlüssel oder eine Lizenzdatei. Geben Sie ihn unter **Einstellungen › Lizenz** ein und klicken Sie auf **Aktivieren**. Die Funktionen sind sofort eingeschaltet.
+4. Sie erhalten einen Produktschlüssel oder eine Lizenzdatei. Geben Sie ihn auf derselben Seite (**Hilfe › Lizenz...**) ein und klicken Sie auf **Aktivieren**. Die Funktionen sind sofort eingeschaltet.
 
-Dasselbe Fenster erscheint beim ersten Start, wenn keine Lizenz vorhanden ist. Sie können jederzeit später eine Lizenz hinzufügen.
+Circuit Simulator fragt beim Start nicht nach einer Lizenz. Sie können jederzeit eine Lizenz hinzufügen.

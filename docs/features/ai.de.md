@@ -48,4 +48,4 @@ Lassen Sie aus einem Satz eine Selbsthaltung für einen Motor entwerfen, finden 
 
 ## So erhalten Sie ihn
 
-Der KI-Assistent braucht eine Lizenz. **Zurzeit ist die Lizenz kostenlos.** Fordern Sie sie in der App unter **Einstellungen › Lizenz › Lizenz anfordern** an und aktivieren Sie sie dort. Die Schritte stehen unter [Funktionen](index.md#so-erhalten-sie-eine-lizenz).
+Der KI-Assistent braucht eine Lizenzdatei mit der Funktion **KI**. **Sie kostet zurzeit nichts** (Preis *Kostenlos*). Öffnen Sie in der App **Hilfe › Lizenz...**, klicken Sie auf **Lizenz anfordern...** und aktivieren Sie die Lizenz dort. Die Schritte stehen unter [Funktionen](index.md#so-erhalten-sie-eine-lizenz).

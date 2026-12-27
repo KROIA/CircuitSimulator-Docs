@@ -14,7 +14,7 @@ In this tutorial a PLC runs the lights of a pedestrian crossing with one GRAFCET
 ## Before you start
 
 - Circuit Simulator 0.19 or newer.
-- Opening, simulating, monitoring and forcing are free. Changing the chart (step 9) needs a licence with the **PLC** feature; it is free of charge.
+- Opening, simulating, monitoring and forcing are free. Changing the chart (step 9) needs a licence with the **PLC** feature. It costs nothing at the moment (price *No charge*), but it needs a licence file: **Help › License...** in the app.
 - It helps to know the PLC basics: see the tutorial [Star-delta on a PLC](star-delta-on-a-plc.md). The elements of a chart are explained on the page [GRAFCET](grafcet.md).
 
 ## 1. Open the example

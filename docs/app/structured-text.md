@@ -15,7 +15,7 @@ description: "Write PLC code in Structured Text (IEC 61131-3): the ST block, the
 
 - Circuit Simulator 0.19 or newer.
 - A CPU with a program sheet (see [PLC](../features/plc.md#program-sheets-and-networks)).
-- Opening, simulating and checking ST code are free. Writing or changing ST code needs a licence with the **PLC** feature; it is free of charge.
+- Opening, simulating and checking ST code are free. Writing or changing ST code needs a licence with the **PLC** feature. It costs nothing at the moment (price *No charge*), but it needs a licence file: **Help › License...** in the app.
 
 ## The ST block
 

@@ -123,9 +123,19 @@ Die CPU arbeitet in einem festen **Zyklus**: Sie liest alle Eingänge, führt al
 
 ## RUN, STOP und Kaltstart
 
-Die CPU startet in RUN. Klicken Sie während der Simulation auf die CPU im Elektrik-Blatt, oder verwenden Sie auf einem Programmblatt **Simulation → SPS → SPS RUN** und **SPS STOP**.
+Die CPU startet in RUN. Klicken Sie während der Simulation auf die CPU im Elektrik-Blatt, oder klicken Sie auf den Schalter **Simulation → SPS → SPS RUN/STOP**. Der Schalter ist im Register Simulation eines Programmblatts und, solange das Projekt eine CPU hat, der Elektrik-Blätter. Er ist gedrückt, solange die CPU auf RUN steht; sein Tooltip zeigt die Stellung (*A1 steht auf RUN. Klicken, um auf STOP zu schalten.*). Er schaltet die CPU des gezeigten Programmblatts, sonst die ausgewählte oder die einzige CPU.
 
-In STOP sind alle Ausgänge 0; die Eingänge werden weiter gelesen. Der Wechsel von STOP nach RUN ist ein **Kaltstart**: Merker, Zeiten, Zähler und Flanken beginnen wieder bei 0.
+In STOP sind alle Ausgänge 0; die Eingänge werden weiter gelesen. Ein Programmblatt einer CPU in STOP zeigt oben rechts das Schild **A1: STOP** (**A1: STOP - keine Versorgung** ohne genügend Versorgungsspannung, **A1: STOP - Zykluszeit überschritten** nach einem zu langen Zyklus) und zeichnet das ganze Programm grau: nichts leitet. Der Wechsel von STOP nach RUN ist ein **Kaltstart**: Merker, Zeiten, Zähler und Flanken beginnen wieder bei 0.
+
+<figure markdown="span">
+  ![Das Programmblatt SPS A1 mit der CPU in STOP: das Schild A1: STOP oben rechts, alle Netzwerke grau](../assets/media/light/plc-stop-badge.png){ width="800" }
+</figure>
+
+**Extras → SPS** hat die SPS-Befehle an einem Ort: Neues SPS-Programmblatt, Neues Netzwerk, Neue GRAFCET-Ablaufkette, Neuer ST-Baustein, ST prüfen, Symbole aus Verdrahtung, SPS RUN/STOP, Alles Forcen aufheben und die Bereiche Symboltabelle und ST-Editor. Ein Eintrag, der gerade nicht ausführbar ist, ist grau; sein Tooltip sagt, warum.
+
+<figure markdown="span">
+  ![Das Menü Extras → SPS](../assets/media/light/plc-tools-menu.png){ width="600" }
+</figure>
 
 ## Beobachten
 
@@ -141,11 +151,16 @@ Während die Simulation läuft:
 
 - Rechtsklick auf einen Kontakt, eine Spule oder eine Variable: **A1.%I0.0 auf 0 forcen** (oder auf 1), **Forcen von A1.%I0.0 aufheben**.
 - Oder geben Sie in der Spalte **Forcen** der Symboltabelle einen Wert ein, oder verwenden Sie ihre Schaltflächen **Forcen** und **Forcen aufheben**.
+- **Alles Forcen aufheben** hebt jedes Forcen der CPU auf. Es steht im Kontextmenü, unter **Simulation → SPS**, unter **Extras → SPS** und unter der Symboltabelle.
 
-Ein geforcter Eingang wird vor dem Programm gesetzt, ein geforcter Ausgang danach. Merker lassen sich nicht forcen. Ein geforcter Operand zeigt ein **F**; die Statusleiste zeigt **Forcen aktiv**, und die Force-LED der CPU leuchtet. Alle Forces enden, wenn die Simulation stoppt. Forcen und RUN/STOP werden wie Ihre anderen Bedienungen aufgezeichnet und wiedergegeben.
+Ein geforcter Eingang wird vor dem Programm gesetzt, ein geforcter Ausgang danach. Merker lassen sich nicht forcen. Ein geforcter Operand zeigt ein **F**; die Statusleiste zeigt **Forcen aktiv**, und die Force-LED der CPU leuchtet. Ein Klick auf **Forcen aktiv** öffnet die Symboltabelle mit **Nur geforcte**: Sie listet nur die geforcten Symbole, geforcte Adressen ohne Symbol stehen unter der Tabelle. Alle Forces enden, wenn die Simulation stoppt. Forcen und RUN/STOP werden wie Ihre anderen Bedienungen aufgezeichnet und wiedergegeben.
 
 <figure markdown="span">
   ![Der Eingang %I0.0 auf 0 geforct: der Kontakt zeigt die Markierung F, die Statusleiste zeigt Forcen aktiv](../assets/media/light/plc-forcing.png){ width="800" }
+</figure>
+
+<figure markdown="span">
+  ![Die Symboltabelle nach einem Klick auf Forcen aktiv: Nur geforcte ist an, sie listet nur die geforcten Symbole](../assets/media/light/plc-forced-only.png){ width="600" }
 </figure>
 
 ## Oszilloskop
@@ -186,7 +201,7 @@ Auf einem Programmblatt liest der KI-Assistent das Programm als Text (zum Beispi
 
 ## Lizenz
 
-Öffnen, Ansehen, Simulieren, Beobachten, Forcen, RUN/STOP, Tests, Bewertungen und das Prüfen von ST-Code sind frei. Zum Bearbeiten von Programmblättern (auch GRAFCET-Ablaufketten und ST-Bausteinen) und der Symboltabelle und zum Setzen von SPS-Hardware brauchen Sie eine Lizenz mit der Funktion **SPS**; die Funktion ist kostenlos. Ohne sie bleibt die elektrische Schaltung bearbeitbar, ein Projekt mit SPS ist also nie nur zur Ansicht.
+Öffnen, Ansehen, Simulieren, Beobachten, Forcen, RUN/STOP, Tests, Bewertungen und das Prüfen von ST-Code sind frei. Zum Bearbeiten von Programmblättern (auch GRAFCET-Ablaufketten und ST-Bausteinen) und der Symboltabelle und zum Setzen von SPS-Hardware brauchen Sie eine Lizenz mit der Funktion **SPS**. Die Funktion kostet zurzeit nichts (Preis *Kostenlos*), braucht aber eine Lizenzdatei: **Hilfe › Lizenz...** in der App. Ohne sie bleibt die elektrische Schaltung bearbeitbar, ein Projekt mit SPS ist also nie nur zur Ansicht.
 
 ## Verwandte Seiten
 
