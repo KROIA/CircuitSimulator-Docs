@@ -54,4 +54,4 @@ Die Logikdomäne simuliert digitale Schaltungen ereignisgesteuert: Gatter, Flipf
 
 - [Logikbauteile](parts.md): alle Logikbauteile mit ihren Eingängen, Ausgängen und Parametern.
 - [Oszilloskop und Zeitdiagramm](../app/scope-and-timing-diagram.md): Logiksignale über die Zeit aufzeichnen.
-- [SPS](../plc/index.md): eine SPS-CPU mit E/A-Baugruppen und ihr Programm in KOP oder FUP. GRAFCET ist geplant ([Roadmap](../roadmap.md)).
+- [SPS](../plc/index.md): eine SPS-CPU mit I/O-Baugruppen und ihr Programm in KOP oder FUP. GRAFCET ist geplant ([Roadmap](../roadmap.md)).

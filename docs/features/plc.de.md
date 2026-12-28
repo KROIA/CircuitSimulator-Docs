@@ -1,11 +1,11 @@
 ---
 title: "SPS"
-description: "Eine SPS simulieren: CPU und E/A-Baugruppen im Schaltplan, eine Symboltabelle, Programme in KOP, FUP, GRAFCET und Strukturiertem Text, ein fester Zyklus, Beobachten und Forcen."
+description: "Eine SPS simulieren: CPU und I/O-Baugruppen im Schaltplan, eine Symboltabelle, Programme in KOP, FUP, GRAFCET und Strukturiertem Text, ein fester Zyklus, Beobachten und Forcen."
 ---
 
 # SPS
 
-Mit der Funktion **SPS** steuert eine speicherprogrammierbare Steuerung Ihren Steuerstromkreis. Sie setzen die CPU und ihre E/A-Baugruppen auf das Elektrik-Blatt, geben den Adressen in der **Symboltabelle** Namen und zeichnen das Programm im **Kontaktplan** (KOP) oder im **Funktionsplan** (FUP) auf eigenen **Programmblättern**. Seit Version 0.19 kann das Programm auch **GRAFCET**-Ablaufketten und Bausteine in **Strukturiertem Text** (ST) enthalten. Beim Simulieren zeigt das Programm den Stromfluss und die Werte, und Sie können Eingänge und Ausgänge forcen.
+Mit der Funktion **SPS** steuert eine speicherprogrammierbare Steuerung Ihren Steuerstromkreis. Sie setzen die CPU und ihre I/O-Baugruppen auf das Elektrik-Blatt, geben den Adressen in der **Symboltabelle** Namen und zeichnen das Programm im **Kontaktplan** (KOP) oder im **Funktionsplan** (FUP) auf eigenen **Programmblättern**. Seit Version 0.19 kann das Programm auch **GRAFCET**-Ablaufketten und Bausteine in **Strukturiertem Text** (ST) enthalten. Beim Simulieren zeigt das Programm den Stromfluss und die Werte, und Sie können Eingänge und Ausgänge forcen.
 
 <figure markdown="span">
   ![Das Programmblatt PLC A1 des Beispiels Stern-Dreieck mit SPS, während der Motor im Stern läuft: die leitenden Kontakte und Spulen sind grün, der TON zeigt seine abgelaufene Zeit](../assets/media/light/plc-monitor.png){ width="800" }
@@ -21,7 +21,7 @@ Mit der Funktion **SPS** steuert eine speicherprogrammierbare Steuerung Ihren St
 - **Strukturierter Text** (IEC 61131-3): ST-Bausteine mit IF, CASE, FOR, WHILE, REPEAT, Zeiten und Zählern, und ein ST-Editor mit Vervollständigung und aktuellen Werten.
 - **Fester Zyklus**: Eingänge lesen, Netzwerke ausführen, Ausgänge schreiben. Tests und Bewertungen ergeben immer dasselbe.
 - **Beobachten und Forcen** während der Simulation, RUN/STOP und SPS-Operanden im Oszilloskop.
-- **E/A-Liste** im Druck, als PDF, Excel und CSV.
+- **I/O-Liste** im Druck, als PDF, Excel und CSV.
 
 ## Die Hardware
 
@@ -39,7 +39,7 @@ Die SPS-Bauteile stehen in der Standardbibliothek **Elektrik-Grundlagen**, Kateg
 Die CPU und ihre Baugruppen sind **ein Betriebsmittel** mit einem Kennzeichen, zum Beispiel **A1**. Eine neue Baugruppe gehört zur einzigen CPU des Blocks und erhält die nächste freie **Anfangsadresse** (digital ab 0, analog ab 64). Sie können die Anfangsadresse in **Eigenschaften** ändern. Auf dem Blatt zeigt jeder Kanal seine Adresse und sein Symbol, zum Beispiel `%I0.0 Stop`.
 
 <figure markdown="span">
-  ![Das Elektrik-Blatt des Beispiels: die SPS A1 mit CPU, DI 8 und DQ 4 Relais, die E/A-Beschriftungen an den Kanälen](../assets/media/light/plc-hardware.png){ width="800" }
+  ![Das Elektrik-Blatt des Beispiels: die SPS A1 mit CPU, DI 8 und DQ 4 Relais, die I/O-Beschriftungen an den Kanälen](../assets/media/light/plc-hardware.png){ width="800" }
 </figure>
 
 Ein Rechtsklick auf die CPU bietet **Neues SPS-Programm** und **Symboltabelle**.
@@ -175,23 +175,23 @@ Ein geforcter Eingang wird vor dem Programm gesetzt, ein geforcter Ausgang danac
 
 Diese Befunde verhindern den Start der Simulation: ein KOP-Netzwerk, das nicht aus Reihen- und Parallelschaltungen besteht, eine FUP-Schleife, ein unbekannter Operand und eine FUP-Verbindung, die von zwei Ausgängen getrieben wird.
 
-Diese Warnungen stehen in **Projekteinstellungen**, Registerkarte **ERC**, wo Sie jede auf Aus, Info, Warnung oder Fehler stellen: *SPS-Programmblatt ohne CPU*, *SPS-Operand mit falschem Typ*, *SPS-Ausgang an mehreren Stellen geschrieben* (Spulen, GRAFCET-Aktionen, ST-Zuweisungen), *SPS-Adresse ohne E/A-Baugruppe*, *SPS-E/A-Baugruppen auf denselben Adressen*, und seit 0.19 die Warnungen zu GRAFCET und ST *GRAFCET-Ablaufkette ohne Anfangsschritt*, *GRAFCET-Schritt, zu dem keine Transition führt*, *GRAFCET-Transition ohne Weiterschaltbedingung*, *SPS-Symbol mit dem Namen eines GRAFCET-Schritts* und *ST-CASE-Marke doppelt abgedeckt*.
+Diese Warnungen stehen in **Projekteinstellungen**, Registerkarte **ERC**, wo Sie jede auf Aus, Info, Warnung oder Fehler stellen: *SPS-Programmblatt ohne CPU*, *SPS-Operand mit falschem Typ*, *SPS-Ausgang an mehreren Stellen geschrieben* (Spulen, GRAFCET-Aktionen, ST-Zuweisungen), *SPS-Adresse ohne I/O-Baugruppe*, *SPS-I/O-Baugruppen auf denselben Adressen*, und seit 0.19 die Warnungen zu GRAFCET und ST *GRAFCET-Ablaufkette ohne Anfangsschritt*, *GRAFCET-Schritt, zu dem keine Transition führt*, *GRAFCET-Transition ohne Weiterschaltbedingung*, *SPS-Symbol mit dem Namen eines GRAFCET-Schritts* und *ST-CASE-Marke doppelt abgedeckt*.
 
 Freie Kanäle einer Baugruppe ohne Draht melden keinen offenen Anschluss.
 
 Die Prüfungen von Ablaufketten und ST-Bausteinen stehen auf den Seiten [GRAFCET](../plc/grafcet.md#prufungen) und [Strukturierter Text](../app/structured-text.md#prufungen).
 
-## E/A-Liste
+## I/O-Liste
 
-Die **E/A-Liste** hat eine Zeile je Kanal einer Baugruppe: Adresse, Symbol, Typ, Kommentar, Baugruppe, Anschluss, angeschlossenes Betriebsmittel und Ort. Ihre Seiten folgen im Druck und im PDF auf die Stückliste und die Verbindungsliste. **Datei → Berichte exportieren...** mit **Stückliste und Verbindungsliste** fügt sie der Excel-Arbeitsmappe hinzu. Auf der Kommandozeile: `CircuitSimCli --project mein.csim --export-report plcio ea.xlsx`.
+Die **I/O-Liste** hat eine Zeile je Kanal einer Baugruppe: Adresse, Symbol, Typ, Kommentar, Baugruppe, Anschluss, angeschlossenes Betriebsmittel und Ort. Ihre Seiten folgen im Druck und im PDF auf die Stückliste und die Verbindungsliste. **Datei → Berichte exportieren...** mit **Stückliste und Verbindungsliste** fügt sie der Excel-Arbeitsmappe hinzu. Auf der Kommandozeile: `CircuitSimCli --project mein.csim --export-report plcio io.xlsx`.
 
 <figure markdown="span">
-  ![Die E/A-Liste des Beispiels mit 12 Zeilen](../assets/media/light/plc-io-list.png){ width="800" }
+  ![Die I/O-Liste des Beispiels mit 12 Zeilen](../assets/media/light/plc-io-list.png){ width="800" }
 </figure>
 
 ## KI-Assistent
 
-Auf einem Programmblatt liest der KI-Assistent das Programm als Text (zum Beispiel `%Q0.0 := (%I0.1 OR %Q0.0) AND %I0.0`), die Symboltabelle und die E/A-Liste. Er legt Symbole und Netzwerke an und setzt und verdrahtet Kontakte, Spulen und Bausteine, alles als eine KI-Änderung, die Sie annehmen oder verwerfen. Er baut auch GRAFCET-Ablaufketten, schreibt ST-Bausteine und prüft Weiterschaltbedingungen und ST-Code, bevor er sie verwendet. In einer Übung im Modus **Tutor** erklärt er das Programm, forct aber nicht und liest keine aktuellen Werte. Siehe [KI-Assistent](../app/ai-assistant.md).
+Auf einem Programmblatt liest der KI-Assistent das Programm als Text (zum Beispiel `%Q0.0 := (%I0.1 OR %Q0.0) AND %I0.0`), die Symboltabelle und die I/O-Liste. Er legt Symbole und Netzwerke an und setzt und verdrahtet Kontakte, Spulen und Bausteine, alles als eine KI-Änderung, die Sie annehmen oder verwerfen. Er baut auch GRAFCET-Ablaufketten, schreibt ST-Bausteine und prüft Weiterschaltbedingungen und ST-Code, bevor er sie verwendet. In einer Übung im Modus **Tutor** erklärt er das Programm, forct aber nicht und liest keine aktuellen Werte. Siehe [KI-Assistent](../app/ai-assistant.md).
 
 ## Beispiel
 

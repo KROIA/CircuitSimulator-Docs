@@ -1,6 +1,6 @@
 ---
 title: "Stern-Dreieck mit SPS"
-description: "Das Beispiel Stern-Dreieck mit SPS: die SPS A1 mit DI 8 und DQ 4 Relais, ihre Symboltabelle und fünf KOP-Netzwerke; Beobachten, Forcen, RUN/STOP und die E/A-Liste."
+description: "Das Beispiel Stern-Dreieck mit SPS: die SPS A1 mit DI 8 und DQ 4 Relais, ihre Symboltabelle und fünf KOP-Netzwerke; Beobachten, Forcen, RUN/STOP und die I/O-Liste."
 ---
 
 # Stern-Dreieck mit SPS
@@ -41,7 +41,7 @@ Auf dem Blatt **Main** besteht die SPS `A1` aus drei Teilen: der **CPU**, einer 
 Jeder Kanal zeigt auf dem Blatt seine Adresse und sein Symbol, zum Beispiel `%I0.0 Stop`.
 
 <figure markdown="span">
-  ![Das Blatt Main: die SPS A1 mit CPU, DI 8 und DQ 4 Relais; die E/A-Beschriftungen an den Kanälen](../assets/media/light/plc-hardware.png){ width="800" }
+  ![Das Blatt Main: die SPS A1 mit CPU, DI 8 und DQ 4 Relais; die I/O-Beschriftungen an den Kanälen](../assets/media/light/plc-hardware.png){ width="800" }
 </figure>
 
 `S0` ist ein Öffner: Sein Eingang `%I0.0` ist 1, solange niemand drückt. Deshalb verwendet das Programm für `Stop` einen **Schliesser**. Ein Drahtbruch hält den Motor dann an, wie es sein soll.
@@ -142,18 +142,18 @@ Für diesen Schritt brauchen Sie die Funktion **SPS**.
 
 Mit ++"Strg"+z++ machen Sie die Änderung rückgängig.
 
-## 10. Die E/A-Liste ausgeben
+## 10. Die I/O-Liste ausgeben
 
-**Datei → Exportieren...** mit **Stückliste, Verbindungsliste und E/A-Liste anhängen** hängt auch die E/A-Liste nach der Stückliste und der Verbindungsliste an. Sie hat eine Zeile je Kanal: Adresse, Symbol, Typ, Kommentar, Baugruppe, Anschluss, das angeschlossene Betriebsmittel und seinen Ort. Auf der Kommandozeile schreibt
+**Datei → Exportieren...** mit **Stückliste, Verbindungsliste und I/O-Liste anhängen** hängt auch die I/O-Liste nach der Stückliste und der Verbindungsliste an. Sie hat eine Zeile je Kanal: Adresse, Symbol, Typ, Kommentar, Baugruppe, Anschluss, das angeschlossene Betriebsmittel und seinen Ort. Auf der Kommandozeile schreibt
 
 ```
-CircuitSimCli --project :/examples/plc-stardelta.csim --export-report plcio ea.csv
+CircuitSimCli --project :/examples/plc-stardelta.csim --export-report plcio io.csv
 ```
 
 die 12 Zeilen als CSV-Datei. Mit `--test :/examples/plc-stardelta.test.js` läuft der mitgelieferte Test den ganzen Ablauf durch, auch einen blockierten Läufer, der `Q0` auslöst, und vergibt 30 Punkte.
 
 <figure markdown="span">
-  ![Die E/A-Liste des Beispiels mit 12 Zeilen](../assets/media/light/plc-io-list.png){ width="800" }
+  ![Die I/O-Liste des Beispiels mit 12 Zeilen](../assets/media/light/plc-io-list.png){ width="800" }
 </figure>
 
 ## Wenn etwas nicht klappt
@@ -168,7 +168,7 @@ die 12 Zeilen als CSV-Datei. Mit `--test :/examples/plc-stardelta.test.js` läuf
 
 ## Verwandte Seiten
 
-- [SPS](../features/plc.md): Hardware, Adressen, KOP und FUP, Forcen und die E/A-Liste im Einzelnen.
+- [SPS](../features/plc.md): Hardware, Adressen, KOP und FUP, Forcen und die I/O-Liste im Einzelnen.
 - [Stern-Dreieck-Anlauf](../electrical/star-delta.md): derselbe Anlauf mit einem Zeitrelais.
 - [Oszilloskop und Zeitdiagramm](../app/scope-and-timing-diagram.md): Signale über die Zeit aufzeichnen.
 - [Testskripte](../app/test-scripts.md): eine Schaltung mit einem Skript prüfen.

@@ -1,11 +1,11 @@
 ---
 title: "SPS"
-description: "Eine SPS simulieren: eine CPU mit E/A-Baugruppen auf dem Elektrik-Blatt, ihr Programm in KOP, FUP, GRAFCET oder Strukturiertem Text, der Zyklus, Beobachten und Forcen."
+description: "Eine SPS simulieren: eine CPU mit I/O-Baugruppen auf dem Elektrik-Blatt, ihr Programm in KOP, FUP, GRAFCET oder Strukturiertem Text, der Zyklus, Beobachten und Forcen."
 ---
 
 # SPS
 
-Die SPS-Domäne simuliert eine speicherprogrammierbare Steuerung. Die **CPU** und ihre **E/A-Baugruppen** sind Bauteile auf dem Elektrik-Blatt, verdrahtet mit Tastern, Schützen und Leuchtmeldern. Das Programm zeichnen Sie im **Kontaktplan** (KOP), im **Funktionsplan** (FUP) oder als **GRAFCET**, oder Sie schreiben es in **Strukturiertem Text** (ST), auf **Programmblättern**, die zur CPU gehören. Die CPU führt es in einem festen Zyklus aus: Eingänge lesen, Netzwerke ausführen, Ausgänge schreiben.
+Die SPS-Domäne simuliert eine speicherprogrammierbare Steuerung. Die **CPU** und ihre **I/O-Baugruppen** sind Bauteile auf dem Elektrik-Blatt, verdrahtet mit Tastern, Schützen und Leuchtmeldern. Das Programm zeichnen Sie im **Kontaktplan** (KOP), im **Funktionsplan** (FUP) oder als **GRAFCET**, oder Sie schreiben es in **Strukturiertem Text** (ST), auf **Programmblättern**, die zur CPU gehören. Die CPU führt es in einem festen Zyklus aus: Eingänge lesen, Netzwerke ausführen, Ausgänge schreiben.
 
 <figure markdown="span">
   ![Das Programmblatt PLC A1 des Beispiels Stern-Dreieck mit SPS, während der Motor im Stern läuft](../assets/media/light/plc-monitor.png){ width="600" }
@@ -20,7 +20,7 @@ Die SPS-Domäne simuliert eine speicherprogrammierbare Steuerung. Die **CPU** un
 - **GRAFCET** (seit 0.19): Abläufe mit Schritten, Transitionen, Aktionen, parallelen Zweigen und Sprüngen; Schrittvariablen `X3` und `X3.T`.
 - **Strukturierter Text** (seit 0.19): ST-Bausteine mit IF, CASE und Schleifen, geschrieben im ST-Editor mit Vervollständigung und Live-Werten.
 - **Simulation**: Zyklus, RUN/STOP mit Kaltstart, Beobachten, Forcen, SPS-Operanden und Schritte im Oszilloskop.
-- **Prüfungen und Berichte**: SPS-Prüfungen beim Start der Simulation, die E/A-Liste im Druck, als PDF, Excel und CSV.
+- **Prüfungen und Berichte**: SPS-Prüfungen beim Start der Simulation, die I/O-Liste im Druck, als PDF, Excel und CSV.
 
 Alle Einzelheiten stehen auf der Funktionsseite [SPS](../features/plc.md).
 
@@ -56,7 +56,7 @@ Alle Einzelheiten stehen auf der Funktionsseite [SPS](../features/plc.md).
 
     ---
 
-    Hardware, Adressen, Symboltabelle, KOP und FUP, Zyklus, Forcen, E/A-Liste und Lizenz.
+    Hardware, Adressen, Symboltabelle, KOP und FUP, Zyklus, Forcen, I/O-Liste und Lizenz.
 
 </div>
 

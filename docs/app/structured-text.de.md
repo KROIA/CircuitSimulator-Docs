@@ -184,5 +184,5 @@ Auf der Kommandozeile führt `CircuitSimCli --project :/examples/plc-tank.csim -
 ## Verwandte Seiten
 
 - [GRAFCET](../plc/grafcet.md): Abläufe als GRAFCET, in derselben CPU.
-- [SPS](../features/plc.md): Hardware, Symboltabelle, KOP, FUP, Forcen und die E/A-Liste.
+- [SPS](../features/plc.md): Hardware, Symboltabelle, KOP, FUP, Forcen und die I/O-Liste.
 - [Testskripte](test-scripts.md): ein Programm mit einem Skript prüfen.

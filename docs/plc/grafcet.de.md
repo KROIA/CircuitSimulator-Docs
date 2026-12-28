@@ -217,5 +217,5 @@ Diese sind Warnungen; die Simulation startet trotzdem:
 
 - [Eine Fußgängerampel in GRAFCET](pedestrian-crossing-grafcet.md): das Tutorial zu dieser Seite.
 - [Strukturierter Text](../app/structured-text.md): Programmtext in derselben CPU.
-- [SPS](../features/plc.md): Hardware, Symboltabelle, KOP, FUP, Forcen und die E/A-Liste.
+- [SPS](../features/plc.md): Hardware, Symboltabelle, KOP, FUP, Forcen und die I/O-Liste.
 - [Oszilloskop und Zeitdiagramm](../app/scope-and-timing-diagram.md): Schritte über die Zeit aufzeichnen.

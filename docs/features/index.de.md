@@ -13,7 +13,7 @@ Circuit Simulator besteht aus Funktionspaketen. Elektrische Schaltungen und digi
 | [:material-gate-and: Logik](logic.md) | Verfügbar, kostenlos | Kostenlos |
 | [:material-robot-outline: KI-Assistent](ai.md) | Verfügbar, braucht eine Lizenz | Zurzeit kostenlos |
 | [:material-movie-open-outline: Visualisierung](visualisation.md) (Baugruppen, Szenen) | Verfügbar, Bearbeiten braucht eine Lizenz | Zurzeit kostenlos |
-| [:material-memory: SPS](plc.md) (KOP, FUP, GRAFCET, ST, E/A-Baugruppen) | Verfügbar, Bearbeiten braucht eine Lizenz | Zurzeit kostenlos |
+| [:material-memory: SPS](plc.md) (KOP, FUP, GRAFCET, ST, I/O-Baugruppen) | Verfügbar, Bearbeiten braucht eine Lizenz | Zurzeit kostenlos |
 | :material-weather-windy: Pneumatik | [Geplant für 0.10](../roadmap.md) | – |
 | :material-water-pump: Hydraulik | [Geplant für 0.11](../roadmap.md) | – |
 | :material-chip: Elektronik | [Geplant für 0.13](../roadmap.md) | – |
@@ -42,7 +42,7 @@ Circuit Simulator besteht aus Funktionspaketen. Elektrische Schaltungen und digi
 
     ---
 
-    Eine SPS mit E/A-Baugruppen, programmiert in KOP, FUP, GRAFCET oder Strukturiertem Text, mit Beobachten und Forcen.
+    Eine SPS mit I/O-Baugruppen, programmiert in KOP, FUP, GRAFCET oder Strukturiertem Text, mit Beobachten und Forcen.
 
 </div>
 
