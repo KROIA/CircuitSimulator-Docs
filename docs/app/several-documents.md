@@ -43,6 +43,10 @@ The window always holds one project. Libraries, parts and frames open beside it.
 
 **File → New** groups its entries by area: **Project**; **Part** (**Electrical Part**, **Logic Part**); **Visualisation** (**Assembly**, **Scene File (.csscene)...**); **Library**; **Frame**. The pins you add to an electrical part are electrical, those of a logic part are logic signals.
 
+<figure markdown="span">
+  ![The File menu with File → New open: Project, Part, Visualisation with Assembly and Scene File (.csscene)..., Library and Frame](../assets/media/light/file-new-menu.png){ width="600" }
+</figure>
+
 You can also drag files from the Windows Explorer onto the window: libraries, parts and frames open in new tabs. **File → Open...** with another project replaces the open project; Circuit Simulator asks first if it has unsaved changes.
 
 The **Project** panel lists every open document under **Documents**. Click one to bring its tab to the front.
@@ -91,6 +95,10 @@ The tabs of the main window sit in **tab groups**. You can show two tabs side by
     - outside the Circuit Simulator windows: the tab goes into an own window at that place.
 
     Release the mouse button to drop it, or press ++esc++ to cancel. Within its own tab bar, dragging only changes the order of the tabs.
+
+<figure markdown="span">
+  ![A sheet tab dragged onto the lower half of the right group, which holds a second view of the sheet Main: the highlighted area shows the new group the tab will get](../assets/media/light/workspace-tab-groups.png){ width="800" }
+</figure>
 
 **Move to Other Group** in the tab's right-click menu moves it to the next group. A group whose last tab goes away closes, and the others take its space.
 

@@ -104,6 +104,10 @@ Im FUP verdrahten Sie Bausteine: UND, ODER, XOR, NICHT, Vergleicher (EQ, NE, GT,
 
 Seit 0.21 darf ein FUP-Netzwerk eine **Rückführung** haben: Bausteine, die sich gegenseitig speisen, oder ein Baustein, der seinen eigenen Eingang speist. Dafür brauchen Sie keine Markierung. Die CPU schneidet die Schleife bei ihrem ersten Baustein auf (dem obersten auf dem Blatt; bei gleicher Höhe dem linken). Der Eingang dieses Bausteins, der aus der Schleife kommt, liest den Wert des **letzten** SPS-Zyklus. Eine Schleife aus ADD 1 und MOVE zählt also pro SPS-Zyklus um eins hoch. Der Bereich Meldungen zeigt beim Baustein und bei den Drähten der Schleife die Info *Rückführung, einen SPS-Zyklus später gelesen*, und während die Simulation läuft, zeigt der Eingang ein kleines Schild **Rückführung**. Ein KOP-Netzwerk darf eine solche Schleife weiterhin nicht enthalten.
 
+<figure markdown="span">
+  ![Eine FUP-Schleife auf dem Programmblatt PLC A1 während der Simulation: MOVE speist den Eingang IN1 von ADD zurück, der das Schild Rückführung zeigt; der Bereich Meldungen zeigt die Info Rückführung, einen SPS-Zyklus später gelesen](../assets/media/light/plc-fbd-feedback.png){ width="800" }
+</figure>
+
 ### Operanden
 
 Jeder Kontakt, jede Spule und jede Variable hat in **Eigenschaften** den Parameter **Operand**. Geben Sie eine Adresse oder ein Symbol ein; das Feld schlägt die Symbole der CPU vor.
@@ -111,6 +115,10 @@ Jeder Kontakt, jede Spule und jede Variable hat in **Eigenschaften** den Paramet
 Doppelklicken Sie auf ein Element, um seinen Operanden direkt zu bearbeiten. Das Feld öffnet sich über dem Operandentext und folgt dem Blatt, wenn Sie zoomen oder verschieben. ++enter++ übernimmt den Text, ++esc++ bricht ab; ein Klick daneben schließt das Feld.
 
 Wählen Sie einen Kontakt, eine Spule, eine Variable oder eine GRAFCET-Aktion aus: Die anderen Elemente auf demselben Blatt, die denselben Operanden verwenden, erhalten einen Hintergrund und eine gestrichelte Linie vom ausgewählten Element. Ein Symbol und seine Adresse gelten als derselbe Operand.
+
+<figure markdown="span">
+  ![Das Programmblatt PLC A1 mit ausgewählter Spule K1_Line: Die vier Kontakte K1_Line auf demselben Blatt haben einen Hintergrund und eine gestrichelte Linie von der Spule](../assets/media/light/plc-operand-links.png){ width="800" }
+</figure>
 
 ### GRAFCET und Strukturierter Text
 

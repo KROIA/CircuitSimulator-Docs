@@ -43,6 +43,10 @@ Das Fenster enthält immer genau ein Projekt. Bibliotheken, Bauteile und Rahmen 
 
 **Datei → Neu** ordnet die Einträge nach Bereich: **Projekt**; **Bauteil** (**Elektrik-Bauteil**, **Logik-Bauteil**); **Visualisierung** (**Baugruppe**, **Szenendatei (.csscene)...**); **Bibliothek**; **Rahmen**. Die Anschlüsse eines Elektrik-Bauteils sind elektrisch, die eines Logik-Bauteils sind Logiksignale.
 
+<figure markdown="span">
+  ![Das Menü Datei mit geöffnetem Datei → Neu: Projekt, Bauteil, Visualisierung mit Baugruppe und Szenendatei (.csscene)..., Bibliothek und Rahmen](../assets/media/light/file-new-menu.png){ width="600" }
+</figure>
+
 Dateien lassen sich auch aus dem Windows-Explorer auf das Fenster ziehen: Bibliotheken, Bauteile und Rahmen öffnen sich in neuen Reitern. Öffnen Sie mit **Datei → Öffnen...** ein anderes Projekt, ersetzt es das geöffnete; bei nicht gespeicherten Änderungen fragt Circuit Simulator vorher nach.
 
 Im Fenster **Projekt** stehen unter **Dokumente** alle geöffneten Dokumente. Ein Klick auf eines holt seinen Reiter nach vorne.
@@ -91,6 +95,10 @@ Die Reiter des Hauptfensters liegen in **Gruppen**. Zwei Reiter lassen sich nebe
     - außerhalb der Fenster von Circuit Simulator: Der Reiter kommt an dieser Stelle in ein eigenes Fenster.
 
     Lassen Sie die Maustaste los, um ihn abzulegen, oder brechen Sie mit ++"Esc"++ ab. Innerhalb der eigenen Reiterleiste ändert das Ziehen nur die Reihenfolge der Reiter.
+
+<figure markdown="span">
+  ![Ein Blatt-Reiter, gezogen auf die untere Hälfte der rechten Gruppe mit der Zweiten Ansicht des Blatts Main: Die hervorgehobene Fläche zeigt die neue Gruppe, die der Reiter dort bekommt](../assets/media/light/workspace-tab-groups.png){ width="800" }
+</figure>
 
 **In andere Gruppe verschieben** im Kontextmenü des Reiters schiebt ihn in die nächste Gruppe. Verliert eine Gruppe ihren letzten Reiter, schließt sie sich, und die übrigen nehmen ihren Platz ein.
 

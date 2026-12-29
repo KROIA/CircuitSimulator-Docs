@@ -104,6 +104,10 @@ In FBD you wire boxes: AND, OR, XOR, NOT, compare (EQ, NE, GT, GE, LT, LE), math
 
 Since 0.21 an FBD network may have a **feedback** loop: boxes that feed each other, or a box that feeds its own input. You need no marker for it. The CPU cuts the loop at its first box (the highest one on the sheet; at the same height the left one). The input of that box that comes from the loop reads the value of the **last** scan. So a loop of ADD 1 and MOVE counts up by one per scan. The Messages panel shows the Info *feedback, read one scan late* at the box and the wires of the loop, and while the simulation runs the input shows a small **feedback** badge. A Ladder network still must not contain such a loop.
 
+<figure markdown="span">
+  ![An FBD loop on the program sheet PLC A1 while the simulation runs: MOVE feeds back to the input IN1 of ADD, which shows the feedback badge; the Messages panel shows the Info feedback, read one scan late](../assets/media/light/plc-fbd-feedback.png){ width="800" }
+</figure>
+
 ### Operands
 
 Each contact, coil and variable has the parameter **Operand** in **Properties**. Type an address or a symbol; the field suggests the symbols of the CPU.
@@ -111,6 +115,10 @@ Each contact, coil and variable has the parameter **Operand** in **Properties**.
 Double-click an element to edit its operand in place. The field opens over the operand text and follows the sheet when you zoom or scroll. ++enter++ stores the text, ++esc++ cancels; a click elsewhere closes the field.
 
 Select a contact, coil, variable or GRAFCET action: the other elements on the same sheet that use the same operand get a backdrop and a dashed line from the selected element. A symbol and its address count as the same operand.
+
+<figure markdown="span">
+  ![The program sheet PLC A1 with the coil K1_Line selected: the four contacts K1_Line on the same sheet have a backdrop and a dashed line from the coil](../assets/media/light/plc-operand-links.png){ width="800" }
+</figure>
 
 ### GRAFCET and Structured Text
 
