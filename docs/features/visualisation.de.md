@@ -17,9 +17,13 @@ Eine **Baugruppe** ist ein kleines bewegtes Bild eines Maschinenteils: Formen, E
 
 ## Szenen und Szenenteile
 
-Eine **Szene** zeigt die Maschine, die Ihre Schaltung steuert. Sie legen eine mit **Datei → Neu in diesem Projekt → Szene** an; sie steht unter **Szenen** im Projekt-Fenster. Ein Doppelklick dort öffnet ihren Tab.
+Eine **Szene** zeigt die Maschine, die Ihre Schaltung steuert. Sie legen eine mit **Datei → Neu in diesem Projekt → Visualisierung → Szene in diesem Projekt** an; sie steht unter **Szenen** im Projekt-Fenster. Ein Doppelklick dort öffnet ihren Reiter.
 
 Eine Baugruppe in einer Szene ist ein **Szenenteil**, zum Beispiel `Barrier1` aus der Baugruppe `Barrier`. Sie setzen ihn mit **Einfügen → Szenenteil** oder ziehen die Baugruppe aus der **Baugruppenbibliothek** in die Szene. In **Eigenschaften** stellen Sie die Standardwerte seiner Eingänge ein.
+
+Seit 0.21 können Sie Szenenteile kopieren: **Kopieren** (++ctrl+c++), **Ausschneiden** (++ctrl+x++), **Einfügen** (++ctrl+v++) und **Duplizieren** (++ctrl+d++) stehen in der Gruppe **Start → Zwischenablage** und im Kontextmenü. Sie können in dieselbe Szene einfügen, in eine andere Szene oder in eine Szene eines anderen Projekts. Die Zeichenreihenfolge (**In den Vordergrund**, **In den Hintergrund** und so weiter) steht in der Registerkarte **Anordnen**.
+
+Eine `.csscene`-Datei enthält eine Szene und die Baugruppen, die sie verwendet. Um sie in Ihrem Projekt zu verwenden, wählen Sie **Datei → Szenendatei zum Projekt hinzufügen...**, klicken mit der rechten Maustaste in das Projekt-Fenster und wählen **Szenendatei hinzufügen...**, oder ziehen die Datei in das Projekt-Fenster. Die Szene und ihre Baugruppen werden in das Projekt kopiert; die Datei bleibt, wie sie ist. **Rückgängig** entfernt die Kopie wieder.
 
 ## Signalverknüpfungen
 

@@ -5,7 +5,7 @@ description: "Connect logic to the electrical circuit with interface pairs: one 
 
 # Connecting logic to the control circuit
 
-Each sheet has one domain: **Electrical** or **Logic**. Logic and the electrical circuit are on different sheets. They meet in **interface parts**: the digital input and output 24 V DC, the relay output, and the analog input and output 0–10 V. You find them in the category **Interfaces** of the Library panel.
+Each sheet has one domain: **Electrical** or **Logic**. Logic and the electrical circuit are on different sheets. They meet in **interface parts**: the digital input and output 24 V DC, the relay output, and the analog input and output 0–10 V. You find them in the category **Interfaces** of the **Component Browser**.
 
 For a step-by-step example, see the tutorial [PLC input to contactor](plc-input-to-contactor.md).
 

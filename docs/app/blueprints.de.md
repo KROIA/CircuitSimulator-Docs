@@ -13,7 +13,7 @@ Eine **Vorlage** ist ein gespeichertes Stück Schaltplan (**Teil eines Blatts**)
 
 ## 1. Eine Seite mit der Einspeisung beginnen
 
-1. Legen Sie ein neues Projekt an (**Datei → Neu**).
+1. Legen Sie ein neues Projekt an (**Datei → Neu → Projekt**).
 2. Öffnen Sie im Bauteilbrowser die Gruppe **Vorlagen**. In der Kategorie **Einspeisung** liegen die beiden eingebauten Vorlagen **Einspeisung 3/N/PE** und **Steuerung 24 V DC**.
 3. Klicken Sie mit der rechten Maustaste auf **Einspeisung 3/N/PE** und wählen Sie **Als neue Seite einfügen**.
 

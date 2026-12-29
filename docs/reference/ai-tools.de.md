@@ -67,10 +67,25 @@ Diese Werkzeuge sind immer geladen. Alle anderen sind **nachgeladen**: Das Model
 
 Nach `query_simulate` zeigt Circuit Simulator den Ablauf auf dem Blatt: bis zu 60 Momentbilder (Start, nach jeder Eingabe, bei jeder Prüfung, Ende), die einmal ablaufen. Die Steuerung dafür sitzt in der KI-Änderungsleiste (◀ ▶, Schieberegler, **Ausblenden**). Die Änderungen der KI treten in den Hintergrund, die Simulationsfarben liegen obenauf. Die Ansicht verschwindet bei jeder Änderung, bei **Ausblenden**, **Verwerfen** oder wenn Sie selbst simulieren. **KI-Einstellungen → KI-Simulation anzeigen** schaltet sie ab. Was das Modell erhält, bleibt davon unberührt.
 
+## Neu in 0.21 (Editor-Reiter)
+
+Jeder Editor-Reiter (Szene, Baugruppe, Bauteil, Rahmen, Bibliothek, SPS-Programmblatt) lädt die Werkzeuge seiner eigenen Domäne. Neu sind:
+
+| Werkzeug | Gruppe | Argumente | Was es tut |
+|---|---|---|---|
+| `ai_editorOpen` | point | `kind` (`scene`, `assembly`, `plc`, `part`, `frame`, `library`), `item?`, `name?`, `task` | öffnet den Editor-Reiter und übergibt ihm eine Aufgabe. Ein Szenen-, Baugruppen- oder SPS-Reiter arbeitet sie ab und schickt einen Bericht zurück; ein Bauteil-, Rahmen- oder Bibliotheksreiter schickt eine Ergebniszeile. Höchstens 2 Übergaben tief und 6 je Anfrage. Siehe [KI-Assistent](../app/ai-assistant.md#10-eine-aufgabe-an-einen-anderen-reiter-ubergeben). |
+| `assembly_new` | edit | `name` | legt eine neue Baugruppe im Projekt an (Szenen- und Baugruppen-Reiter) |
+| `scene_import` | edit | `path` | kopiert eine `.csscene`-Datei mit ihren Baugruppen in das Projekt, wie **Datei → Szenendatei zum Projekt hinzufügen...**. Nur eine Datei im Projektordner oder ein Pfad, den Sie im Chat geschrieben haben. |
+| `query_projectFiles` | read | – | listet die Elementdateien im Projektordner (Bauteile, Rahmen, Bibliotheken, Baugruppen, Szenen) |
+| `query_projectFile` | read | `path`, `offset?` | liest eine dieser Dateien in Teilen von 60 000 Zeichen (`nextOffset`). Abgelehnt: Pfade außerhalb des Ordners, Verknüpfungen, Dateien über 8 MB. |
+
+Geändert in 0.21: `query_libraryDefinitions` ohne Suche, Art oder Datei gibt eine kurze Liste (ID, Name, Art, Kategorie, Bibliothek); `details: true` fügt Beschreibung, Anschlüsse, Revision, Datei und Symbolvarianten hinzu. Mit Suche, Art oder Datei gibt es die vollen Einträge. `query_plcProgram` gibt das übersetzte Programm und die Befunde seiner Prüfung zurück. Eine Zeichnung auf einem Blatt, deren Farbe als `#rrggbb` angegeben ist, erhält die nächstgelegene Farbe des Farbschemas; so bleibt sie im dunklen Farbschema und auf Papier lesbar.
+
 ## Wann der Assistent Sie fragt
 
 - `edit_delete`: wenn er mehr als fünf Elemente, ein Blatt oder die aktuelle Auswahl löscht.
 - Alle anderen Befehle, die etwas löschen, sowie `project_create`, `sim_start` und `sim_stop`: immer.
+- `scene_import`: immer.
 - Keine Rückfrage für Dinge, die der Assistent in der ausstehenden KI-Änderung selbst hinzugefügt hat.
 
 Die Antworten lauten **Erlauben**, **Ablehnen** und **Für diese Unterhaltung erlauben**.

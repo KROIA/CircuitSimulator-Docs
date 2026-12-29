@@ -20,7 +20,7 @@ The domain chip at the left of the ribbon shows the domain of the active sheet: 
 
 ## 1. Draw the electrical input
 
-1. Choose **File → New**. The new project has one Electrical sheet, `Main`.
+1. Choose **File → New → Project**. The new project has one Electrical sheet, `Main`.
 2. From the **Component Browser** place a **DC supply** (G1, 24 V) at the left, a **Pushbutton NO** (S1) to its right, and below S1 the **Digital input 24 V DC** from the category **Interfaces**. It gets the tag K1. This is the electrical side of K1 with the terminals **I** and **M**.
 3. Click **Home → Wire** and draw the 24 V rail from **L+** of G1 to the top of S1, the wire from the bottom of S1 to **I** of K1, and the 0 V rail from **M** of G1 to **M** of K1.
 

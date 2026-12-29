@@ -68,6 +68,24 @@ Mit Ollama oder einem Server auf `localhost` verlässt nichts Ihren Rechner. Bei
 
 - Ihre Nachrichten und den bisherigen Verlauf des Chats;
 - die eingebauten Anweisungen, Ihre zusätzlichen Anweisungen und die Beschreibungen der Werkzeuge;
-- die Ergebnisse der Werkzeuge mit Projektdaten (Kennzeichen, Bauteile, Parameter, Netze, Prüfmeldungen, Simulationsergebnisse).
+- die Ergebnisse der Werkzeuge mit Projektdaten (BMK, Bauteile, Parameter, Netze, Prüfmeldungen, Simulationsergebnisse);
+- die Teile einer Datei im Projektordner, die der Assistent liest (siehe Abschnitt 11), und ein Bild oder eine PDF-Seite, die Sie in einer Nachricht genannt haben.
 
-API-Schlüssel und Dateien werden nie gesendet.
+API-Schlüssel und andere Dateien werden nie gesendet.
+
+## 10. Eine Aufgabe an einen anderen Reiter übergeben
+
+Jeder Reiter hat seine eigene Unterhaltung. Manche Arbeit gehört in einen anderen Editor. Darum kann der Assistent eine Aufgabe an den passenden Reiter **übergeben**:
+
+- an einen Bauteil-, Rahmen- oder Bibliotheksreiter: Der Reiter erledigt die Aufgabe, und seine Antwort kommt als eine Zeile zurück: *Ergebnis von „…“: …*;
+- an eine **Szene** (eine neue oder eine des Projekts), eine **Baugruppe** des Projekts (eine neue, eine vorhandene oder eine Baugruppendatei) oder das **SPS-Programmblatt** einer CPU: Der Reiter arbeitet an der Aufgabe und **berichtet** danach **zurück**. Circuit Simulator wechselt zurück zum ersten Reiter, sein Chat zeigt *Bericht von „…“: …*, und der erste Reiter setzt seine Aufgabe fort.
+
+Ein Beispiel: Auf dem SPS-Programmblatt der Fußgängerampel bitten Sie *„Erstelle eine Szene mit einer Straße, einer Autoampel und einer Fußgängerampel, die dem Programm folgen.“* Das Programmblatt übergibt die Szene an einen neuen Szenen-Reiter. Der Assistent der Szene zeichnet die Straße, übergibt eine eigene Fußgängerampel an einen neuen Baugruppen-Reiter, platziert die Teile, sobald dieser zurückberichtet, und verknüpft sie mit den Ausgängen der SPS. Danach berichtet er an das Programmblatt.
+
+Die Änderungen all dieser Reiter gehören zur KI-Änderung des Projekts: Sie übernehmen oder verwerfen sie einmal. Jeder Reiter hat sein eigenes **Für diese Unterhaltung erlauben**. Damit die Kosten im Rahmen bleiben, ist eine Kette kurz: Ein Reiter, der eine Aufgabe bekommen hat, darf sie noch einmal weitergeben, eine Aufgabe geht nie an den Reiter zurück, der sie übergeben hat, eine Anfrage startet höchstens 6 Übergaben, bis Sie wieder schreiben, und eine übergebene Aufgabe, die mehr als 500 000 Token braucht, wird angehalten. Im Modus **Nur lesen** übergibt der Assistent nur an Reiter oder Elemente, die es schon gibt.
+
+In einem Szenen-Reiter zeichnet der Assistent auch die eigenen Formen der Szene (eine Straße, einen Boden, Beschriftungen) und platziert und verknüpft Szenenteile.
+
+## 11. Dateien im Projektordner
+
+Ist das Projekt gespeichert, kann der Assistent die Projekte, Bibliotheken, Baugruppen, Szenen und Rahmen (`.csim`, `.cslib`, `.csasm`, `.csscene`, `.csframe`) im Projektordner und seinen Unterordnern auflisten und lesen. Er liest sie nur. Dateien außerhalb des Ordners, Pfade über eine Verknüpfung oder Junction in einen anderen Ordner und Dateien über 8 MB lehnt er ab. Um eine Szenendatei ins Projekt zu holen, nimmt er **Datei → Szenendatei zum Projekt hinzufügen...**, und Sie bestätigen es.

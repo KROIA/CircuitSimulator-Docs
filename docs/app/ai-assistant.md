@@ -68,6 +68,24 @@ With Ollama or a server on `localhost`, nothing leaves your computer. With Claud
 
 - your messages and the conversation so far;
 - the built-in instructions, your additional instructions and the tool descriptions;
-- tool results, which contain project data (tags, parts, parameters, nets, check messages, simulation results).
+- tool results, which contain project data (tags, parts, parameters, nets, check messages, simulation results);
+- the parts of a file in the project's folder that the assistant reads (see section 11), and a picture or PDF page you named in a message.
 
-API keys and files are never sent.
+API keys and other files are never sent.
+
+## 10. Hand a task to another tab
+
+Each tab has its own conversation. Some work belongs to another editor, so the assistant can **hand over** a task to the right tab:
+
+- a part, frame or library tab: the tab does the task and its answer comes back as one line, *Result from "…": …*;
+- a **scene** (a new one or one of the project), an **assembly** of the project (a new one, an existing one or an assembly file) or the **PLC program sheet** of a CPU: the tab works on the task and then **reports back** (German *Bericht*). The app goes back to the first tab, its chat shows *Report from "…": …*, and the first tab goes on with its task.
+
+Example: on the PLC program sheet of the pedestrian crossing you ask *"Make a scene with a road, a car light and a pedestrian light that follow the program."* The program sheet hands the scene to a new scene tab. The scene assistant draws the road, hands a custom pedestrian light to a new Assembly tab, places the parts when that tab reports back and links them to the PLC outputs. Then it reports to the program sheet.
+
+The changes of all these tabs are part of the project's AI edit: you accept or reject them once. Each tab keeps its own **Allow for This Conversation**. To keep costs in check, a chain is short: a tab that got a task may hand on once more, a task never goes back to the tab that handed it, one request starts at most 6 hand-overs until you write again, and a handed task that uses more than 500,000 tokens is stopped. In **Read-only** mode the assistant can only hand a task to a tab or item that is already there.
+
+In a scene tab the assistant also draws the scene's own shapes (a road, a floor, labels) and places and links scene parts.
+
+## 11. Files of the project's folder
+
+When the project is saved, the assistant can list and read the project files, libraries, assemblies, scenes and frames (`.csim`, `.cslib`, `.csasm`, `.csscene`, `.csframe`) in the project's folder and its subfolders. It only reads them. It refuses files outside the folder, paths through a link or junction to another folder, and files over 8 MB. To add a scene file to the project it uses **File → Add Scene File to Project...**, and you confirm it.

@@ -13,7 +13,7 @@ A **blueprint** (German *Vorlage*) is a saved piece of a schematic (**Part of a 
 
 ## 1. Start a page from the supply blueprint
 
-1. Create a new project (**File → New**).
+1. Create a new project (**File → New → Project**).
 2. In the component browser, open the group **Blueprints**. The category **Supply** holds the two built-in blueprints: **Supply 3/N/PE** and **Control 24 V DC**.
 3. Right-click **Supply 3/N/PE** and choose **Insert as New Page**.
 

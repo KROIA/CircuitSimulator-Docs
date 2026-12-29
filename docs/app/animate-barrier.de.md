@@ -27,7 +27,7 @@ Wählen Sie **Datei → Beispiel öffnen → Schranken-Lektion**. Das Projekt en
 
 ## 2. Den Szenen-Tab öffnen
 
-Doppelklicken Sie im Projekt-Fenster unter **Szenen** auf **Gate** (oder wählen Sie die Szene aus und drücken Sie **Enter**). Der Szenen-Tab öffnet sich in seiner eigenen Farbe. Sein Menüband hat die Tabs **Start** und **Einfügen**; der **Formenbaum** zeigt die Szenenteile.
+Doppelklicken Sie im Projekt-Fenster unter **Szenen** auf **Gate** (oder wählen Sie die Szene aus und drücken Sie **Enter**). Der Szenen-Reiter öffnet sich in seiner eigenen Farbe. Sein Menüband hat die Registerkarten **Start**, **Einfügen** und **Anordnen**; die **Szenenhierarchie** zeigt die Szenenteile.
 
 ## 3. Die Schranke setzen
 
@@ -36,6 +36,8 @@ Das Beispiel hat schon den Szenenteil `Barrier1`. So setzen Sie einen weiteren:
 1. Klicken Sie **Einfügen → Szenenteil** und wählen Sie **Barrier**, oder ziehen Sie **Barrier** aus der **Baugruppenbibliothek** in die Szene.
 2. Der neue Szenenteil ist ausgewählt und bekommt einen Namen, zum Beispiel `Barrier2`. Benennen Sie ihn in **Eigenschaften** um.
 3. Verschieben Sie ihn mit dem Gizmo oder der Taste **M**.
+
+Sie können auch `Barrier1` auswählen und ++ctrl+d++ drücken (**Duplizieren**), oder ihn mit ++ctrl+c++ kopieren und mit ++ctrl+v++ einfügen, auch in eine andere Szene.
 
 **Eigenschaften** zeigt die Eingänge des Teils, zum Beispiel `speed`. Der eingegebene Wert gilt, wenn nichts den Eingang steuert. Mit **Strg+Z** entfernen Sie das zusätzliche Teil wieder.
 

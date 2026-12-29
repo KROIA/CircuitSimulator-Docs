@@ -114,7 +114,7 @@ For D and L, the time shows below the action box, for example `T#1s`.
 
 The **Assignment condition** is an optional condition, written like a receptivity. The action acts only while it is true, for example the action `N Pump` with the condition `NOT Full`.
 
-When several active steps drive the same operand with N, D or L, the operand is 1 if any of them drives it. When no active step drives it, it is 0. A Ladder coil or an ST assignment that writes the same operand gives the warning *PLC output written in several places*.
+When several active steps of one chart drive the same operand with N, D or L, the operand is 1 if any of them drives it. When no active step drives it, it is 0. Since 0.21, a Ladder coil, an ST assignment or a second chart that writes the same operand is an error, and the simulation does not start (see [Checks](#checks)). S and R actions and P1 and P0 actions are stored; several steps and a coil may write one operand with them.
 
 ## Step variables
 
@@ -183,6 +183,7 @@ When the simulation starts, the CPU checks its charts. These errors stop the sta
 | *the jump leads to ..., but no step of this controller has that number* | the **Target step** of a jump does not exist |
 | *the action ... cannot drive ...* | an N, S, R, D or L action on an input, a word or a step |
 | *GRAFCET elements or an ST block share a network with other elements* | the chart touches Ladder or FBD elements |
+| *... is written in more than one place* (since 0.21) | the chart and a coil, an ST block or another chart write the same operand; the N, D and L actions of one chart count as one place |
 
 These are warnings; the simulation still starts:
 

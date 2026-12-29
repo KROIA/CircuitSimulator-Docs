@@ -20,7 +20,7 @@ Längen sind in mm, Winkel in Grad. Die y-Achse zeigt nach unten.
 
 ## 1. Die Formen zeichnen
 
-1. Wählen Sie **Datei → Neu → Baugruppe**. Ein neuer Tab mit dem Baugruppen-Editor öffnet sich.
+1. Wählen Sie **Datei → Neu → Visualisierung → Baugruppe**. Ein neuer Reiter mit dem Baugruppen-Editor öffnet sich.
 2. **Einfügen → Rechteck**: Zeichnen Sie unten links den Pfosten. Setzen Sie in **Eigenschaften** den **Name** auf `Base`.
 3. **Einfügen → Rechteck**: Zeichnen Sie rechts vom Pfosten einen langen, schmalen Arm. Nennen Sie ihn `Arm`.
 4. **Einfügen → Ellipse**: Zeichnen Sie eine kleine Lampe auf den Pfosten. Nennen Sie sie `Lamp`.

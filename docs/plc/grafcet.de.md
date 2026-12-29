@@ -114,7 +114,7 @@ Bei D und L steht die Zeit unter dem Aktionskasten, zum Beispiel `T#1s`.
 
 Die **Zuweisungsbedingung** ist eine freiwillige Bedingung, geschrieben wie eine Weiterschaltbedingung. Die Aktion wirkt nur, solange sie wahr ist, zum Beispiel die Aktion `N Pump` mit der Bedingung `NOT Full`.
 
-Steuern mehrere aktive Schritte denselben Operanden mit N, D oder L an, ist der Operand 1, wenn einer von ihnen ihn ansteuert. Steuert ihn kein aktiver Schritt an, ist er 0. Eine KOP-Spule oder eine ST-Zuweisung, die denselben Operanden schreibt, gibt die Warnung *SPS-Ausgang an mehreren Stellen geschrieben*.
+Steuern mehrere aktive Schritte einer Ablaufkette denselben Operanden mit N, D oder L an, ist der Operand 1, wenn einer von ihnen ihn ansteuert. Steuert ihn kein aktiver Schritt an, ist er 0. Seit 0.21 ist eine KOP-Spule, eine ST-Zuweisung oder eine zweite Ablaufkette, die denselben Operanden schreibt, ein Fehler, und die Simulation startet nicht (siehe [Prüfungen](#prufungen)). Aktionen S und R sowie P1 und P0 sind speichernd; mit ihnen dürfen mehrere Schritte und eine Spule einen Operanden schreiben.
 
 ## Schrittvariablen
 
@@ -125,7 +125,7 @@ Jeder Schritt gibt zwei Operanden, die Sie überall im Programm verwenden könne
 | `X3` | BOOL | 1, solange Schritt 3 aktiv ist |
 | `X3.T` | REAL | die Zeit in Sekunden, seit Schritt 3 aktiv wurde; 0, solange er inaktiv ist; sie zählt in ganzen Zyklen |
 
-Außerhalb des Programms stellen Sie das Kennzeichen der CPU davor: `A1.X3`, `A1.X3.T`. Diese Namen verwenden Sie im Oszilloskop, in Skripten, in Stimulus-Dateien und in Tests.
+Außerhalb des Programms stellen Sie das BMK der CPU davor: `A1.X3`, `A1.X3.T`. Diese Namen verwenden Sie im Oszilloskop, in Skripten, in Stimulus-Dateien und in Tests.
 
 Hat ein Symbol der CPU den Namen eines Schritts, zum Beispiel ein Symbol `X3`, gilt das Symbol, und **Meldungen** warnt davor.
 
@@ -165,7 +165,7 @@ Auch Aktionen und Transitionen haben ein Menü:
 - Eine **Aktion** bietet ihren Operanden an wie eine Spule: **A1.%Q0.1 auf 1 forcen**, **A1.%Q0.1 auf 0 forcen**, **Forcen von A1.%Q0.1 aufheben** (solange er geforct ist) und **A1.%Q0.1 zum Oszilloskop hinzufügen**. Bei P1 und P0 ist der Operand das Ziel der Zuweisung. Ein Merker (`%M`) kann nicht geforct werden; er hat nur den Eintrag für das Oszilloskop.
 - Eine **Transition** bietet dieselben Einträge für jeden Operanden ihrer Weiterschaltbedingung, der Reihe nach. Ein Schritt darin (`X3`) hat nur den Eintrag für das Oszilloskop, eine Schrittzeit (`3s/X1`) keinen.
 
-Die Menüs nennen jeden Operanden in der Schreibweise der CPU (Kennzeichen und Adresse), auch wenn der GRAFCET ein Symbol verwendet.
+Die Menüs nennen jeden Operanden in der Schreibweise der CPU (BMK und Adresse), auch wenn der GRAFCET ein Symbol verwendet.
 
 <figure markdown="span">
   ![Das Kontextmenü der Transition Request AND NOT Night während der Simulation: auf 1 forcen, auf 0 forcen und zum Oszilloskop hinzufügen für A1.%I0.0 und für A1.%I0.1](../assets/media/light/grafcet-transition-menu.png){ width="500" }
@@ -183,6 +183,7 @@ Beim Start der Simulation prüft die CPU ihre GRAFCETs. Diese Fehler verhindern 
 | *der Sprung führt zu ..., aber kein Schritt dieser Steuerung hat diese Nummer* | der **Zielschritt** eines Sprungs existiert nicht |
 | *die Aktion ... kann ... nicht ansteuern* | eine Aktion N, S, R, D oder L auf einem Eingang, einem Wort oder einem Schritt |
 | *GRAFCET-Elemente oder ein ST-Baustein teilen sich ein Netzwerk mit anderen Elementen* | der GRAFCET berührt Elemente in KOP oder FUP |
+| *... wird an mehr als einer Stelle geschrieben* (seit 0.21) | die Ablaufkette und eine Spule, ein ST-Baustein oder eine andere Ablaufkette schreiben denselben Operanden; die Aktionen N, D und L einer Ablaufkette gelten als eine Stelle |
 
 Diese sind Warnungen; die Simulation startet trotzdem:
 

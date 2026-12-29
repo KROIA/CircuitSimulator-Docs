@@ -20,7 +20,7 @@ Der Domänen-Chip links im Menüband zeigt die Domäne des aktiven Blatts: **Ele
 
 ## 1. Den elektrischen Eingang zeichnen
 
-1. Wählen Sie **Datei → Neu**. Das neue Projekt hat ein Elektrik-Blatt, `Main`.
+1. Wählen Sie **Datei → Neu → Projekt**. Das neue Projekt hat ein Elektrik-Blatt, `Main`.
 2. Platzieren Sie aus dem **Bauteilbrowser** links eine **Gleichspannungsquelle** (G1, 24 V), rechts daneben einen **Taster Schliesser** (S1) und unter S1 den **Digitaleingang 24 V DC** aus der Kategorie **Schnittstellen**. Er erhält das Kennzeichen K1. Das ist die elektrische Seite von K1 mit den Anschlüssen **I** und **M**.
 3. Klicken Sie **Start → Leitung** und zeichnen Sie die 24-V-Schiene von **L+** von G1 zum oberen Anschluss von S1, die Leitung vom unteren Anschluss von S1 zu **I** von K1 und die 0-V-Schiene von **M** von G1 zu **M** von K1.
 

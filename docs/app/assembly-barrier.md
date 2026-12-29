@@ -20,7 +20,7 @@ Lengths are in mm and angles in degrees. The y axis points down.
 
 ## 1. Draw the shapes
 
-1. Choose **File → New → Assembly**. A new tab opens with the Assembly editor.
+1. Choose **File → New → Visualisation → Assembly**. A new tab opens with the Assembly editor.
 2. **Insert → Rectangle**: draw the post at the bottom left. In **Properties**, set the **Name** to `Base`.
 3. **Insert → Rectangle**: draw a long thin arm to the right of the post. Name it `Arm`.
 4. **Insert → Ellipse**: draw a small lamp on the post. Name it `Lamp`.

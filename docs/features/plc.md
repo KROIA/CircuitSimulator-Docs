@@ -100,11 +100,17 @@ A Ladder network must be made of series and parallel connections. A bridge betwe
 
 ### FBD
 
-In FBD you wire boxes: AND, OR, XOR, NOT, compare (EQ, NE, GT, GE, LT, LE), math (ADD, SUB, MUL, DIV, LIMIT), MOVE, NORM_X, SCALE_X, timers and counters. **Read variable** brings an operand into the network, **Write variable** writes a result. An FBD network runs in the order of its data flow; a loop without a memory element is refused.
+In FBD you wire boxes: AND, OR, XOR, NOT, compare (EQ, NE, GT, GE, LT, LE), math (ADD, SUB, MUL, DIV, LIMIT), MOVE, NORM_X, SCALE_X, timers and counters. **Read variable** brings an operand into the network, **Write variable** writes a result. An FBD network runs in the order of its data flow.
+
+Since 0.21 an FBD network may have a **feedback** loop: boxes that feed each other, or a box that feeds its own input. You need no marker for it. The CPU cuts the loop at its first box (the highest one on the sheet; at the same height the left one). The input of that box that comes from the loop reads the value of the **last** scan. So a loop of ADD 1 and MOVE counts up by one per scan. The Messages panel shows the Info *feedback, read one scan late* at the box and the wires of the loop, and while the simulation runs the input shows a small **feedback** badge. A Ladder network still must not contain such a loop.
 
 ### Operands
 
 Each contact, coil and variable has the parameter **Operand** in **Properties**. Type an address or a symbol; the field suggests the symbols of the CPU.
+
+Double-click an element to edit its operand in place. The field opens over the operand text and follows the sheet when you zoom or scroll. ++enter++ stores the text, ++esc++ cancels; a click elsewhere closes the field.
+
+Select a contact, coil, variable or GRAFCET action: the other elements on the same sheet that use the same operand get a backdrop and a dashed line from the selected element. A symbol and its address count as the same operand.
 
 ### GRAFCET and Structured Text
 
@@ -173,9 +179,9 @@ A forced input is set before the program runs, a forced output after it. Markers
 
 ## Checks
 
-These errors stop the start of the simulation: a Ladder network that is not series-parallel, an FBD loop, an unknown operand, and an FBD connection driven by two outputs.
+These errors stop the start of the simulation: a Ladder network that is not series-parallel, a loop in a Ladder network, an element without an operand, an unknown operand, an FBD connection driven by two outputs, and (since 0.21) an operand that is **written in more than one place**: two coils, a coil and a Write variable, a coil and a GRAFCET action, a coil and an ST block, two ST blocks or two charts. Write it in one place and join the conditions there (parallel contacts for OR). Set and Reset coils may share an operand with each other and with one coil. The N, D and L actions of the steps of one chart are joined by OR and count as one place.
 
-These warnings are listed in **Project Settings**, tab **ERC**, where you can set each to Off, Info, Warning or Error: *PLC program sheet without a CPU*, *PLC operand of the wrong type*, *PLC output written in several places* (coils, GRAFCET actions, ST assignments), *PLC address without an I/O module*, *PLC I/O modules on the same addresses*, and since 0.19 the GRAFCET and ST warnings *GRAFCET chart without an initial step*, *GRAFCET step no transition leads to*, *GRAFCET transition without a receptivity*, *PLC symbol named like a GRAFCET step* and *ST CASE label covered twice*.
+These warnings are listed in **Project Settings**, tab **ERC**, where you can set each to Off, Info, Warning or Error: *PLC program sheet without a CPU*, *PLC operand of the wrong type*, *PLC address without an I/O module*, *PLC I/O modules on the same addresses*, and since 0.19 the GRAFCET and ST warnings *GRAFCET chart without an initial step*, *GRAFCET step no transition leads to*, *GRAFCET transition without a receptivity*, *PLC symbol named like a GRAFCET step* and *ST CASE label covered twice*.
 
 Spare module channels without a wire do not warn as unconnected pins.
 

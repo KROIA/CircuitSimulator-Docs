@@ -36,7 +36,7 @@ Die SPS-Bauteile stehen in der Standardbibliothek **Elektrik-Grundlagen**, Kateg
 | SPS-Analogeingabebaugruppe AI 2 × 0–10 V | 0 bis 10 V ergeben 0 bis 27648. |
 | SPS-Analogausgabebaugruppe AQ 2 × 0–10 V | 0 bis 27648 ergeben 0 bis 10 V. |
 
-Die CPU und ihre Baugruppen sind **ein Betriebsmittel** mit einem Kennzeichen, zum Beispiel **A1**. Eine neue Baugruppe gehört zur einzigen CPU des Blocks und erhält die nächste freie **Anfangsadresse** (digital ab 0, analog ab 64). Sie können die Anfangsadresse in **Eigenschaften** ändern. Auf dem Blatt zeigt jeder Kanal seine Adresse und sein Symbol, zum Beispiel `%I0.0 Stop`.
+Die CPU und ihre Baugruppen sind **ein Betriebsmittel** mit einem BMK, zum Beispiel **A1**. Eine neue Baugruppe gehört zur einzigen CPU des Blocks und erhält die nächste freie **Anfangsadresse** (digital ab 0, analog ab 64). Sie können die Anfangsadresse in **Eigenschaften** ändern. Auf dem Blatt zeigt jeder Kanal seine Adresse und sein Symbol, zum Beispiel `%I0.0 Stop`.
 
 <figure markdown="span">
   ![Das Elektrik-Blatt des Beispiels: die SPS A1 mit CPU, DI 8 und DQ 4 Relais, die I/O-Beschriftungen an den Kanälen](../assets/media/light/plc-hardware.png){ width="800" }
@@ -60,7 +60,7 @@ Ein Rechtsklick auf die CPU bietet **Neues SPS-Programm** und **Symboltabelle**.
 
 Bytes gehen von 0 bis 127, Bits von 0 bis 7. Wörter und Bits eines Bereichs überlappen: `%MW0` enthält `%M0.0` bis `%M1.7`. Deutsche Steuerungen schreiben E und A statt I und Q; Circuit Simulator schreibt immer `%I` und `%Q`.
 
-Außerhalb des Programms (Oszilloskop, Skripte, Stimulusdateien) nennen Sie einen Operanden mit dem Kennzeichen der CPU davor: `A1.%Q0.0`, oder mit einem Symbol in doppelten Anführungszeichen: `A1."K1_Line"`.
+Außerhalb des Programms (Oszilloskop, Skripte, Stimulusdateien) nennen Sie einen Operanden mit dem BMK der CPU davor: `A1.%Q0.0`, oder mit einem Symbol in doppelten Anführungszeichen: `A1."K1_Line"`.
 
 Im Programm können Sie auch `TRUE`, `FALSE`, Zahlen und Zeiten wie `T#5s` schreiben.
 
@@ -100,11 +100,17 @@ Ein KOP-Netzwerk muss aus Reihen- und Parallelschaltungen bestehen. Eine Brücke
 
 ### Funktionsplan (FUP)
 
-Im FUP verdrahten Sie Bausteine: UND, ODER, XOR, NICHT, Vergleicher (EQ, NE, GT, GE, LT, LE), Rechnen (ADD, SUB, MUL, DIV, LIMIT), MOVE, NORM_X, SCALE_X, Zeiten und Zähler. **Variable lesen** bringt einen Operanden ins Netzwerk, **Variable schreiben** schreibt ein Ergebnis. Ein FUP-Netzwerk läuft in der Reihenfolge seines Datenflusses; eine Schleife ohne Speicherglied wird abgewiesen.
+Im FUP verdrahten Sie Bausteine: UND, ODER, XOR, NICHT, Vergleicher (EQ, NE, GT, GE, LT, LE), Rechnen (ADD, SUB, MUL, DIV, LIMIT), MOVE, NORM_X, SCALE_X, Zeiten und Zähler. **Variable lesen** bringt einen Operanden ins Netzwerk, **Variable schreiben** schreibt ein Ergebnis. Ein FUP-Netzwerk läuft in der Reihenfolge seines Datenflusses.
+
+Seit 0.21 darf ein FUP-Netzwerk eine **Rückführung** haben: Bausteine, die sich gegenseitig speisen, oder ein Baustein, der seinen eigenen Eingang speist. Dafür brauchen Sie keine Markierung. Die CPU schneidet die Schleife bei ihrem ersten Baustein auf (dem obersten auf dem Blatt; bei gleicher Höhe dem linken). Der Eingang dieses Bausteins, der aus der Schleife kommt, liest den Wert des **letzten** SPS-Zyklus. Eine Schleife aus ADD 1 und MOVE zählt also pro SPS-Zyklus um eins hoch. Der Bereich Meldungen zeigt beim Baustein und bei den Drähten der Schleife die Info *Rückführung, einen SPS-Zyklus später gelesen*, und während die Simulation läuft, zeigt der Eingang ein kleines Schild **Rückführung**. Ein KOP-Netzwerk darf eine solche Schleife weiterhin nicht enthalten.
 
 ### Operanden
 
 Jeder Kontakt, jede Spule und jede Variable hat in **Eigenschaften** den Parameter **Operand**. Geben Sie eine Adresse oder ein Symbol ein; das Feld schlägt die Symbole der CPU vor.
+
+Doppelklicken Sie auf ein Element, um seinen Operanden direkt zu bearbeiten. Das Feld öffnet sich über dem Operandentext und folgt dem Blatt, wenn Sie zoomen oder verschieben. ++enter++ übernimmt den Text, ++esc++ bricht ab; ein Klick daneben schließt das Feld.
+
+Wählen Sie einen Kontakt, eine Spule, eine Variable oder eine GRAFCET-Aktion aus: Die anderen Elemente auf demselben Blatt, die denselben Operanden verwenden, erhalten einen Hintergrund und eine gestrichelte Linie vom ausgewählten Element. Ein Symbol und seine Adresse gelten als derselbe Operand.
 
 ### GRAFCET und Strukturierter Text
 
@@ -173,9 +179,9 @@ Ein geforcter Eingang wird vor dem Programm gesetzt, ein geforcter Ausgang danac
 
 ## Prüfungen
 
-Diese Befunde verhindern den Start der Simulation: ein KOP-Netzwerk, das nicht aus Reihen- und Parallelschaltungen besteht, eine FUP-Schleife, ein unbekannter Operand und eine FUP-Verbindung, die von zwei Ausgängen getrieben wird.
+Diese Fehler verhindern den Start der Simulation: ein KOP-Netzwerk, das nicht aus Reihen- und Parallelschaltungen besteht, eine Schleife in einem KOP-Netzwerk, ein Element ohne Operand, ein unbekannter Operand, eine FUP-Verbindung, die von zwei Ausgängen getrieben wird, und (seit 0.21) ein Operand, der **an mehr als einer Stelle geschrieben** wird: zwei Spulen, eine Spule und eine Variable schreiben, eine Spule und eine GRAFCET-Aktion, eine Spule und ein ST-Baustein, zwei ST-Bausteine oder zwei Ablaufketten. Schreiben Sie den Operanden an einer Stelle und verknüpfen Sie die Bedingungen dort (parallele Kontakte für ODER). Setzspulen und Rücksetzspulen dürfen einen Operanden untereinander und mit einer Spule teilen. Die Aktionen N, D und L der Schritte einer Ablaufkette werden ODER-verknüpft und gelten als eine Stelle.
 
-Diese Warnungen stehen in **Projekteinstellungen**, Registerkarte **ERC**, wo Sie jede auf Aus, Info, Warnung oder Fehler stellen: *SPS-Programmblatt ohne CPU*, *SPS-Operand mit falschem Typ*, *SPS-Ausgang an mehreren Stellen geschrieben* (Spulen, GRAFCET-Aktionen, ST-Zuweisungen), *SPS-Adresse ohne I/O-Baugruppe*, *SPS-I/O-Baugruppen auf denselben Adressen*, und seit 0.19 die Warnungen zu GRAFCET und ST *GRAFCET-Ablaufkette ohne Anfangsschritt*, *GRAFCET-Schritt, zu dem keine Transition führt*, *GRAFCET-Transition ohne Weiterschaltbedingung*, *SPS-Symbol mit dem Namen eines GRAFCET-Schritts* und *ST-CASE-Marke doppelt abgedeckt*.
+Diese Warnungen stehen in **Projekteinstellungen**, Registerkarte **ERC**, wo Sie jede auf Aus, Info, Warnung oder Fehler stellen: *SPS-Programmblatt ohne CPU*, *SPS-Operand mit falschem Typ*, *SPS-Adresse ohne I/O-Baugruppe*, *SPS-I/O-Baugruppen auf denselben Adressen*, und seit 0.19 die Warnungen zu GRAFCET und ST *GRAFCET-Ablaufkette ohne Anfangsschritt*, *GRAFCET-Schritt, zu dem keine Transition führt*, *GRAFCET-Transition ohne Weiterschaltbedingung*, *SPS-Symbol mit dem Namen eines GRAFCET-Schritts* und *ST-CASE-Marke doppelt abgedeckt*.
 
 Freie Kanäle einer Baugruppe ohne Draht melden keinen offenen Anschluss.
 

@@ -17,9 +17,13 @@ An **assembly** is a small moving picture of a machine part: shapes, inputs and 
 
 ## Scenes and scene parts
 
-A **scene** shows the machine that your circuit controls. Create one with **File → New in This Project → Scene**; it is listed under **Scenes** in the Project panel. Double-click it there to open its tab.
+A **scene** shows the machine that your circuit controls. Create one with **File → New in This Project → Visualisation → Scene in This Project**; it is listed under **Scenes** in the Project panel. Double-click it there to open its tab.
 
 An assembly placed on a scene is a **scene part**, for example `Barrier1` from the assembly `Barrier`. Place it with **Insert → Scene Part**, or drag it from the **Assembly Library** onto the scene. In **Properties** you set its input defaults.
+
+Since 0.21 you can copy scene parts: **Copy** (++ctrl+c++), **Cut** (++ctrl+x++), **Paste** (++ctrl+v++) and **Duplicate** (++ctrl+d++) are in the group **Home → Clipboard** and in the right-click menu. You can paste into the same scene, into another scene or into a scene of another project. The drawing order (**Bring to front**, **Send to back** and so on) is on the tab **Arrange**.
+
+A `.csscene` file holds one scene and the assemblies it uses. To use it in your project, choose **File → Add Scene File to Project...**, right-click the Project panel and choose **Add Scene File...**, or drag the file onto the Project panel. The scene and its assemblies are copied into the project; the file stays as it is. **Undo** removes the copy again.
 
 ## Signal links
 

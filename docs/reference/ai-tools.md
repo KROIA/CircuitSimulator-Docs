@@ -67,10 +67,25 @@ These tools are always loaded. All other tools are **deferred**: the model finds
 
 After `query_simulate`, Circuit Simulator shows the run on the sheet: up to 60 snapshots (start, after each input, at each check, end), played once in a strip in the AI edit bar (◀ ▶, slider, **Hide**). The AI's changes move to the background, the simulation colours are on top. The view goes away on any change, **Hide**, **Reject** or your own simulation. **AI Settings → Show the AI's simulation** turns it off. What the model receives is unchanged.
 
+## Added in 0.21 (editor tabs)
+
+Each editor tab (scene, assembly, part, frame, library, PLC program sheet) loads the tools of its own domain. These are new:
+
+| Tool | Group | Arguments | What it does |
+|---|---|---|---|
+| `ai_editorOpen` | point | `kind` (`scene`, `assembly`, `plc`, `part`, `frame`, `library`), `item?`, `name?`, `task` | opens the editor tab and hands it a task. A scene, assembly or PLC tab works on it and sends a report back; a part, frame or library tab sends one result line. At most 2 hand-overs deep and 6 per prompt. See [AI assistant](../app/ai-assistant.md#10-hand-a-task-to-another-tab). |
+| `assembly_new` | edit | `name` | makes a new assembly in the project (scene and assembly tabs) |
+| `scene_import` | edit | `path` | copies a `.csscene` file into the project, with its assemblies, as **File → Add Scene File to Project...** does. Only a file in the project's folder or a path you wrote in the chat. |
+| `query_projectFiles` | read | – | lists the item files in the project's folder (parts, frames, libraries, assemblies, scenes) |
+| `query_projectFile` | read | `path`, `offset?` | reads one of these files, in parts of 60 000 characters (`nextOffset`). Refused: paths outside the folder, links, files over 8 MB. |
+
+Changed in 0.21: `query_libraryDefinitions` without a search, kind or file returns a short list (id, name, kind, category, library); `details: true` adds the description, pins, revision, file and symbol variants. With a search, kind or file it returns the full entries. `query_plcProgram` returns the compiled program and the findings of its check. A drawing on a sheet whose colour is given as `#rrggbb` gets the nearest theme colour, so it stays readable in the dark theme and on paper.
+
 ## When the assistant asks you
 
 - `edit_delete`: when it deletes more than five elements, a sheet, or the current selection.
 - Every other command that deletes something, `project_create`, `sim_start` and `sim_stop`: always.
+- `scene_import`: always.
 - No question for things the assistant added in the pending AI edit.
 
 The answers are **Allow**, **Deny** and **Allow for This Conversation**.

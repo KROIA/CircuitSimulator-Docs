@@ -5,7 +5,7 @@ description: "Projekt, Bibliothek, Bauteil und Rahmen in einem Fenster öffnen, 
 
 # Mit mehreren Dokumenten arbeiten
 
-In dieser Anleitung öffnen Sie ein Projekt, eine Bibliothek, ein Bauteil und einen Rahmen nebeneinander in einem Fenster. Sie sehen, wie das Menüband dem aktiven Reiter folgt, speichern ein Dokument, ohne die anderen anzufassen, holen einen Reiter in ein eigenes Fenster und wieder zurück und führen in jedem Reiter eine eigene Unterhaltung mit der KI. Das dauert etwa zehn Minuten.
+In dieser Anleitung öffnen Sie ein Projekt, eine Bibliothek, ein Bauteil und einen Rahmen nebeneinander in einem Fenster. Sie sehen, wie das Menüband dem aktiven Reiter folgt, speichern ein Dokument, ohne die anderen anzufassen, stellen Reiter nebeneinander, holen einen Reiter in ein eigenes Fenster und wieder zurück und führen in jedem Reiter eine eigene Unterhaltung mit der KI. Das dauert etwa zehn Minuten.
 
 Jede geöffnete Datei ist ein **Dokument**. Jedes Dokument hat einen eigenen Reiter, einen eigenen Verlauf für **Rückgängig** und ein eigenes **Speichern**.
 
@@ -34,12 +34,14 @@ Das Fenster enthält immer genau ein Projekt. Bibliotheken, Bauteile und Rahmen 
 1. Öffnen Sie über **Datei → Beispiel öffnen** das Beispiel **Selbsthaltung 24 V DC**. Das Projekt erscheint im ersten Reiter.
 2. Öffnen Sie über **Datei → Öffnen...** Ihre Bibliotheksdatei. Sie erscheint in einem neuen Reiter neben dem Projekt, die Bauteile nach Kategorie geordnet.
 3. Doppelklicken Sie im Bibliotheksreiter auf ein Bauteil (oder markieren Sie es und drücken Sie ++"Eingabe"++). Sein Symboleditor öffnet sich in einem weiteren Reiter.
-4. Mit **Datei → Neu → Bauteil** legen Sie eine neue Bauteildatei an. Sie öffnet sich mit dem Symboleditor in einem eigenen Reiter.
+4. Mit **Datei → Neu → Bauteil → Elektrik-Bauteil** legen Sie eine neue Bauteildatei an. Sie öffnet sich mit dem Symboleditor in einem eigenen Reiter.
 5. Mit **Datei → Neu → Rahmen** legen Sie eine neue Rahmendatei an. Sie öffnet sich mit dem Rahmeneditor in einem eigenen Reiter.
 
 <figure markdown="span">
   ![Ein Bibliotheksreiter mit den Bauteilen nach Kategorie und daneben eines der Bauteile im Symboleditor](../assets/media/light/symbol-editor-library.png){ width="600" }
 </figure>
+
+**Datei → Neu** ordnet die Einträge nach Bereich: **Projekt**; **Bauteil** (**Elektrik-Bauteil**, **Logik-Bauteil**); **Visualisierung** (**Baugruppe**, **Szenendatei (.csscene)...**); **Bibliothek**; **Rahmen**. Die Anschlüsse eines Elektrik-Bauteils sind elektrisch, die eines Logik-Bauteils sind Logiksignale.
 
 Dateien lassen sich auch aus dem Windows-Explorer auf das Fenster ziehen: Bibliotheken, Bauteile und Rahmen öffnen sich in neuen Reitern. Öffnen Sie mit **Datei → Öffnen...** ein anderes Projekt, ersetzt es das geöffnete; bei nicht gespeicherten Änderungen fragt Circuit Simulator vorher nach.
 
@@ -49,7 +51,7 @@ Im Fenster **Projekt** stehen unter **Dokumente** alle geöffneten Dokumente. Ei
 
 Jeder Reiter gehört zu einem Editor, auch **Bereich** genannt. Der Bereich bestimmt, welche Tabs im Menüband und welche Fenster Sie sehen.
 
-1. Klicken Sie auf den Reiter des Projekts. Das Menüband zeigt **Start**, **Einfügen**, **Simulation** und **Werkzeuge**. Oben rechts im Menüband steht in der Bereichsanzeige **Elektrik / Logik**.
+1. Klicken Sie auf den Reiter des Projekts. Das Menüband zeigt **Start**, **Einfügen**, **Simulation** und **Werkzeuge**. Oben rechts im Menüband steht in der Bereichsanzeige **Elektrik** (auf einem Logik-Blatt **Logik**).
 2. Klicken Sie auf den Reiter des Bauteils. Jetzt zeigt das Menüband **Symbol**, **Regeln** und **Bauteil**, die Bereichsanzeige **Bauteil / Symbol**.
 3. Klicken Sie auf den Reiter des Rahmens. Das Menüband zeigt **Rahmen**, die Bereichsanzeige ebenfalls **Rahmen**, und links öffnet sich das Fenster **Rahmenelemente**.
 
@@ -58,6 +60,8 @@ Jeder Reiter gehört zu einem Editor, auch **Bereich** genannt. Der Bereich best
 </figure>
 
 Jeder Bereich hat seine eigene Farbe. Die Bereichsanzeige, die Tabs des Bereichs im Menüband und die Schrift des Reiters tragen sie. So sehen Sie immer, in welchem Editor Sie arbeiten.
+
+Jeder Reiter merkt sich seinen Tab im Menüband. Öffnen Sie im Projekt den Tab **Einfügen**, klicken Sie auf den Reiter des Bauteils und dann wieder auf das Projekt: Das Menüband zeigt wieder **Einfügen**. Ein neuer Reiter beginnt mit dem ersten Tab seines Bereichs. Auch der **Bauteilbrowser** wird beim Reiterwechsel nicht neu aufgebaut: Jeder Bereich behält seine Liste, seinen Filter und seine Bildlaufposition.
 
 Auch die Fenster merkt sich jeder Bereich für sich. Blenden Sie im Rahmeneditor ein Fenster aus, bleibt es im Schaltplaneditor sichtbar. **Ansicht → Anordnung dieses Editors zurücksetzen** stellt die Fenster des aktiven Editors wieder her. **Eigenschaften** und **KI-Chat** gehören zu jedem Bereich und zeigen, was zum aktiven Reiter gehört.
 
@@ -75,9 +79,24 @@ Auch die Fenster merkt sich jeder Bereich für sich. Blenden Sie im Rahmeneditor
 
 Beim Schließen eines Reiters fragt Circuit Simulator nach den nicht gespeicherten Änderungen dieses Dokuments. Beim Schließen des Fensters fragt es nach jedem Dokument mit nicht gespeicherten Änderungen.
 
-## 4. Einen Reiter in ein eigenes Fenster holen und zurück
+## 4. Reiter nebeneinander stellen
 
-1. Klicken Sie mit der rechten Maustaste auf den Reiter des Bauteils und wählen Sie **In eigenem Fenster öffnen**. Dasselbe erreichen Sie mit **Ansicht → Reiter in eigenem Fenster öffnen**. Das Bauteil erscheint in einem eigenen Fenster, das Sie z. B. auf den zweiten Bildschirm schieben können.
+Die Reiter des Hauptfensters liegen in **Gruppen**. Zwei Reiter lassen sich nebeneinander oder untereinander zeigen:
+
+1. Klicken Sie mit der rechten Maustaste auf den Reiter des Bauteils und wählen Sie **Rechts teilen**. Der Reiter des Bauteils wandert in eine neue Gruppe rechts vom Projekt. **Unten teilen** legt ihn darunter. Dasselbe erreichen Sie für den aktuellen Reiter mit **Ansicht → Rechts teilen** und **Ansicht → Unten teilen**. Beide sind aus, solange der Reiter der einzige seiner Gruppe ist.
+2. Klicken Sie mit der rechten Maustaste auf einen Blatt-Reiter des Projekts und wählen Sie **Zweite Ansicht** (oder **Ansicht → Zweite Ansicht**). Rechts daneben öffnet sich in einer neuen Gruppe eine zweite Ansicht desselben Blatts; die erste bleibt. Jede Ansicht hat ihre eigene Stelle, ihren Zoom und ihre Auswahl.
+3. Ziehen Sie einen Reiter aus seiner Reiterleiste. Eine hervorgehobene Fläche zeigt, wohin er kommt:
+    - nahe am linken, rechten, oberen oder unteren Rand einer Gruppe: eine neue Gruppe auf dieser Seite;
+    - auf die Reiterleiste einer anderen Gruppe oder in deren Mitte: Der Reiter kommt in diese Gruppe;
+    - außerhalb der Fenster von Circuit Simulator: Der Reiter kommt an dieser Stelle in ein eigenes Fenster.
+
+    Lassen Sie die Maustaste los, um ihn abzulegen, oder brechen Sie mit ++"Esc"++ ab. Innerhalb der eigenen Reiterleiste ändert das Ziehen nur die Reihenfolge der Reiter.
+
+**In andere Gruppe verschieben** im Kontextmenü des Reiters schiebt ihn in die nächste Gruppe. Verliert eine Gruppe ihren letzten Reiter, schließt sie sich, und die übrigen nehmen ihren Platz ein.
+
+## 5. Einen Reiter in ein eigenes Fenster holen und zurück
+
+1. Klicken Sie mit der rechten Maustaste auf den Reiter des Bauteils und wählen Sie **Tab in eigenes Fenster verschieben**. Dasselbe erreichen Sie mit **Ansicht → Tab in eigenes Fenster verschieben** oder indem Sie den Reiter aus dem Fenster ziehen. Das Bauteil erscheint in einem eigenen Fenster, das Sie z. B. auf den zweiten Bildschirm schieben können.
 2. Klicken Sie in das eigene Fenster. Menüband, Bereichsanzeige und das Fenster **Eigenschaften** im Hauptfenster folgen nun seinem Reiter. Das eigene Fenster hat weder Menüband noch Menüleiste; die Tastenkürzel des Hauptfensters gelten auch dort.
 3. Klicken Sie im eigenen Fenster mit der rechten Maustaste auf den Reiter und wählen Sie **Zurück ins Hauptfenster**. Der Reiter kehrt an seinen alten Platz zurück. Schließen Sie das eigene Fenster, geschieht dasselbe.
 
@@ -87,7 +106,7 @@ Beim Schließen eines Reiters fragt Circuit Simulator nach den nicht gespeichert
 
 Ein eigenes Fenster liegt immer über dem Hauptfenster, hat keine eigene Schaltfläche in der Windows-Taskleiste und schließt sich mit dem Hauptfenster. Im Hauptfenster bleibt immer mindestens ein Reiter.
 
-## 5. Die KI in jedem Reiter fragen
+## 6. Die KI in jedem Reiter fragen
 
 1. Wechseln Sie zum Reiter des Projekts, öffnen Sie den **KI-Chat** und stellen Sie eine Frage zur Schaltung, z. B. *Wie hält sich K1 selbst?*
 2. Wechseln Sie zum Reiter des Bauteils. Der Chat ist leer, denn dieser Reiter hat seine eigene Unterhaltung. Fragen Sie *Was macht dieses Bauteil?*
@@ -104,13 +123,16 @@ Der Assistent weiß, zu welchem Editor der Reiter gehört. Im Bauteil-Reiter arb
 - **Für diese Unterhaltung erlauben** gilt nur für die Unterhaltung dieses Reiters.
 - Wählen Sie einen anderen Anbieter, werden die Unterhaltungen der übrigen Reiter geleert.
 
+Der Assistent kann eine Aufgabe auch an einen anderen Reiter übergeben, z. B. ein neues Bauteil, eine Szene oder eine Baugruppe. Der andere Reiter arbeitet in seiner eigenen Unterhaltung daran; ein Szenen-, Baugruppen- oder SPS-Reiter berichtet danach an den ersten Reiter zurück. Siehe [Mit dem KI-Assistenten arbeiten](ai-assistant.md).
+
 ## Wenn etwas nicht klappt
 
 | Meldung oder Beobachtung | Bedeutung | Abhilfe |
 |---|---|---|
 | *Simulation starten läuft nur in einem Projektdokument, nicht in einer Bibliothek, einem Bauteil oder einem Rahmen.* | Der aktive Reiter gehört nicht zum Projekt. | Klicken Sie auf einen Blatt-Reiter des Projekts und starten Sie dann die Simulation. |
 | Der Rahmen-Reiter zeigt *(schreibgeschützt)*, nichts lässt sich ändern | Es ist ein mitgelieferter Rahmen. | Speichern Sie ihn mit **Speichern unter...** unter neuem Namen; die Kopie lässt sich bearbeiten. |
-| **In eigenem Fenster öffnen** ist ausgegraut | Es ist der letzte Reiter im Hauptfenster. | Öffnen Sie zuerst ein weiteres Dokument oder nehmen Sie einen anderen Reiter. |
+| **Tab in eigenes Fenster verschieben** ist ausgegraut | Es ist der letzte Reiter im Hauptfenster. | Öffnen Sie zuerst ein weiteres Dokument oder nehmen Sie einen anderen Reiter. |
+| **Rechts teilen** und **Unten teilen** sind ausgegraut | Der Reiter ist der einzige seiner Gruppe. | Nehmen Sie **Zweite Ansicht** für eine zweite Ansicht eines Blatts, oder öffnen Sie zuerst einen weiteren Reiter in der Gruppe. |
 | Das geöffnete Projekt hat das bisherige ersetzt | Das Fenster enthält genau ein Projekt. | Speichern Sie Ihre Arbeit, bevor Sie ein anderes Projekt öffnen. Bibliotheken, Bauteile und Rahmen öffnen sich dagegen neben dem Projekt. |
 
 ## Verwandte Seiten

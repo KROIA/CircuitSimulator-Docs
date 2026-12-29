@@ -27,7 +27,7 @@ Choose **File → Open Example → Barrier lesson**. The project has:
 
 ## 2. Open the scene tab
 
-In the Project panel, double-click **Gate** under **Scenes** (or select it and press **Enter**). The scene tab opens with its own colour. Its ribbon has the tabs **Home** and **Insert**; the **Shape Tree** lists the scene parts.
+In the Project panel, double-click **Gate** under **Scenes** (or select it and press **Enter**). The scene tab opens with its own colour. Its ribbon has the tabs **Home**, **Insert** and **Arrange**; the **Scene Hierarchy** lists the scene parts.
 
 ## 3. Place the barrier
 
@@ -36,6 +36,8 @@ The example already has the scene part `Barrier1`. To place one more:
 1. Click **Insert → Scene Part** and choose **Barrier**, or drag **Barrier** from the **Assembly Library** onto the scene.
 2. The new scene part is selected and gets a name, for example `Barrier2`. Rename it in **Properties**.
 3. Move it with the gizmo or the key **M**.
+
+You can also select `Barrier1` and press ++ctrl+d++ (**Duplicate**), or copy it with ++ctrl+c++ and paste it with ++ctrl+v++, also into another scene.
 
 **Properties** shows the inputs of the part, for example `speed`. The value you type is used when nothing drives the input. Press **Ctrl+Z** to remove the extra part again.
 
