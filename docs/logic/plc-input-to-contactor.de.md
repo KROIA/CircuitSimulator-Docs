@@ -1,6 +1,6 @@
 ---
 title: "Vom SPS-Eingang zum Schütz"
-description: "Einen Taster über einen Digitaleingang einlesen, auf einem Logik-Blatt ein Impulszeitglied laufen lassen und über einen Digitalausgang eine Schützspule schalten: Schnittstellenpaare, Andere Seite platzieren, der geteilte Tab und Querverweise."
+description: "Einen Taster über einen Digitaleingang einlesen, auf einem Logik-Blatt ein Impulszeitglied laufen lassen und über einen Digitalausgang eine Schützspule schalten: Schnittstellenpaare, Andere Seite platzieren, der geteilte Reiter und Querverweise."
 ---
 
 # Vom SPS-Eingang zum Schütz
@@ -21,7 +21,7 @@ Der Domänen-Chip links im Menüband zeigt die Domäne des aktiven Blatts: **Ele
 ## 1. Den elektrischen Eingang zeichnen
 
 1. Wählen Sie **Datei → Neu → Projekt**. Das neue Projekt hat ein Elektrik-Blatt, `Main`.
-2. Platzieren Sie aus dem **Bauteilbrowser** links eine **Gleichspannungsquelle** (G1, 24 V), rechts daneben einen **Taster Schliesser** (S1) und unter S1 den **Digitaleingang 24 V DC** aus der Kategorie **Schnittstellen**. Er erhält das Kennzeichen K1. Das ist die elektrische Seite von K1 mit den Anschlüssen **I** und **M**.
+2. Platzieren Sie aus dem **Bauteilbrowser** links eine **Gleichspannungsquelle** (G1, 24 V), rechts daneben einen **Taster Schliesser** (S1) und unter S1 den **Digitaleingang 24 V DC** aus der Kategorie **Schnittstellen**. Er erhält das BMK K1. Das ist die elektrische Seite von K1 mit den Anschlüssen **I** und **M**.
 3. Klicken Sie **Start → Leitung** und zeichnen Sie die 24-V-Schiene von **L+** von G1 zum oberen Anschluss von S1, die Leitung vom unteren Anschluss von S1 zu **I** von K1 und die 0-V-Schiene von **M** von G1 zu **M** von K1.
 
 ## 2. Die Logikseite von K1 platzieren
@@ -39,8 +39,8 @@ Unter jede Seite schreibt Circuit Simulator, wo die andere Seite steht, zum Beis
 
 Öffnen Sie das Blatt `Main – Logik` im Fenster **Projekt**. Der Domänen-Chip zeigt jetzt **Logik**, und der **Bauteilbrowser** zeigt die Logikbauteile.
 
-1. Platzieren Sie aus **Schnittstellen** rechts den **Digitalausgang 24 V DC**. Platzieren Sie ihn zuerst, damit er das Kennzeichen K2 erhält. Das ist seine Logikseite mit dem Eingang **IN**.
-2. Platzieren Sie aus **Funktionsbausteine** ein **TP Impuls** zwischen K1 und K2. Es erhält das Kennzeichen K3. Seine **Vorgabezeit PT** ist 5 s.
+1. Platzieren Sie aus **Schnittstellen** rechts den **Digitalausgang 24 V DC**. Platzieren Sie ihn zuerst, damit er das BMK K2 erhält. Das ist seine Logikseite mit dem Eingang **IN**.
+2. Platzieren Sie aus **Funktionsbausteine** ein **TP Impuls** zwischen K1 und K2. Es erhält das BMK K3. Seine **Vorgabezeit PT** ist 5 s.
 3. Platzieren Sie aus **Bedienen und Anzeigen** eine **Zahlenanzeige (Gleitkomma)** (P1) unter K3 und stellen Sie ihre **Einheit** auf `s`.
 4. Verbinden Sie **OUT** von K1 mit **IN** von K3, **Q** von K3 mit **IN** von K2 und **ET** von K3 mit dem Eingang von P1. P1 zeigt, wie lange der Impuls schon läuft.
 
@@ -51,22 +51,22 @@ Unter jede Seite schreibt Circuit Simulator, wo die andere Seite steht, zum Beis
 3. Verbinden Sie **L+** von K2 mit der 24-V-Schiene, **Q** von K2 mit **A1** von Q1 und **M** von K2 sowie **A2** von Q1 mit der 0-V-Schiene.
 4. Klicken Sie **Simulation → Schaltung prüfen**. Das Fenster **Meldungen** sollte keine Fehler und keine Warnungen zeigen. Der Hinweis, dass Q1 keine Kontakte hat, ist für dieses Tutorial in Ordnung.
 
-## 5. Beide Hälften im geteilten Tab bearbeiten
+## 5. Beide Hälften im geteilten Reiter bearbeiten
 
 1. Wählen Sie auf `Main` K1 aus und wählen Sie **Werkzeuge → Schnittstelle → Schnittstelle bearbeiten**. Sie können auch mit der rechten Maustaste auf K1 klicken und **Schnittstelle bearbeiten** wählen, oder K1 mit **Strg+Doppelklick** öffnen.
-2. Ein geteilter Tab `Main ▸ Main – Logik` öffnet sich: links das Elektrik-Blatt, rechts das Logik-Blatt. Die Partnerseite des ausgewählten Bauteils ist in der anderen Hälfte umrandet.
+2. Ein geteilter Reiter `Main ▸ Main – Logik` öffnet sich: links das Elektrik-Blatt, rechts das Logik-Blatt. Die Partnerseite des ausgewählten Bauteils ist in der anderen Hälfte umrandet.
 
 <figure markdown="span">
-  ![Der geteilte Tab „Main ▸ Main – Logik“: K1 links auf dem Elektrik-Blatt ausgewählt, seine Logikseite rechts auf dem Logik-Blatt umrandet; die Eigenschaften zeigen K1](../assets/media/light/interface-split.png){ width="800" }
+  ![Der geteilte Reiter „Main ▸ Main – Logik“: K1 links auf dem Elektrik-Blatt ausgewählt, seine Logikseite rechts auf dem Logik-Blatt umrandet; die Eigenschaften zeigen K1](../assets/media/light/interface-split.png){ width="800" }
 </figure>
 
 3. Klicken Sie in die rechte Hälfte. Menüband, **Bauteilbrowser** und Domänen-Chip folgen der Hälfte, in der Sie arbeiten, hier **Logik**. Wählen Sie K3 aus, um seine Parameter in den **Eigenschaften** zu sehen.
 
 <figure markdown="span">
-  ![Der geteilte Tab mit aktiver Logik-Hälfte: das Impulszeitglied K3 ausgewählt, die Eigenschaften zeigen seine Parameter, der Domänen-Chip zeigt Logik](../assets/media/light/workspace-split-tab.png){ width="800" }
+  ![Der geteilte Reiter mit aktiver Logik-Hälfte: das Impulszeitglied K3 ausgewählt, die Eigenschaften zeigen seine Parameter, der Domänen-Chip zeigt Logik](../assets/media/light/workspace-split-tab.png){ width="800" }
 </figure>
 
-4. Drücken Sie **Esc**, um den geteilten Tab zu schließen.
+4. Drücken Sie **Esc**, um den geteilten Reiter zu schließen.
 
 ## 6. Den Querverweisen folgen
 
@@ -85,7 +85,7 @@ Unter jede Seite schreibt Circuit Simulator, wo die andere Seite steht, zum Beis
 | Symptom | Bedeutung | Was tun |
 |---|---|---|
 | Der Digitaleingang fehlt im **Bauteilbrowser** | Das aktive Blatt ist ein Logik-Blatt, und der Browser zeigt die Logikbauteile. | Öffnen Sie `Main` oder suchen Sie: Bauteile der anderen Domäne erscheinen ausgegraut mit einem Hinweis. |
-| Das Zeitglied hat das Kennzeichen K2 erhalten | Es wurde vor dem Digitalausgang platziert. | Benennen Sie es in den **Eigenschaften** um, oder machen Sie den Schritt rückgängig und platzieren Sie zuerst den Digitalausgang. |
+| Das Zeitglied hat das BMK K2 erhalten | Es wurde vor dem Digitalausgang platziert. | Benennen Sie es in den **Eigenschaften** um, oder machen Sie den Schritt rückgängig und platzieren Sie zuerst den Digitalausgang. |
 | Eine Warnung meldet, dass die elektrische Seite von K2 nicht platziert ist | Nur eine Seite von K2 ist platziert. | Klicken Sie mit der rechten Maustaste auf K2 und wählen Sie **Andere Seite platzieren**. |
 | Q1 zieht nie an | L+ oder M von K2 ist nicht verdrahtet. | Prüfen Sie die Leitungen von K2 auf `Main` und klicken Sie **Schaltung prüfen**. |
 | Q1 fällt sofort ab | Die Leitung zu K2 kommt von **ET** statt von **Q** von K3. | Verbinden Sie **Q** von K3 mit **IN** von K2. |

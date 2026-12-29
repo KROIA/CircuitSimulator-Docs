@@ -8,7 +8,7 @@ description: "Baugruppen und Szenen: bewegte Bilder von Maschinenteilen, mit Sig
 Mit **Visualisierung** bewegt Ihre Schaltung eine Maschine auf dem Bildschirm. Sie zeichnen ein Maschinenteil als **Baugruppe**, setzen es in eine **Szene** und verbinden Signale der Schaltung über **Signalverknüpfungen** damit. Beim Simulieren öffnet sich die Schranke, die Tür fährt, die Lampe leuchtet.
 
 <figure markdown="span">
-  ![Der Szenen-Tab Gate der Schranken-Lektion: der Szenenteil Barrier1 ausgewählt, das Projekt-Fenster mit Gate unter Szenen, rechts die Eigenschaften](../assets/media/light/scene-tab.png){ width="800" }
+  ![Der Szenen-Reiter Gate der Schranken-Lektion: der Szenenteil Barrier1 ausgewählt, das Projekt-Fenster mit Gate unter Szenen, rechts die Eigenschaften](../assets/media/light/scene-tab.png){ width="800" }
 </figure>
 
 ## Baugruppen
@@ -53,7 +53,7 @@ Halten Sie beim Simulieren **Strg** und klicken Sie ein Bauteil auf einem Blatt 
 Liegt das andere Ende in einem anderen Fenster, endet die Linie am Fensterrand in einem nummerierten **Randanschluss**, zum Beispiel ①. Klicken Sie ihn an: Das andere Fenster kommt nach vorn, und das ferne Ende blinkt.
 
 <figure markdown="span">
-  ![Der Szenen-Tab in einem eigenen Fenster: die Linie von K1 endet im Randanschluss ① und geht im anderen Fenster weiter](../assets/media/light/scene-edge-port.png){ width="800" }
+  ![Der Szenen-Reiter in einem eigenen Fenster: die Linie von K1 endet im Randanschluss ① und geht im anderen Fenster weiter](../assets/media/light/scene-edge-port.png){ width="800" }
 </figure>
 
 Halten Sie beim Simulieren die Maus über ein Teil, um seine Signalverknüpfungen und die Werte seiner Anschlüsse zu sehen.
