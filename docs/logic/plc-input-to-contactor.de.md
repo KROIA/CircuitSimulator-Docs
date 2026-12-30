@@ -84,7 +84,7 @@ Unter jede Seite schreibt Circuit Simulator, wo die andere Seite steht, zum Beis
 
 | Symptom | Bedeutung | Was tun |
 |---|---|---|
-| Der Digitaleingang fehlt im **Bauteilbrowser** | Das aktive Blatt ist ein Logik-Blatt, und der Browser zeigt die Logikbauteile. | Öffnen Sie `Main` oder suchen Sie: Bauteile der anderen Domäne erscheinen ausgegraut mit einem Hinweis; ein Klick darauf bietet in der Statusleiste **Neues Elektroblatt** an. |
+| Der Digitaleingang fehlt im **Bauteilbrowser** | Das aktive Blatt ist ein Logik-Blatt, und der Browser zeigt die Logikbauteile. | Öffnen Sie `Main` oder suchen Sie: Bauteile der anderen Domäne erscheinen ausgegraut mit einem Hinweis; ein Klick darauf bietet in der Statusleiste **Neues Elektrik-Blatt** an. |
 | Das Zeitglied hat das BMK K2 erhalten | Es wurde vor dem Digitalausgang platziert. | Benennen Sie es in den **Eigenschaften** um, oder machen Sie den Schritt rückgängig und platzieren Sie zuerst den Digitalausgang. |
 | Eine Warnung meldet, dass die elektrische Seite von K2 nicht platziert ist | Nur eine Seite von K2 ist platziert. | Klicken Sie mit der rechten Maustaste auf K2 und wählen Sie **Andere Seite platzieren**. |
 | Q1 zieht nie an | L+ oder M von K2 ist nicht verdrahtet. | Prüfen Sie die Leitungen von K2 auf `Main` und klicken Sie **Simulation → Prüfen → Schaltung**. |

@@ -14,7 +14,7 @@ Diese Seite zeigt, wie Sie einen Schaltplan zeichnen: Bauteile platzieren, Leitu
 3. Klicken Sie auf das Blatt, um es abzulegen. ++r++ dreht es vor dem Klick um eine Vierteldrehung, ++"Umschalt"+m++ spiegelt es.
 4. ++"Esc"++ oder ein Rechtsklick beendet das Platzieren.
 
-Sie können ein Bauteil auch aus dem Bauteilbrowser auf das Blatt ziehen. Der Reiter **Einfügen** enthält **Bauteil suchen** und unter **Zuletzt verwendet** die letzten Bauteile. Ein Bauteil, das auf ein Blatt einer anderen Art gehört, etwa ein Logikgatter auf einem Elektrik-Blatt, bietet ein neues Blatt dieser Art an (zum Beispiel **Neues Logikblatt**).
+Sie können ein Bauteil auch aus dem Bauteilbrowser auf das Blatt ziehen. Der Reiter **Einfügen** enthält **Bauteil suchen** und unter **Zuletzt verwendet** die letzten Bauteile. Ein Bauteil, das auf ein Blatt einer anderen Art gehört, etwa ein Logikgatter auf einem Elektrik-Blatt, bietet ein neues Blatt dieser Art an (zum Beispiel **Neues Logik-Blatt**).
 
 Ein Bauteil, das ein Betriebsmittel steuert (eine Spule, ein Taster, eine Leuchte), bekommt sofort sein BMK: `Q1`, `S1`, `P1`. Kontakte beginnen ohne BMK. [Ordnen Sie sie](#kontakte-einer-spule-zuordnen) der Spule oder dem Taster zu, zu dem sie gehören.
 
