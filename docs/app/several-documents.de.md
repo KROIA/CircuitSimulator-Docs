@@ -34,7 +34,7 @@ Das Fenster enthält immer genau ein Projekt. Bibliotheken, Bauteile und Rahmen 
 1. Öffnen Sie über **Datei → Beispiel öffnen** das Beispiel **Selbsthaltung 24 V DC**. Das Projekt erscheint im ersten Reiter.
 2. Öffnen Sie über **Datei → Öffnen...** Ihre Bibliotheksdatei. Sie erscheint in einem neuen Reiter neben dem Projekt, die Bauteile nach Kategorie geordnet.
 3. Doppelklicken Sie im Bibliotheksreiter auf ein Bauteil (oder markieren Sie es und drücken Sie ++"Eingabe"++). Sein Symboleditor öffnet sich in einem weiteren Reiter.
-4. Mit **Datei → Neu → Bauteil → Elektrik-Bauteil** legen Sie eine neue Bauteildatei an. Sie öffnet sich mit dem Symboleditor in einem eigenen Reiter.
+4. Wählen Sie **Datei → Neu → Bauteil → Elektrik-Bauteil**. Der Dialog **Neues Bauteil** fragt, was das Bauteil ist (**Basiert auf**, etwa **Verbraucher**); klicken Sie auf **OK**. Eine neue Bauteildatei öffnet sich mit dem Symboleditor in einem eigenen Reiter (siehe [Eigene Bauteile erstellen](custom-parts.md)).
 5. Mit **Datei → Neu → Rahmen** legen Sie eine neue Rahmendatei an. Sie öffnet sich mit dem Rahmeneditor in einem eigenen Reiter.
 
 <figure markdown="span">

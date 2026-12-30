@@ -34,7 +34,7 @@ The window always holds one project. Libraries, parts and frames open beside it.
 1. Choose **File → Open Example** and open **24 V DC self-holding circuit**. The project opens in the first tab.
 2. Choose **File → Open...** and open your library file. It opens in a new tab beside the project, with its parts grouped by category.
 3. In the library tab, double-click a part (or select it and press ++enter++). Its symbol editor opens in another tab.
-4. Choose **File → New → Part → Electrical Part**. A new part file opens in its own tab, with the symbol editor.
+4. Choose **File → New → Part → Electrical Part**. The **New Part** dialog asks what the part is (**Based on**, for example **Load**); click **OK**. A new part file opens in its own tab, with the symbol editor (see [Creating custom components](custom-parts.md)).
 5. Choose **File → New → Frame**. A new frame file opens in its own tab, with the frame editor.
 
 <figure markdown="span">
