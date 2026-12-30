@@ -5,7 +5,7 @@ description: "Die Funktionspakete von Circuit Simulator: was kostenlos ist, was 
 
 # Funktionen
 
-Circuit Simulator besteht aus Funktionspaketen. Elektrische Schaltungen und digitale Logik sind für alle kostenlos. Der KI-Assistent ist eine lizenzierte Funktion; die Lizenz kostet zurzeit nichts. Weitere Domänen folgen in späteren Versionen.
+Circuit Simulator besteht aus Funktionspaketen. Elektrische Schaltungen und digitale Logik sind für alle kostenlos. Der KI-Assistent ist eine lizenzierte Funktion, Visualisierung und SPS brauchen zum Bearbeiten eine Lizenz; diese Lizenzen kosten zurzeit nichts. Weitere Domänen folgen in späteren Versionen.
 
 | Funktion | Status | Preis |
 |---|---|---|
@@ -37,6 +37,12 @@ Circuit Simulator besteht aus Funktionspaketen. Elektrische Schaltungen und digi
     ---
 
     Fragen Sie zum Projekt oder lassen Sie den Assistenten eine Schaltung bauen. Sie entscheiden, was bleibt.
+
+-   :material-movie-open-outline:{ .lg .middle } **[Visualisierung](visualisation.md)**
+
+    ---
+
+    Baugruppen und Szenen: Zeichnen Sie die Maschine, und die Schaltung bewegt sie.
 
 -   :material-memory:{ .lg .middle } **[SPS](plc.md)**
 

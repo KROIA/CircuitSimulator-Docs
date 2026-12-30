@@ -148,4 +148,4 @@ Der Assistent kann eine Aufgabe auch an einen anderen Reiter übergeben, z. B. e
 - [Navigation](navigation.md): Zoomen, Verschieben und die Blatt-Reiter im Schaltplaneditor.
 - [Eigene Bauteile erstellen](custom-parts.md): Bauteile im Symboleditor zeichnen und ändern.
 - [Eigene Rahmen](page-frames.md): Rahmen, Zonen und Schriftfeld.
-- [Mit dem KI-Assistenten arbeiten](ai-assistant.md): Anbieter, die Modi Nur lesen und Bearbeitungsmodus, Änderungen übernehmen.
+- [Mit dem KI-Assistenten arbeiten](ai-assistant.md): geführte Einrichtung, Anbieter, Nur lesen oder Darf ändern, Änderungen übernehmen.

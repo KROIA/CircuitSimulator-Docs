@@ -67,6 +67,6 @@ Each of your blueprints is one `*.csim` file in the folder `Blueprints` of your 
 
 ## With the AI assistant
 
-In edit mode, the AI assistant can list the blueprints and use them. Ask for example: *"Start a new page with the 3-phase supply and draw a direct-on-line motor starter on it."*
+When it may edit, the AI assistant can list the blueprints and use them. Ask for example: *"Start a new page with the 3-phase supply and draw a direct-on-line motor starter on it."*
 
 See also: [Reference → AI tools](../reference/ai-tools.md).

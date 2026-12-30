@@ -109,13 +109,13 @@ The Scope shows `%Q0.1` for 5 s, then `%Q0.2`. The two lanes never overlap. Sinc
 
 ## 7. Force an input
 
-While the motor runs, right-click the contact `Stop` in network 1 and choose **Force A1.%I0.0 to 0**.
+While the motor runs, right-click the contact `Stop` in network 1 and choose **Force Stop (%I0.0) to 0**.
 
 - The contact shows an **F**, and the status bar shows **Forcing active**.
 - The program now sees the stop button as pressed: `K1` drops out and the motor stops.
 - Pressing `S1` does nothing while the force holds.
 
-Right-click the contact again and choose **Unforce A1.%I0.0**. Now `S1` starts the motor again. All forces also end when you stop the simulation.
+Right-click the contact again and choose **Unforce Stop (%I0.0)**. Now `S1` starts the motor again. All forces also end when you stop the simulation.
 
 <figure markdown="span">
   ![%I0.0 forced to 0: the F marker at the contact Stop, Forcing active in the status bar](../assets/media/light/plc-forcing.png){ width="800" }
@@ -123,12 +123,12 @@ Right-click the contact again and choose **Unforce A1.%I0.0**. Now `S1` starts t
 
 ## 8. Switch to STOP and back
 
-On the sheet **PLC A1**, click **Simulation → PLC → PLC STOP**. All outputs go to 0, and the motor stops. Click **PLC RUN**: the CPU makes a **cold restart**. The self-holding was lost in STOP, so the motor stays off until you press `S1` again.
+On the sheet **PLC A1**, click the switch **Simulation → PLC → PLC RUN/STOP**. The CPU goes to STOP: all outputs go to 0, and the motor stops. Click the switch again: the CPU goes to RUN and makes a **cold restart**. The self-holding was lost in STOP, so the motor stays off until you press `S1` again.
 
 You can also click the CPU on the sheet **Main** to switch between RUN and STOP.
 
 <figure markdown="span">
-  ![The Simulation tab on a program sheet with the group PLC: PLC RUN and PLC STOP](../assets/media/light/plc-ribbon-simulation.png){ width="600" }
+  ![The Simulation tab on a program sheet with the group PLC: the switch PLC RUN/STOP and Unforce All](../assets/media/light/plc-ribbon-simulation.png){ width="600" }
 </figure>
 
 ## 9. Change the star time
@@ -161,7 +161,7 @@ writes the 12 rows as a CSV file. With `--test :/examples/plc-stardelta.test.js`
 | Symptom | What it means | What to do |
 |---|---|---|
 | Nothing happens when you press `S1` | `Q0` is off, so `Q0_On` is 0; or an input is still forced. | Switch `Q0` on. Look for **Forcing active** in the status bar and unforce. |
-| The CPU stays in STOP | Its supply L+ to M is below 19.2 V, or it was switched to STOP. | Read the Messages panel; click **PLC RUN**. |
+| The CPU stays in STOP | Its supply L+ to M is below 19.2 V, or it was switched to STOP. | Read the warning in the Messages panel; click **PLC RUN/STOP** to switch it to RUN. |
 | The simulation does not start; the Messages panel names a network | The network is not made of series and parallel connections, or an operand is unknown. | Fix the network or the operand that the message names. |
 | You can't change the program | The licence has no **PLC** feature, or the simulation runs. | Stop the simulation; see [Licence](../features/plc.md#licence). |
 | The Scope lanes are gone after reopening | Version 0.18 kept PLC lanes for the current session only. | Add them again and save; since 0.19 they are saved. |

@@ -1,6 +1,6 @@
 ---
 title: "Subparts (aux contacts of protection devices)"
-description: "Aux contacts of overload relays, motor protection switches, RCDs and breakers: placing, linking and older projects."
+description: "Aux contacts of overload relays, motor protection switches, RCDs and breakers: placing, binding and older projects."
 ---
 
 # Subparts (aux contacts of protection devices)
@@ -35,7 +35,7 @@ Since version 0.8.0 the protection devices have their auxiliary contacts as **su
 
 - **Placement chain:** after a click places the device, the first offered subpart hangs at the mouse. Click places it (one undo step), **Esc** skips it, a **right click** ends the chain, **R** turns it. Afterwards the device is at the mouse again.
 - **Properties → Subparts:** one row per subpart with its place (*on 1.3* or *not placed*), **Place** (greyed while placed) and **Go to**.
-- **By hand:** an aux contact from the library linked to the device (bind tool, **Link Contacts...**) takes the first free subpart of its kind and its terminal numbers.
+- **By hand:** an aux contact from the library bound to the device (**Bind**, key ++b++, or **Bind Contacts...**) takes the first free subpart of its kind and its terminal numbers.
 - **Delete** a subpart like any part; its place is free again.
 - **Paste:** a pasted aux contact keeps its place only when it is free; otherwise it takes the next free place of its kind.
 

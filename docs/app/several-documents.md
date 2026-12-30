@@ -148,4 +148,4 @@ The assistant can also hand a task to another tab, for example a new part, a sce
 - [Navigation](navigation.md): zoom, pan and the sheet tabs in the circuit editor.
 - [Creating custom components](custom-parts.md): drawing and changing parts in the symbol editor.
 - [Custom page frames](page-frames.md): frames, zones and the title block.
-- [Working with the AI assistant](ai-assistant.md): providers, read-only and edit mode, accepting changes.
+- [Working with the AI assistant](ai-assistant.md): guided setup, providers, Read only or May edit, accepting changes.

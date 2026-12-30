@@ -14,13 +14,13 @@ Describe the circuit you want, and the assistant places the parts, wires them, r
 ## Highlights
 
 - **Ask about your project**: the assistant reads the netlist and the check messages and explains. When it names a part, it can open the sheet and make the part pulse.
-- **Let it build**: in Edit Mode it places, connects and changes parts, adds sheets and can control your simulation.
+- **Let it build**: with **May edit** (the mode switch in the chat header) it places, connects and changes parts, adds sheets and can control your simulation.
 - **You stay in control**: all its changes form one AI edit. Added parts are outlined in green, changed ones in blue, removed ones dashed. **Accept** keeps them as one undo step, **Reject** puts the project back exactly as before.
 - **It asks first**: before it deletes something that was already there, starts a new project or starts or stops your simulation.
 - **Private simulation**: it tests on a copy of your project. Your own simulation and undo history are not touched.
 - **Restore points**: before each AI edit, Circuit Simulator saves a restore point of your project.
 - **Your choice of provider**: Ollama (local models on your computer), a Claude subscription (Claude Code login), or an OpenAI-compatible server.
-- **Privacy**: off by default. With Ollama or a server on `localhost`, nothing leaves your computer. API keys and files are never sent.
+- **Privacy**: off by default. With Ollama or a server on `localhost`, nothing leaves your computer. API keys are never sent; of your files it reads only the project files in the project's folder.
 
 <div class="feature-row" markdown>
 <div class="feature-text" markdown>
@@ -49,3 +49,5 @@ Have it draft a motor self-holding circuit from one sentence, find out why a cir
 ## How to get it
 
 The AI assistant needs a licence file with the **AI** feature. **It costs nothing at the moment** (price *No charge*). In the app, open **Help › License...**, click **Request a License...**, then activate the licence there. See [Features](index.md#how-to-get-a-licence) for the steps.
+
+**Tools › AI Assistant...** sets the assistant up in one guided pass: the licence, the provider with **Test Connection**, the mode, then the chat opens.

@@ -23,7 +23,7 @@ Setzen Sie Gatter, Zeitglieder und Zähler auf das Blatt und sehen Sie im Betrie
 
 ## Was Sie damit bauen
 
-Ampeln, Zähler, Gatterübungen und Zeitabläufe wie in einer SPS, und Logik, die auf demselben Blatt eine echte Schützschaltung steuert.
+Ampeln, Zähler, Gatterübungen und Zeitabläufe wie in einer SPS, und Logik, die über Schnittstellenpaare eine echte Schützschaltung steuert.
 
 ### Für wen
 

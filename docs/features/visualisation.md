@@ -17,11 +17,13 @@ An **assembly** is a small moving picture of a machine part: shapes, inputs and 
 
 ## Scenes and scene parts
 
-A **scene** shows the machine that your circuit controls. Create one with **File → New in This Project → Visualisation → Scene in This Project**; it is listed under **Scenes** in the Project panel. Double-click it there to open its tab.
+A **scene** shows the machine that your circuit controls. Create one with **File → New in This Project → Visualisation → Scene in This Project**; it is listed under **Scenes** in the Project panel. Double-click it there to open its tab. When you open a project with a scene, its first scene opens in a split beside the sheet.
 
-An assembly placed on a scene is a **scene part**, for example `Barrier1` from the assembly `Barrier`. Place it with **Insert → Scene Part**, or drag it from the **Assembly Library** onto the scene. In **Properties** you set its input defaults.
+An assembly placed on a scene is a **scene part**, for example `Barrier1` from the assembly `Barrier`. Place it with **Insert → Scene Part**, or drag it from the **Assembly Library** onto the scene. **Insert → Scene Part → From File...**, or dropping a `.csasm` file onto the scene, copies the assembly of that file into the project and places it. In **Properties** you set its input defaults. Double-click a scene part (or choose **Open Assembly**) to open its assembly.
 
-Since 0.21 you can copy scene parts: **Copy** (++ctrl+c++), **Cut** (++ctrl+x++), **Paste** (++ctrl+v++) and **Duplicate** (++ctrl+d++) are in the group **Home → Clipboard** and in the right-click menu. You can paste into the same scene, into another scene or into a scene of another project. The drawing order (**Bring to front**, **Send to back** and so on) is on the tab **Arrange**.
+Since 0.21 you can copy scene parts: **Copy** (++ctrl+c++), **Cut** (++ctrl+x++), **Paste** (++ctrl+v++) and **Duplicate** (++ctrl+d++) are in the group **Home → Clipboard** and in the right-click menu. You can paste into the same scene, into another scene or into a scene of another project. The drawing order (**Bring to front**, **Send to back** and so on) and **Group** are on the tab **Arrange**.
+
+A scene also has shapes of its own, for example a road or a floor: **Insert → Shapes** (Rectangle, Ellipse, Line, Polygon, Pie) and **Insert → Text and Image**.
 
 A `.csscene` file holds one scene and the assemblies it uses. To use it in your project, choose **File → Add Scene File to Project...**, right-click the Project panel and choose **Add Scene File...**, or drag the file onto the Project panel. The scene and its assemblies are copied into the project; the file stays as it is. **Undo** removes the copy again.
 
@@ -36,7 +38,7 @@ Scene signals are written `scene:<Scene>/<part>.<port>`, for example `scene:Gate
 
 The units of both ends must be of the same kind, and values are converted (50 % becomes 0.5). A scene output acts on the circuit **one step later**, so a loop such as motor → door → end switch → motor works without an endless loop.
 
-You make links in the **Signal interface** panel (drag a signal onto a port), with a right-click (**Link to Scene Port...**, **Link to Signal...**), or with the AI assistant. While simulating, the panel shows the live values.
+You make links in the **Signal interface** panel (drag a signal onto a port), with **Insert → Links → Link to Signal...** on the scene tab, with a right-click (**Link to Scene Port...**, **Link to Signal...**), or with the AI assistant. **Link to Signal...** lists the signals whose unit fits first. The Signal interface panel shows in the scene editor by default and lists all signal links of the project, each with a **×** to remove it. While simulating, the panel shows the live values.
 
 <figure markdown="span">
   ![The Signal interface panel while simulating: the signals of K1 and the ports of Barrier1 with their links and live values](../assets/media/light/scene-signal-interface.png){ width="800" }
@@ -44,7 +46,7 @@ You make links in the **Signal interface** panel (drag a signal onto a port), wi
 
 ## Link lines and edge ports
 
-While simulating, hold **Ctrl** and click a part on a sheet or a scene part. Lines show its signal links, coloured by value: green is on, grey is off, blue is a number that is not 0. **Esc** hides them. **View → Show Links** does the same for the selected part.
+While simulating, hold **Ctrl** and click a part on a sheet or a scene part. Lines show its signal links, coloured by value: green is on, grey is off, blue is a number that is not 0. **Esc** hides them. **View → Show Links** does the same for the selected part, also while editing (then the lines are grey).
 
 <figure markdown="span">
   ![Show Links for Barrier1: lines from K1 and R1 to the barrier and from the barrier to B1](../assets/media/light/scene-link-lines.png){ width="800" }
@@ -72,7 +74,7 @@ Hold the mouse over a part while simulating to see its links and the values of i
 
 ## Licence
 
-Opening, viewing, simulating and Presentation are free. Editing assemblies and scenes, placing scene parts and making signal links need a licence with the **Visualisation** feature. Without it, scenes open view only, and their links still run.
+Opening, viewing, simulating and Presentation are free. Editing assemblies and scenes, placing scene parts and making signal links need a licence with the **Visualisation** feature. Without it, the entries under **File → New → Visualisation** are greyed and their tooltip names the licence; scenes and assemblies open view only, with a bar that says what you can still do and a **License...** button, and their links still run.
 
 ## Related pages
 

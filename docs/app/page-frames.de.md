@@ -58,7 +58,7 @@ Wählen Sie **Datei → Druckvorschau...**, um die Seiten so zu sehen, wie sie g
 
 ## Den Rahmen später ändern
 
-- Öffnen Sie ihn wieder über **Werkzeuge → Einstellungen**, Seite **Rahmen**: Wählen Sie ihn aus und klicken Sie auf **Bearbeiten...**. Wenn Sie ihn **speichern**, fragt CircuitSim, ob die Blätter des offenen Projekts den geänderten Rahmen bekommen sollen.
+- Öffnen Sie ihn wieder über **Extras → Einstellungen**, Seite **Rahmen**: Wählen Sie ihn aus und klicken Sie auf **Bearbeiten...**. Wenn Sie ihn **speichern**, fragt CircuitSim, ob die Blätter des offenen Projekts den geänderten Rahmen bekommen sollen.
 - Ein einzelnes Blatt kann einen anderen Rahmen bekommen: Klicken Sie auf eine leere Stelle des Blatts und wählen Sie einen im Feld **Rahmen** in den Eigenschaften. Die Liste zeigt die mitgelieferten Rahmen, Ihre Rahmen und die Rahmen Ihrer offenen Bibliotheken.
 - Um einen Rahmen weiterzugeben, schreibt **Speichern unter** ihn als Rahmendatei (`.csframe`), und **In Bibliothek speichern...** im Reiter **Bibliothek** legt ihn in eine Bibliothek.
 - Ein mitgelieferter Rahmen öffnet sich schreibgeschützt. **In Meine Rahmen** macht eine eigene Kopie, die Sie ändern können.

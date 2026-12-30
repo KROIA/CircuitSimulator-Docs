@@ -14,7 +14,7 @@ Circuit Simulator was built for electrical control circuits, the kind you find i
 ## What the electrical domain covers
 
 - **AC and DC supplies**: single and three phase (L1, L2, L3, N, PE), and DC (DC+ and M).
-- **Control devices**: push buttons, switches, selector and key switches, sensors, contactors and relays with linked contacts, timers.
+- **Control devices**: push buttons, switches, selector and key switches, sensors, contactors and relays with bound contacts, timers.
 - **Loads**: lamps in several colours, motors (one phase, three phase and DC) with speed, resistors, coils and capacitors.
 - **Protection**: fuses, circuit breakers, RCDs, overload relays and motor protection switches, with their aux contacts as [subparts](subparts.md).
 - **Measurement**: voltmeter, ammeter, P/Q/S power, phasors, the scope and the timing diagram.

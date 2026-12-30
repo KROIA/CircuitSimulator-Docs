@@ -97,7 +97,7 @@ Speichern Sie das Projekt: Seit Version 0.19 werden SPS-Spuren, auch die der Sch
 
 Schalten Sie `S2` ein: Ist der GRAFCET in Schritt 0, geht er zu Schritt 7, und das gelbe Licht der Autoampel blinkt. Eine Anforderung mit `S1` wird jetzt nicht beachtet, weil `Request AND NOT Night` falsch ist. Schalten Sie `S2` aus: Innerhalb von 0,5 s geht der GRAFCET zurück zu Schritt 0, weil die Transition `NOT Night` nach Schritt 8 schaltet.
 
-Statt des Schalters können Sie auch den Eingang forcen. Klicken Sie auf dem Blatt **PLC A1** mit der rechten Maustaste auf die Transition `Request AND NOT Night` nach Schritt 0 und wählen Sie **A1.%I0.1 auf 1 forcen** (`%I0.1` ist `Night`). Die Statusleiste zeigt **Forcen aktiv**, und der GRAFCET geht in den Nachtbetrieb, egal was `S2` sagt. Klicken Sie wieder mit der rechten Maustaste auf die Transition und wählen Sie **Forcen von A1.%I0.1 aufheben**, um das Forcen zu beenden. Alle Forcen enden, wenn Sie die Simulation anhalten.
+Statt des Schalters können Sie auch den Eingang forcen. Klicken Sie auf dem Blatt **PLC A1** mit der rechten Maustaste auf die Transition `Request AND NOT Night` nach Schritt 0 und wählen Sie **Night (%I0.1) auf 1 forcen**. Die Statusleiste zeigt **Forcen aktiv**, und der GRAFCET geht in den Nachtbetrieb, egal was `S2` sagt. Klicken Sie wieder mit der rechten Maustaste auf die Transition und wählen Sie **Forcen von Night (%I0.1) aufheben**, um das Forcen zu beenden. Alle Forcen enden, wenn Sie die Simulation anhalten.
 
 <figure markdown="span">
   ![Das Kontextmenü der Transition Request AND NOT Night während der Simulation: auf 1 forcen, auf 0 forcen und zum Oszilloskop hinzufügen für A1.%I0.0 (Request) und für A1.%I0.1 (Night)](../assets/media/light/grafcet-transition-menu.png){ width="500" }
@@ -109,7 +109,7 @@ Schritte selbst können nicht geforct werden: Sie forcen die Eingänge, und der 
 
 ## 8. Auf STOP und zurück schalten
 
-Klicken Sie auf dem Blatt **PLC A1** auf **Simulation → SPS → SPS STOP**. Alle Ausgänge gehen auf 0, und alle Leuchten erlöschen. Klicken Sie auf **SPS RUN**: Die CPU macht einen **Kaltstart**, und nur der Anfangsschritt 0 ist aktiv.
+Klicken Sie auf dem Blatt **PLC A1** auf den Schalter **Simulation → SPS → SPS RUN/STOP**. Die CPU geht in STOP: Alle Ausgänge gehen auf 0, und alle Leuchten erlöschen. Klicken Sie erneut auf den Schalter: Die CPU macht einen **Kaltstart**, und nur der Anfangsschritt 0 ist aktiv.
 
 ## 9. Die Grünzeit ändern
 
@@ -117,7 +117,7 @@ Dieser Schritt braucht die Funktion **SPS**.
 
 1. Halten Sie die Simulation an.
 2. Wählen Sie auf dem Blatt **PLC A1** die Transition unter Schritt 4 aus (Weiterschaltbedingung `5s/X4`).
-3. Setzen Sie unter **Eigenschaften** die **Weiterschaltbedingung** auf `8s/X4`. Wenn Sie das Feld verlassen, prüft es Ihren Text: Einen Text, den die CPU nicht lesen kann, markiert es rot und speichert ihn nicht.
+3. Setzen Sie unter **Eigenschaften** die **Weiterschaltbedingung** auf `8s/X4`. Wenn Sie das Feld verlassen, prüft es Ihren Text: Einen Text, den die CPU nicht lesen kann, markiert es rot und speichert ihn nicht. Sie können die Transition auch doppelklicken und die Weiterschaltbedingung direkt eintippen.
 4. Starten Sie die Simulation und drücken Sie `S1`: Die Fußgänger haben jetzt 8 s Grün.
 
 Drücken Sie ++"Strg"+z++, um die Änderung rückgängig zu machen.
@@ -140,7 +140,7 @@ Der erste Aufruf prüft 46 Erwartungen, der zweite gibt 21 Punkte. In einem Test
 | Anzeichen | Bedeutung | Was Sie tun |
 |---|---|---|
 | Nichts geschieht, wenn Sie `S1` drücken | Der Nachtbetrieb ist an (`S2`, oder `Night` ist geforct), oder der GRAFCET ist nicht in Schritt 0. | Schalten Sie `S2` aus; achten Sie auf **Forcen aktiv** in der Statusleiste und heben Sie das Forcen auf. |
-| Alle Leuchten sind dunkel | Die CPU ist in STOP. | Klicken Sie auf **SPS RUN**. |
+| Alle Leuchten sind dunkel | Die CPU ist in STOP. | Schalten Sie sie mit **SPS RUN/STOP** auf RUN. |
 | Die Simulation startet nicht; **Meldungen** nennt ein GRAFCET-Element | Eine Prüfung ist fehlgeschlagen, zum Beispiel ein Sprung zu einem Schritt, den es nicht gibt. | Korrigieren Sie das Element, das die Meldung nennt; siehe [GRAFCET](grafcet.md#prufungen). |
 | Sie können eine Weiterschaltbedingung nicht ändern | Die Lizenz hat keine Funktion **SPS**, oder die Simulation läuft. | Halten Sie die Simulation an; siehe [Lizenz](../features/plc.md#lizenz). |
 | Version 0.18 öffnet das Projekt nicht | Das Projekt ist im Dateiformat 8 gespeichert. | Verwenden Sie 0.19 oder neuer. |

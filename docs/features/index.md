@@ -5,7 +5,7 @@ description: "The feature packages of Circuit Simulator: what is free, what need
 
 # Features
 
-Circuit Simulator is built from feature packages. Electrical circuits and digital logic are free for everyone. The AI assistant is a licensed feature, and for now its licence costs nothing. More domains follow in later versions.
+Circuit Simulator is built from feature packages. Electrical circuits and digital logic are free for everyone. The AI assistant is a licensed feature, and Visualisation and PLC need a licence to edit; for now these licences cost nothing. More domains follow in later versions.
 
 | Feature | Status | Price |
 |---|---|---|
@@ -37,6 +37,12 @@ Circuit Simulator is built from feature packages. Electrical circuits and digita
     ---
 
     Ask about your project or let the assistant build a circuit. You decide what stays.
+
+-   :material-movie-open-outline:{ .lg .middle } **[Visualisation](visualisation.md)**
+
+    ---
+
+    Assemblies and scenes: draw the machine and let the circuit move it.
 
 -   :material-memory:{ .lg .middle } **[PLC](plc.md)**
 

@@ -90,9 +90,9 @@ Die **Weiterschaltbedingung** einer Transition ist eine Bedingung, geschrieben w
 | `Level > 80.0` | der Vergleich wahr ist |
 | `1` | immer |
 
-Das Feld prüft Ihren Text, wenn Sie es verlassen. Einen Text, den die CPU nicht lesen kann, markiert es rot, mit dem Grund als Tooltip, und speichert ihn nicht. Während Sie tippen, schlägt das Feld die Symbole, die freien Kanaladressen und die Schritte der CPU vor.
+Das Feld prüft Ihren Text, wenn Sie es verlassen. Einen Text, den die CPU nicht lesen kann, markiert es rot, mit dem Grund als Tooltip, und speichert ihn nicht. Eine Adresse ohne `%` (`E0.1 AND NOT A0.0`) wird mit `%` gespeichert (`%I0.1 AND NOT %Q0.0`), und die Eigenschaften sagen es. Ein Name, der noch nicht in der Symboltabelle steht, zum Beispiel in `Train AND Foo`, wird gespeichert: **Eigenschaften** zeigt *Foo steht nicht in der Symboltabelle; bis dahin weist Ausführen das Programm zurück.* mit der Schaltfläche **Foo zur Symboltabelle hinzufügen**. Während Sie tippen, schlägt das Feld die Symbole, die freien Kanaladressen und die Schritte der CPU vor.
 
-Eine Transition ohne Weiterschaltbedingung schaltet nie, und **Meldungen** warnt davor. Schreiben Sie `1` für eine Transition, die immer schaltet.
+Eine Transition ohne Weiterschaltbedingung schaltet nie: Das Blatt zeigt `???` dort, wo ihre Weiterschaltbedingung steht, und **Meldungen** warnt davor. Schreiben Sie `1` für eine Transition, die immer schaltet.
 
 ## Aktionen
 
@@ -154,7 +154,7 @@ Solange die CPU in RUN ist, zeigt das Programmblatt, was der GRAFCET tut. In STO
 - Eine **Transition** ist gelb, solange sie freigegeben ist und auf ihre Weiterschaltbedingung wartet. Grün (freigegeben und Bedingung wahr) erscheint nur in einem instabilen GRAFCET, weil eine normale Transition sofort schaltet.
 - Eine **wirkende Aktion** hat einen hellgrünen Hintergrund: eine Aktion N, solange ihr Schritt aktiv ist und ihre Bedingung gilt, eine Aktion D, sobald ihre Zeit um ist, eine Aktion L, bis ihre Zeit um ist. Eine speichernde Aktion (S, R, P1, P0) wird angezeigt, solange ihr Schritt aktiv ist.
 
-Klicken Sie mit der rechten Maustaste auf einen Schritt und wählen Sie **A1.X3 zum Oszilloskop hinzufügen** oder **A1.X3.T zum Oszilloskop hinzufügen**. Eine Spur eines Schritts zeigt den ganzen Lauf, weil die Schrittbits ab dem Start der Simulation aufgezeichnet werden; eine Schrittzeit wird ab dem Moment aufgezeichnet, in dem Sie sie hinzufügen. Seit 0.19 werden SPS-Spuren mit dem Projekt gespeichert. Schritte können nicht geforct werden; forcen Sie stattdessen die Eingänge (siehe [Forcen](../features/plc.md#forcen)).
+Klicken Sie mit der rechten Maustaste auf einen Schritt und wählen Sie **A1.X3 zum Oszilloskop hinzufügen** oder **A1.X3.T zum Oszilloskop hinzufügen**. Das geht auch bei gestoppter Simulation; die Spur füllt sich ab dem nächsten Start. Eine Spur eines Schritts zeigt den ganzen Lauf, weil die Schrittbits ab dem Start der Simulation aufgezeichnet werden; eine Schrittzeit wird ab dem Moment aufgezeichnet, in dem Sie sie hinzufügen. Seit 0.19 werden SPS-Spuren mit dem Projekt gespeichert. Schritte können nicht geforct werden; forcen Sie stattdessen die Eingänge (siehe [Forcen](../features/plc.md#forcen)).
 
 <figure markdown="span">
   ![Das Kontextmenü eines aktiven Schritts während der Simulation, mit A1.X4 zum Oszilloskop hinzufügen und A1.X4.T zum Oszilloskop hinzufügen](../assets/media/light/grafcet-step-menu.png){ width="500" }
@@ -162,10 +162,10 @@ Klicken Sie mit der rechten Maustaste auf einen Schritt und wählen Sie **A1.X3 
 
 Auch Aktionen und Transitionen haben ein Menü:
 
-- Eine **Aktion** bietet ihren Operanden an wie eine Spule: **A1.%Q0.1 auf 1 forcen**, **A1.%Q0.1 auf 0 forcen**, **Forcen von A1.%Q0.1 aufheben** (solange er geforct ist) und **A1.%Q0.1 zum Oszilloskop hinzufügen**. Bei P1 und P0 ist der Operand das Ziel der Zuweisung. Ein Merker (`%M`) kann nicht geforct werden; er hat nur den Eintrag für das Oszilloskop.
+- Eine **Aktion** bietet ihren Operanden an wie eine Spule: **%Q0.1 auf 1 forcen**, **%Q0.1 auf 0 forcen**, **Forcen von %Q0.1 aufheben** (solange er geforct ist) und **A1.%Q0.1 zum Oszilloskop hinzufügen**. Mit einem Symbol nennen Forcen und Forcen aufheben das Symbol mit seiner Adresse, zum Beispiel **Motor (%Q0.0) auf 1 forcen**. Bei P1 und P0 ist der Operand das Ziel der Zuweisung. Ein Merker (`%M`) kann nicht geforct werden; er hat nur den Eintrag für das Oszilloskop.
 - Eine **Transition** bietet dieselben Einträge für jeden Operanden ihrer Weiterschaltbedingung, der Reihe nach. Ein Schritt darin (`X3`) hat nur den Eintrag für das Oszilloskop, eine Schrittzeit (`3s/X1`) keinen.
 
-Die Menüs nennen jeden Operanden in der Schreibweise der CPU (BMK und Adresse), auch wenn der GRAFCET ein Symbol verwendet.
+Die Einträge für das Oszilloskop nennen jeden Operanden in der Schreibweise der CPU (BMK und Adresse), auch wenn die Ablaufkette ein Symbol verwendet.
 
 <figure markdown="span">
   ![Das Kontextmenü der Transition Request AND NOT Night während der Simulation: auf 1 forcen, auf 0 forcen und zum Oszilloskop hinzufügen für A1.%I0.0 und für A1.%I0.1](../assets/media/light/grafcet-transition-menu.png){ width="500" }
@@ -180,7 +180,7 @@ Beim Start der Simulation prüft die CPU ihre GRAFCETs. Diese Fehler verhindern 
 | *diese GRAFCET-Elemente sind auf eine Weise verbunden, die ein GRAFCET nicht haben kann* | zwei Schritte oder zwei Transitionen an einer Leitung, ein fehlender Parallelbalken, oder eine Transition oder ein Sprung ohne Verbindung |
 | *der Schritt ... ist mehrfach vorhanden* | zwei Schritte der CPU haben dieselbe Nummer |
 | *die Schrittnummer ... ist ungültig* | die Nummer ist keine ganze Zahl von 0 bis 9999 |
-| *der Sprung führt zu ..., aber kein Schritt dieser Steuerung hat diese Nummer* | der **Zielschritt** eines Sprungs existiert nicht |
+| *der Sprung führt zu ..., aber kein Schritt dieser CPU hat diese Nummer* | der **Zielschritt** eines Sprungs existiert nicht |
 | *die Aktion ... kann ... nicht ansteuern* | eine Aktion N, S, R, D oder L auf einem Eingang, einem Wort oder einem Schritt |
 | *GRAFCET-Elemente oder ein ST-Baustein teilen sich ein Netzwerk mit anderen Elementen* | der GRAFCET berührt Elemente in KOP oder FUP |
 | *... wird an mehr als einer Stelle geschrieben* (seit 0.21) | die Ablaufkette und eine Spule, ein ST-Baustein oder eine andere Ablaufkette schreiben denselben Operanden; die Aktionen N, D und L einer Ablaufkette gelten als eine Stelle |
@@ -189,7 +189,7 @@ Diese sind Warnungen; die Simulation startet trotzdem:
 
 | Meldung (kurz) | Bedeutung |
 |---|---|
-| *dieser GRAFCET hat keinen Anfangsschritt* | nach dem Start ist keiner seiner Schritte aktiv |
+| *Diese Ablaufkette hat keinen Anfangsschritt* | nach dem Start ist keiner ihrer Schritte aktiv; ersetzen Sie ihren ersten Schritt durch einen **Anfangsschritt** (Bauteilbrowser, Gruppe GRAFCET) oder beginnen Sie die Ablaufkette mit **Neue GRAFCET-Ablaufkette** |
 | *keine Transition führt zum Schritt ..., und er ist kein Anfangsschritt* | der Schritt wird nie aktiv |
 | *diese Transition hat keine Weiterschaltbedingung* | sie schaltet nie |
 | *das Symbol ... trägt den Namen eines Schritts* | der Name liest das Symbol, nicht den Schritt |

@@ -20,9 +20,12 @@ A newer Setup updates an installed Circuit Simulator in place. The uninstaller (
 
 When Circuit Simulator starts without a project, the **start page** fills the window:
 
+![The start page: Start, Recent, Exercises and Help on the left, the examples by topic on the right](../assets/media/light/start-page.png)
+
 - **New Electrical Project**, **New Logic Project** and **New PLC Project** start an empty project.
 - **Open...** and the list of recent files open your own projects.
 - The examples on the right are sorted by topic. **Latch (start here)** comes first: a small control circuit you can run right away.
+- **Open Exercise...** opens an exercise file from your teacher; **New Exercise** starts one for your students.
 - **Getting Started** shows the built-in guide *Your first circuit*. It works without the internet.
 
 Circuit Simulator asks nothing about a license at the start. A license is needed only for some features, such as the AI assistant or editing PLC programs (**Help** → **License...**).

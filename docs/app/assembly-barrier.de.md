@@ -25,7 +25,7 @@ Längen sind in mm, Winkel in Grad. Die y-Achse zeigt nach unten.
 3. **Einfügen → Rechteck**: Zeichnen Sie rechts vom Pfosten einen langen, schmalen Arm. Nennen Sie ihn `Arm`.
 4. **Einfügen → Ellipse**: Zeichnen Sie eine kleine Lampe auf den Pfosten. Nennen Sie sie `Lamp`.
 
-Geben Sie jeder Form, die sich bewegt, einen Namen. Der Signalfluss findet Formen über ihren Namen.
+Jede neue Form erhält einen Namen ihrer Art, etwa `Rechteck1`. Geben Sie jeder Form, die sich bewegt, einen sprechenden Namen: Der Signalfluss findet Formen über ihren Namen. Solange ein Werkzeug aktiv ist, sagt die Statusleiste, was der nächste Klick tut.
 
 Der **Formenbaum** links zeigt die Formen in Zeichenreihenfolge: die erste Zeile liegt ganz hinten. Klicken Sie eine Zeile an, um die Form auszuwählen, ziehen Sie Zeilen, um die Reihenfolge zu ändern, und doppelklicken Sie einen Namen, um ihn umzubenennen.
 
@@ -38,7 +38,7 @@ Der **Formenbaum** links zeigt die Formen in Zeichenreihenfolge: die erste Zeile
 Der Arm soll sich um sein linkes Ende drehen, nicht um seine Mitte. Eine Form dreht sich um ihren **Drehpunkt**.
 
 1. Klicken Sie **Auswählen** und wählen Sie `Arm`. Das **Gizmo** erscheint an seinem Drehpunkt.
-2. Halten Sie **Alt** und ziehen Sie das Quadrat in der Mitte des Gizmos an das linke Ende des Arms, auf den Pfosten. Nur der Drehpunkt bewegt sich; der Arm bleibt, wo er ist.
+2. Wählen Sie **Start → Drehpunkt** (oder halten Sie **Alt**) und ziehen Sie das Quadrat in der Mitte des Gizmos an das linke Ende des Arms, auf den Pfosten. Nur der Drehpunkt bewegt sich; der Arm bleibt, wo er ist.
 3. Testen Sie es: Drücken Sie **R** und bewegen Sie die Maus. Der Arm dreht sich um den Pfosten. Mit **Esc** brechen Sie ab.
 
 <figure markdown="span">
@@ -64,7 +64,7 @@ Lehnt Circuit Simulator eine Änderung ab (ein Name, den es schon gibt, eine unb
 1. **Einfügen → Text**: Zeichnen Sie den Text unter den Pfosten (der offene Arm steht darüber). Nennen Sie ihn `Label`.
 2. Tippen Sie in **Eigenschaften → Text** den Text `{angle} °`. Sie können `angle` auch unter **Wert anzeigen** wählen.
 
-Die Beschriftung zeigt nur die Zahl; schreiben Sie die Einheit deshalb in den Text.
+Die Beschriftung zeigt nur die Zahl; schreiben Sie die Einheit deshalb in den Text. Um einen Text später zu ändern, wählen Sie ihn aus und drücken **F2** oder doppelklicken ihn, dann tippen Sie direkt auf der Zeichenfläche.
 
 ## 5. Den Signalfluss bauen
 
@@ -73,16 +73,16 @@ Der Bereich **Signalfluss** unten zeigt links die Eingänge und rechts die Ausg�
 1. Klicken Sie **+ Eingang angle** und **+ Eingang open**, um ihre Bausteine hinzuzufügen.
 2. Setzen Sie einen Baustein **Bereich umrechnen**: Klicken Sie ihn in der Palette an, dann in den Signalfluss. Doppelklicken Sie jeden Parameter und setzen Sie **inMin** 0, **inMax** 90, **outMin** 0, **outMax** -90 und **unit** `deg`. Der Arm dreht nach oben, deshalb ist der Winkel negativ (y zeigt nach unten).
 3. Ziehen Sie eine Verbindung vom Ausgang von **angle** in den Eingang von **Bereich umrechnen**.
-4. Wählen Sie unter **Formeigenschaft ansteuern:** `Arm` und **Drehung**. Ziehen Sie eine Verbindung vom Ausgang von **Bereich umrechnen** auf den Bindungsanschluss rechts.
+4. Wählen Sie unter **Formeigenschaft oder Gelenk ansteuern:** `Arm` und **Drehung**. Ziehen Sie eine Verbindung vom Ausgang von **Bereich umrechnen** auf den Bindungsanschluss rechts.
 5. Setzen Sie zwei Bausteine **Konstante** mit den Werten `#e11d48` (rot) und `#10b981` (grün) und einen Baustein **Auswahl**.
 6. Verbinden Sie **open** mit **sel**, grün mit **a** und rot mit **b**.
-7. Wählen Sie unter **Formeigenschaft ansteuern:** `Lamp` und **Füllfarbe**. Ziehen Sie eine Verbindung vom Ausgang von **Auswahl** auf den Bindungsanschluss.
+7. Wählen Sie unter **Formeigenschaft oder Gelenk ansteuern:** `Lamp` und **Füllfarbe**. Ziehen Sie eine Verbindung vom Ausgang von **Auswahl** auf den Bindungsanschluss.
 
 <figure markdown="span">
   ![Der Signalfluss der Schranke: angle über Bereich umrechnen zur Drehung von Arm, open über Auswahl (zwei Konstanten-Farben an a und b) zur Füllfarbe von Lamp](../assets/media/light/assembly-flow.png){ width="800" }
 </figure>
 
-Circuit Simulator lehnt eine Verbindung ab, deren Einheiten nicht passen oder die eine Schleife bildet. Nach jeder Änderung läuft der Signalfluss einmal mit den Standardwerten der Eingänge und zeigt die Werte an den Anschlüssen. Jede Änderung ist ein Rückgängig-Schritt.
+Zeigen Sie in der Palette auf einen Block, um zu lesen, was er tut. Circuit Simulator lehnt eine Verbindung ab, deren Einheiten nicht passen oder die eine Schleife bildet. Nach jeder Änderung läuft der Signalfluss einmal mit den Standardwerten der Eingänge und zeigt die Werte an den Anschlüssen. Jede Änderung ist ein Rückgängig-Schritt.
 
 ## 6. Mit Simulieren testen
 
@@ -107,7 +107,7 @@ Die Baugruppe ist jetzt ein Bibliothekselement wie ein Bauteil: Sie hat eine Id,
 
 | Anzeichen | Bedeutung | Was tun |
 |---|---|---|
-| Der Arm dreht sich um seine Mitte | Der Drehpunkt liegt noch in der Mitte des Arms. | `Arm` auswählen und das Mittelquadrat mit Alt an das linke Ende ziehen. |
+| Der Arm dreht sich um seine Mitte | Der Drehpunkt liegt noch in der Mitte des Arms. | `Arm` auswählen, **Drehpunkt** wählen und das Mittelquadrat an das linke Ende ziehen. |
 | Der Arm dreht nach unten | **outMax** ist 90 statt -90. | **outMax** von **Bereich umrechnen** auf -90 setzen. |
 | Eine Verbindung wird abgelehnt | Die Einheiten passen nicht, oder die Verbindung bildet eine Schleife. | Die Statuszeile unter der Zeichenfläche lesen. |
 | Kein Gizmo, der Signalfluss zeigt einen Hinweis | Keine Lizenz mit der Funktion **Visualisierung**. | Ansehen und Simulieren gehen trotzdem. |

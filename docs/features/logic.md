@@ -23,7 +23,7 @@ Put gates, timers and counters on the sheet and watch every value change while i
 
 ## What you can build
 
-Traffic lights, counters, gate exercises and timer sequences as in a PLC, and logic that controls a real contactor circuit on the same sheet.
+Traffic lights, counters, gate exercises and timer sequences as in a PLC, and logic that controls a real contactor circuit through interface pairs.
 
 ### Who it is for
 

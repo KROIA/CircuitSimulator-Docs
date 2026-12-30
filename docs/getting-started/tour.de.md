@@ -13,10 +13,10 @@ In der Menüleiste stehen die Befehle, die nicht vom Editor abhängen:
 
 | Menü | Inhalt |
 |---|---|
-| **Datei** | **Neu** (Projekt, Bauteil, Bibliothek, ...), **Öffnen**, **Zuletzt geöffnet**, **Beispiel öffnen**, **Speichern**, **Drucken...**, **Exportieren...**, **Projekteigenschaften** |
+| **Datei** | **Neu** (Projekt, Bauteil, Bibliothek, ...), **Öffnen**, **Zuletzt geöffnet**, **Beispiel öffnen**, **Speichern**, **Druckvorschau...**, **Drucken...**, **Exportieren...**, **Berichte exportieren...**, **Projekteigenschaften** |
 | **Bearbeiten** | **Rückgängig**, **Wiederholen**, Ausschneiden, Kopieren, Einfügen, **Duplizieren**, Löschen, alles auswählen, **Suchen**, **Befehlspalette** |
 | **Ansicht** | Zoom (**Einpassen**), Seiten, Reiter teilen, das **Farbschema**, alle Bereiche zum Ein- und Ausblenden und **Anordnung dieses Editors zurücksetzen** |
-| **Extras** | **Einstellungen**, **Bibliotheken** und die Werkzeuge des Editors |
+| **Extras** | **Einstellungen**, **Bibliotheken**, **Übung**, **SPS**, **KI-Assistent...** und die Werkzeuge des Editors |
 | **Hilfe** | **Hilfe** (++f1++), **Erste Schritte**, **Tastenkürzel**, Fehlerberichte und Feedback, **Lizenz...**, **Über** |
 
 <figure markdown="span">
@@ -29,10 +29,10 @@ Das Menüband unter der Menüleiste zeigt die Werkzeuge des Editors, in dem Sie 
 
 | Reiter | Wofür |
 |---|---|
-| **Start** | Zwischenablage, Rückgängig, die Werkzeuge **Auswählen** (++v++), **Leitung** (++w++) und **Zuordnen** (++b++), **Drehen** (++r++), **Spiegeln**, **Suchen** |
-| **Einfügen** | Bauteile nach Gruppen, **Bauteile suchen** (++"/"++), Blöcke, Blätter, Netznamen und Zeichenformen |
-| **Simulation** | **Simulation starten** (++"Leertaste"++), Pause, Einzelschritt, Geschwindigkeit, Oszilloskop, Messen, **Schaltung prüfen** |
-| **Werkzeuge** | Bibliotheken, Vorlagen, Busse, Automatisierung und der KI-Assistent |
+| **Start** | Zwischenablage, Rückgängig, die Werkzeuge **Auswählen** (++v++), **Leitung** (++w++) und **Zuordnen** (++b++), **Drehen** (++r++), **Spiegeln**, **Suchen** und **Anzeige**: **Stromfluss**, **Legende** und die **Vorherige** / **Nächste** Seite |
+| **Einfügen** | die zuletzt verwendeten Bauteile, **Bauteil suchen** (++"/"++), Blöcke, Blätter, Netznamen und Zeichenformen |
+| **Simulation** | **Simulation starten** (++"Leertaste"++), Pause, Einzelschritt, Geschwindigkeit, Oszilloskop, **Messen** (++p++), **Prüfen** → **Schaltung** |
+| **Werkzeuge** | Bibliotheken, Vorlagen, Busse, Automatisierung, **Ausgabe** (Druckvorschau, Drucken, Export, Berichte) und der KI-Assistent |
 | **Übung** | Übungen für Lernende erstellen (siehe [Übungen](../app/exercises.md)) |
 | **Block** | nur in einem Block: seine Darstellung, Parameter und Sperre |
 
@@ -40,7 +40,7 @@ Das Menüband unter der Menüleiste zeigt die Werkzeuge des Editors, in dem Sie 
 
 ## Das Blatt und seine Reiter
 
-In der Mitte stehen die offenen Dokumente als Reiter: die Blätter eines Projekts und Dateien mit Bauteilen, Rahmen oder Bibliotheken. Ein Blatt-Reiter zeigt die Zeichnung auf ihrem Papier. Das Mausrad zoomt, Ziehen auf einer leeren Stelle verschiebt die Ansicht, und ++f++ passt das Blatt in die Ansicht ein.
+In der Mitte stehen die offenen Dokumente als Reiter: die Blätter eines Projekts und Dateien mit Bauteilen, Rahmen oder Bibliotheken. Ein Blatt-Reiter zeigt die Zeichnung auf ihrem Papier. Das Mausrad zoomt, Ziehen mit der mittleren Maustaste verschiebt die Ansicht, und ++f++ passt das Blatt in die Ansicht ein. Linkes Ziehen auf einer leeren Stelle zieht einen Auswahlrahmen auf; wer damit lieber verschiebt, schaltet **Extras** → **Einstellungen** → **Allgemein** → **Bearbeiten** → *Linkes Ziehen auf freier Fläche verschiebt die Ansicht* ein.
 
 Ein leeres Blatt zeigt in der Mitte, wie Sie beginnen. Jedes Blatt ist in einem von zwei Modi:
 

@@ -21,11 +21,11 @@ Ein **Schütz** ist ein Schalter, den eine Spule betätigt: Fliesst Strom durch 
 1. Klicken Sie auf der Startseite auf **Neues Elektrik-Projekt** oder wählen Sie **Datei** → **Neu** → **Projekt**.
 2. Ein leeres Elektrik-Blatt öffnet sich. In der Mitte des Blatts steht, wie Sie beginnen.
 
-Auf dem Blatt zoomt das Mausrad, Ziehen auf einer leeren Stelle verschiebt die Ansicht, und ++f++ passt das Blatt in die Ansicht ein.
+Auf dem Blatt zoomt das Mausrad, Ziehen mit der mittleren Maustaste verschiebt die Ansicht, und ++f++ passt das Blatt in die Ansicht ein. Linkes Ziehen auf einer leeren Stelle zieht einen Auswahlrahmen auf.
 
 ## 2. Bauteile platzieren
 
-Der **Bauteilbrowser** links zeigt die Bauteile nach Gruppen. Klicken Sie auf ein Bauteil und dann auf das Blatt, oder ziehen Sie das Bauteil auf das Blatt. Mit ++"/"++ suchen Sie ein Bauteil nach Namen, ++r++ dreht es beim Platzieren, ++"Esc"++ beendet das Platzieren.
+Der **Bauteilbrowser** links zeigt die Bauteile nach Gruppen. Klicken Sie auf ein Bauteil und dann auf das Blatt, oder ziehen Sie das Bauteil auf das Blatt. Mit ++"/"++ (**Bauteil suchen**) springen Sie in sein Suchfeld; auch Alltagswörter wie *Lampe*, *Stopp* oder *24V* finden die Bauteile. ++r++ dreht das Bauteil beim Platzieren, ++"Esc"++ beendet das Platzieren.
 
 Platzieren Sie diese Bauteile; auf die genaue Stelle kommt es nicht an.
 
@@ -88,11 +88,12 @@ Drücken Sie ++w++ (**Leitung**). Ein Klick auf einen Anschluss beginnt eine Lei
 
 ## Wenn etwas nicht klappt
 
-**Simulation** → **Schaltung prüfen** zeigt, was nicht stimmt. Der Bereich **Meldungen** listet jeden Befund; ein Doppelklick darauf zeigt die Stelle.
+Im Menüband zeigt **Simulation** → **Prüfen** → **Schaltung** (*Schaltung prüfen*), was nicht stimmt. Der Bereich **Meldungen** listet jeden Befund; ein Doppelklick darauf zeigt die Stelle.
 
 | Was Sie sehen | Bedeutung | Abhilfe |
 |---|---|---|
-| Eine Meldung endet mit *das Bauteil ist aber mit keinem verknüpft* | Ein Hilfskontakt ist nicht zugeordnet. | Schritt 3 für diesen Kontakt wiederholen. |
+| Eine Meldung sagt *Dieser Kontakt ist keiner Spule und keinem Taster zugeordnet* | Ein Hilfskontakt ist nicht zugeordnet. | Schritt 3 für diesen Kontakt wiederholen. |
+| Eine Warnung sagt *Keine Einspeisung* | Die Schaltung hat keine Einspeisung, oder `G1` fehlt. | Die **Gleichspannungsquelle** aus **Quellen** platzieren und verdrahten (Leitungen 1 und 4). |
 | Beim Klick auf `S2` passiert nichts | **L+** oder **M** von `G1` ist nicht verdrahtet, oder eine Leitung endet nicht auf einem Anschluss. | Leitungen 1 und 4 prüfen. |
 | `Q1` fällt ab, wenn Sie `S2` loslassen | Der Selbsthaltekontakt liegt nicht parallel zu `S2` oder gehört zu einem anderen Betriebsmittel. | Leitungen 2 und 3 und **Zugeordnet zu** des Kontakts prüfen. |
 | `P1` bleibt dunkel, obwohl `Q1` angezogen ist | Der Leuchtenkontakt ist `Q1` nicht zugeordnet, oder **X2** ist nicht mit **M** verbunden. | Kontakt zuordnen, Leitung 5 prüfen. |

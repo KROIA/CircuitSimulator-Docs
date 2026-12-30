@@ -57,6 +57,8 @@ Each step and transition has an **IN** pin at the top and an **OUT** pin at the 
 
 A step number must be unique for the CPU, over all its program sheets. When you place a step and its number is already used, it takes the next free number. A step is named `X` and its number: step 3 is `X3`.
 
+Double-click a step to change its number in place, a jump to change its target step, a transition to edit its receptivity. A text that is refused stays in the field, marked red, with the reason in its tooltip and in the status bar.
+
 ## Links
 
 You link the elements with wires, as in Ladder:
@@ -90,9 +92,9 @@ The **Receptivity** of a transition is a condition, written as in [Structured Te
 | `Level > 80.0` | the comparison is true |
 | `1` | always |
 
-The field checks your text when you leave it. A text that the CPU cannot read is marked red, with the reason as a tooltip, and is not stored. While you type, the field suggests the symbols, the free channel addresses and the steps of the CPU.
+The field checks your text when you leave it. A text that the CPU cannot read is marked red, with the reason as a tooltip, and is not stored. An address typed without its `%` (`I0.1 AND NOT Q0.0`) is stored with it (`%I0.1 AND NOT %Q0.0`), and Properties says so. A name that is not in the symbol table yet, for example `Train AND Foo`, is stored: **Properties** shows *Foo is not in the symbol table; Run refuses the program until it is.* with the button **Add Foo to Symbol Table**. While you type, the field suggests the symbols, the free channel addresses and the steps of the CPU.
 
-A transition without a receptivity never clears, and **Messages** warns about it. Write `1` for a transition that always clears.
+A transition without a receptivity never clears: the sheet shows `???` where its receptivity belongs, and **Messages** warns about it. Write `1` for a transition that always clears.
 
 ## Actions
 
@@ -154,7 +156,7 @@ While the CPU is in RUN, the program sheet shows what the chart does. In STOP, t
 - A **transition** is amber while it is enabled and waits for its receptivity. Green (enabled and receptivity true) shows only in an unstable chart, because a normal transition clears at once.
 - A **running action** has a light green background: an N action while its step is active and its condition holds, a D action once its time is over, an L action until its time is over. A stored action (S, R, P1, P0) is shown while its step is active.
 
-Right-click a step and choose **Add A1.X3 to Scope** or **Add A1.X3.T to Scope**. A step lane shows the whole run, because the step bits are recorded from the start of the simulation; a step time is recorded from the moment you add it. Since 0.19, PLC lanes are saved with the project. Steps cannot be forced; force the inputs instead (see [Forcing](../features/plc.md#forcing)).
+Right-click a step and choose **Add A1.X3 to Scope** or **Add A1.X3.T to Scope**. This works while the simulation is stopped too; the lane fills from the next start. A step lane shows the whole run, because the step bits are recorded from the start of the simulation; a step time is recorded from the moment you add it. Since 0.19, PLC lanes are saved with the project. Steps cannot be forced; force the inputs instead (see [Forcing](../features/plc.md#forcing)).
 
 <figure markdown="span">
   ![The context menu of an active step while the simulation runs, with Add A1.X4 to Scope and Add A1.X4.T to Scope](../assets/media/light/grafcet-step-menu.png){ width="500" }
@@ -162,10 +164,10 @@ Right-click a step and choose **Add A1.X3 to Scope** or **Add A1.X3.T to Scope**
 
 Actions and transitions have a menu too:
 
-- An **action** offers its operand as a coil does: **Force A1.%Q0.1 to 1**, **Force A1.%Q0.1 to 0**, **Unforce A1.%Q0.1** (while it is forced) and **Add A1.%Q0.1 to Scope**. For P1 and P0 the operand is the target of the assignment. A marker (`%M`) cannot be forced; it gets only its Scope entry.
+- An **action** offers its operand as a coil does: **Force %Q0.1 to 1**, **Force %Q0.1 to 0**, **Unforce %Q0.1** (while it is forced) and **Add A1.%Q0.1 to Scope**. With a symbol, Force and Unforce name it with its address, for example **Force Motor (%Q0.0) to 1**. For P1 and P0 the operand is the target of the assignment. A marker (`%M`) cannot be forced; it gets only its Scope entry.
 - A **transition** offers the same entries for each operand of its receptivity, in order. A step in it (`X3`) gets only its Scope entry, a step time (`3s/X1`) none.
 
-The menus name each operand in the CPU's notation (tag and address), also when the chart uses a symbol.
+The Scope entries name each operand in the CPU's notation (tag and address), also when the chart uses a symbol.
 
 <figure markdown="span">
   ![The context menu of the transition Request AND NOT Night while the simulation runs: Force to 1, Force to 0 and Add to Scope for A1.%I0.0 and for A1.%I0.1](../assets/media/light/grafcet-transition-menu.png){ width="500" }
@@ -180,7 +182,7 @@ When the simulation starts, the CPU checks its charts. These errors stop the sta
 | *these GRAFCET elements are linked in a way a chart cannot have* | two steps or two transitions on one wire, a missing AND bar, or a transition or jump without a link |
 | *the step ... exists more than once* | two steps of the CPU have the same number |
 | *the step number ... is not valid* | the number is not a whole number from 0 to 9999 |
-| *the jump leads to ..., but no step of this controller has that number* | the **Target step** of a jump does not exist |
+| *the jump leads to ..., but no step of this CPU has that number* | the **Target step** of a jump does not exist |
 | *the action ... cannot drive ...* | an N, S, R, D or L action on an input, a word or a step |
 | *GRAFCET elements or an ST block share a network with other elements* | the chart touches Ladder or FBD elements |
 | *... is written in more than one place* (since 0.21) | the chart and a coil, an ST block or another chart write the same operand; the N, D and L actions of one chart count as one place |
@@ -189,7 +191,7 @@ These are warnings; the simulation still starts:
 
 | Message (short) | What it means |
 |---|---|
-| *this chart has no initial step* | none of its steps is active after the start |
+| *this chart has no initial step* | none of its steps is active after the start; replace its first step with an **Initial Step** (Component Browser, group GRAFCET), or start the chart with **New GRAFCET Chart** |
 | *no transition leads to the step ... and it is no initial step* | the step never becomes active |
 | *this transition has no receptivity* | it never clears |
 | *the symbol ... has the name of a step* | the name reads the symbol, not the step |

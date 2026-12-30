@@ -14,13 +14,15 @@ The PLC domain simulates a programmable logic controller. The **CPU** and its **
 ## What the PLC domain covers
 
 - **Hardware**: CPU 24 V DC, DI 8, DQ 8 (0.5 A), DQ 4 relay, AI 2 and AQ 2 (0–10 V). The CPU and its modules are one device with one tag, for example `A1`.
-- **Addresses**: `%I0.0`, `%Q0.0`, `%M0.0`, words `%IW64`, double words `%MD8`; outside the program `A1.%Q0.0` or `A1."Start"`.
+- **Addresses**: `%I0.0`, `%Q0.0`, `%M0.0`, words `%IW64`, double words `%MD8`; outside the program `A1.%Q0.0` or `A1."Start"`. An address typed without `%`, such as `I0.1`, is stored as `%I0.1`.
 - **Symbol table**: names for addresses, filled from the wiring with **Symbols from Wiring**.
 - **Ladder and FBD**: contacts, coils, edges, timers, counters, flip-flops, compare, math and scaling.
 - **GRAFCET** (since 0.19): sequences with steps, transitions, actions, parallel branches and jumps; step variables `X3` and `X3.T`.
 - **Structured Text** (since 0.19): ST blocks with IF, CASE and loops, written in the ST editor with completion and live values.
 - **Simulation**: scan cycle, RUN/STOP with cold restart, monitoring, forcing, PLC operands and steps in the Scope.
 - **Checks and reports**: PLC checks when the simulation starts, the I/O list in print, PDF, Excel and CSV.
+
+The quickest start is **New PLC Project** on the start page or **File → New → PLC Project**: a CPU with a DI 8 and a DQ 8, already supplied, and its program sheet open.
 
 All details are on the feature page [PLC](../features/plc.md).
 

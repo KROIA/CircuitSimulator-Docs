@@ -14,13 +14,13 @@ Beschreiben Sie die gewünschte Schaltung, und der Assistent setzt die Bauteile,
 ## Höhepunkte
 
 - **Fragen zum Projekt**: Der Assistent liest die Netzliste und die Prüfmeldungen und erklärt. Nennt er ein Bauteil, kann er das Blatt öffnen und das Bauteil pulsieren lassen.
-- **Bauen lassen**: Im *Bearbeitungsmodus* setzt, verbindet und ändert er Bauteile, fügt Blätter hinzu und kann Ihre Simulation steuern.
+- **Bauen lassen**: Mit **Darf ändern** (dem Umschalter im Kopf des Chats) setzt, verbindet und ändert er Bauteile, fügt Blätter hinzu und kann Ihre Simulation steuern.
 - **Sie behalten die Kontrolle**: Alle seine Änderungen bilden eine *KI-Änderung*. Hinzugefügte Bauteile sind grün umrandet, geänderte blau, entfernte gestrichelt. **Übernehmen** macht daraus einen Rückgängig-Schritt, **Verwerfen** stellt das Projekt genau wie vorher wieder her.
 - **Er fragt zuerst**: bevor er etwas löscht, das schon da war, ein neues Projekt beginnt oder Ihre Simulation startet oder stoppt.
 - **Private Simulation**: Er testet an einer Kopie Ihres Projekts. Ihre eigene Simulation und der Rückgängig-Verlauf bleiben unberührt.
 - **Wiederherstellungspunkte**: Vor jeder KI-Änderung speichert Circuit Simulator einen Wiederherstellungspunkt Ihres Projekts.
 - **Anbieter nach Wahl**: Ollama (lokale Modelle auf Ihrem Computer), ein Claude-Abonnement (Claude-Code-Anmeldung) oder ein OpenAI-kompatibler Server.
-- **Datenschutz**: anfangs ausgeschaltet. Mit Ollama oder einem Server auf `localhost` verlässt nichts Ihren Computer. API-Schlüssel und Dateien werden nie gesendet.
+- **Datenschutz**: anfangs ausgeschaltet. Mit Ollama oder einem Server auf `localhost` verlässt nichts Ihren Computer. API-Schlüssel werden nie gesendet; von Ihren Dateien liest er nur die Projektdateien im Projektordner.
 
 <div class="feature-row" markdown>
 <div class="feature-text" markdown>
@@ -49,3 +49,5 @@ Lassen Sie aus einem Satz eine Selbsthaltung für einen Motor entwerfen, finden 
 ## So erhalten Sie ihn
 
 Der KI-Assistent braucht eine Lizenzdatei mit der Funktion **KI**. **Sie kostet zurzeit nichts** (Preis *Kostenlos*). Öffnen Sie in der App **Hilfe › Lizenz...**, klicken Sie auf **Lizenz anfordern...** und aktivieren Sie die Lizenz dort. Die Schritte stehen unter [Funktionen](index.md#so-erhalten-sie-eine-lizenz).
+
+**Extras › KI-Assistent...** richtet den Assistenten in einem geführten Durchgang ein: die Lizenz, den Anbieter mit **Verbindung testen**, den Modus, dann öffnet sich der Chat.

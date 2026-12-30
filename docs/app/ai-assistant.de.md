@@ -5,44 +5,58 @@ description: "Den optionalen KI-Assistenten einschalten, einen Anbieter wählen,
 
 # Mit dem KI-Assistenten arbeiten
 
-Circuit Simulator enthält einen optionalen KI-Assistenten. In einem Chat-Fenster stellen Sie ihm Fragen zu Ihrem Projekt. Im Bearbeitungsmodus baut und ändert er auch Schaltungen. Ob seine Änderungen bleiben, entscheiden immer Sie.
+Circuit Simulator enthält einen optionalen KI-Assistenten. In einem Chat-Fenster stellen Sie ihm Fragen zu Ihrem Projekt. **Darf er ändern**, baut und ändert er auch Schaltungen. Ob seine Änderungen bleiben, entscheiden immer Sie.
 
 Der Assistent ist **anfangs ausgeschaltet**. Solange er aus ist, baut Circuit Simulator für ihn keine Verbindung auf.
 
 ## 1. Einen Anbieter wählen
 
-1. Öffnen Sie **Einstellungen → KI-Assistent** und setzen Sie den Haken bei **KI-Assistent aktivieren**.
-2. Öffnen Sie im Menüband **Werkzeuge → KI → KI-Einstellungen**.
-3. Wählen Sie einen der drei Anbieter:
+Beim ersten Mal wählen Sie im Menü **Extras › KI-Assistent...** oder im leeren Chat **Assistent einrichten...**. Die geführte Einrichtung **KI-Assistent einrichten** hat drei Schritte:
+
+1. **Lizenz**: Der Assistent braucht eine Lizenzdatei mit der KI-Funktion. **Lizenz öffnen...** zeigt die Lizenzseite (auch **Hilfe › Lizenz...**).
+2. **Anbieter**: Wählen Sie, welche KI antwortet, und klicken Sie auf **Verbindung testen**. Der Test fragt den Anbieter einmal, ob er antwortet, sendet keine Anfrage und sagt Ihnen, was fehlt (zum Beispiel, ob Ollama läuft, oder welches Modell Sie laden müssen).
+3. **Modus**: **Nur lesen** oder **Darf ändern** (siehe Abschnitt 2).
+
+**Chat öffnen** schaltet den Assistenten mit dieser Auswahl ein und öffnet den KI-Chat. Danach zeigt **Extras › KI-Assistent...** einfach den Chat.
+
+Um den Anbieter später zu ändern, öffnen Sie im Menüband **Werkzeuge → KI → KI-Einstellungen** oder klicken auf das Zahnrad über dem Chat. Die Gruppe **Werkzeuge → KI** und die KI-Einträge im Menü Extras sind sichtbar, solange der Assistent eingeschaltet ist. Unter **Einstellungen → KI-Assistent** finden Sie den Schalter **KI-Assistent aktivieren**, den Modus und die Grenzen pro Anfrage; **Anbieter-Einstellungen...** öffnet dort ebenfalls die KI-Einstellungen. Die drei Anbieter:
+
    - **Ollama (lokale Modelle)** läuft auf Ihrem Rechner. Installieren Sie [Ollama](https://ollama.com) und laden Sie ein Modell, zum Beispiel mit `ollama pull qwen3`. Wählen Sie es dann in der Liste **Modell** aus. Circuit Simulator fordert bei Ollama einen ausreichend großen Kontext an (bis zu 65 536 Token). Ist das Modell zu langsam oder lädt es nicht, stellen Sie im Tab **Kontext** eine kleinere **Kontextgrenze** ein (mindestens etwa 16 000).
    - **Claude-Abonnement (Claude-Code-Anmeldung)**: Installieren Sie Claude Code, starten Sie `claude` einmal in einem Terminal und melden Sie sich an. Ein Schlüssel ist nicht nötig.
    - **OpenAI-kompatibler Server**: LM Studio, llama.cpp, vLLM oder ein gehosteter Dienst. Tragen Sie die Adresse, das Modell und bei Bedarf den API-Schlüssel ein.
-4. Klicken Sie auf **Anwenden**.
+
+Klicken Sie in den KI-Einstellungen zum Schluss auf **Anwenden**.
 
 **API-Schlüssel** speichert Circuit Simulator verschlüsselt für Ihr Windows-Benutzerkonto in `QtLLM\credentials.json` im Einstellungsordner. In der Einstellungsdatei oder in einem Projekt landen sie nie. Ist die Umgebungsvariable `OPENAI_API_KEY` gesetzt, hat sie Vorrang vor dem gespeicherten Schlüssel.
 
-## 2. Nur lesen und Bearbeitungsmodus
+## 2. Nur lesen oder Darf ändern
 
-- **Nur lesen** (Standard): Der Assistent liest das Projekt und erklärt es, zeigt auf Bauteile im Blatt und führt eigene, private Simulationen aus.
-- **Bearbeitungsmodus**: Zusätzlich platziert, verbindet und ändert er Bauteile, legt Blätter an und kann Ihre Simulation steuern.
+- **Nur lesen** (Standard): Der Assistent liest das Projekt und erklärt es, zeigt auf Bauteile im Blatt und führt eigene, private Simulationen aus. Er ändert nichts.
+- **Darf ändern**: Zusätzlich platziert, verbindet und ändert er Bauteile, legt Blätter an und kann Ihre Simulation steuern. Seine Änderungen warten auf Ihr **Übernehmen**.
 
-Umschalten können Sie mit der Schaltfläche **Bearbeitungsmodus** unter **Werkzeuge → KI**.
+Umschalten können Sie oben im KI-Chat (**Der Assistent:** *Nur lesen* / *Darf ändern*) oder mit **KI darf ändern** in der Gruppe **Werkzeuge → KI** des Menübands oder im Menü Extras.
 
 ## 3. Eine Frage stellen
 
-Öffnen Sie den **KI-Chat** und fragen Sie zum Beispiel: *„Warum bleibt K1 nicht an, wenn ich S2 loslasse?“* Der Assistent liest die Netzliste und die Prüfmeldungen und antwortet. Nennt er ein Bauteil, kann er das Blatt öffnen und das Bauteil blinken lassen.
+Öffnen Sie den **KI-Chat**. Ein leerer Chat bietet drei Beispielanfragen zum offenen Editor an; ein Klick setzt eine davon in die Eingabe. Fragen Sie zum Beispiel: *„Warum bleibt K1 nicht an, wenn ich S2 loslasse?“* Der Assistent liest die Netzliste und die Prüfmeldungen und antwortet. Nennt er ein Bauteil, kann er das Blatt öffnen und das Bauteil blinken lassen. Unter jeder Antwort zeigt eine Zeile, wie lange sie gedauert und wie viele Token sie gebraucht hat (oder was sie gekostet hat).
+
+Im Bereich **Meldungen** klicken Sie mit der rechten Maustaste auf eine Meldung und wählen **Die KI zu dieser Meldung fragen**, um nach einem Prüfergebnis zu fragen.
+
+Um eine Unterhaltung aufzuheben, nehmen Sie **Unterhaltung speichern**: als Text mit Formatierung (`.md`) oder als JSON mit dem Werkzeugprotokoll für einen Fehlerbericht.
 
 ## 4. Eine Schaltung bauen lassen
 
-1. Legen Sie ein neues Projekt an und schalten Sie in den **Bearbeitungsmodus**.
+1. Legen Sie ein neues Projekt an und stellen Sie den Assistenten auf **Darf ändern**.
 2. Bitten Sie: *„Erstelle eine Selbsthaltung für einen Motor: Motor 230 V AC, Steuerspannung 24 V DC.“*
 3. Der Assistent setzt die Bauteile in Strompfade, verbindet sie, prüft die Schaltung und testet sie in einer privaten Simulation.
-4. Alle seine Änderungen bilden zusammen eine **KI-Änderung**. Die Leiste über den Blättern zählt, was hinzugekommen, geändert und entfernt ist. Auf dem Blatt sind neue Bauteile grün umrandet, geänderte blau und entfernte gestrichelt.
+4. Alle seine Änderungen bilden zusammen eine **KI-Änderung**. Die Leiste über den Blättern zählt, was hinzugekommen, geändert und entfernt ist, und sagt, was auf Ihre Entscheidung wartet. Auf dem Blatt sind neue Bauteile grün umrandet, geänderte blau und entfernte gestrichelt.
 5. Mit **Änderungen zeigen** gehen Sie die Änderungen einzeln durch. Danach klicken Sie auf **Übernehmen** oder **Verwerfen**.
 
-Übernehmen macht die ganze KI-Änderung zu einem einzigen Rückgängig-Schritt. Verwerfen stellt das Projekt genau so wieder her, wie es vorher war.
+Übernehmen macht die ganze KI-Änderung zu einem einzigen Rückgängig-Schritt. Verwerfen stellt das Projekt genau so wieder her, wie es vorher war; die Statusleiste bietet danach eine Weile **Wiederherstellen** an, bis Sie das Projekt wieder ändern.
 
-Solange eine KI-Änderung aussteht, können Sie nicht bearbeiten, rückgängig machen oder simulieren und keine Dateien öffnen, schließen oder speichern. Übernehmen oder verwerfen Sie die Änderung zuerst.
+Solange der Assistent noch arbeitet, ist **Übernehmen** ausgegraut. **Verwerfen** fragt zuerst nach und bietet **Anhalten und verwerfen** an.
+
+Bis Sie eine KI-Änderung übernehmen oder verwerfen, können Sie das Projekt nicht bearbeiten, nichts rückgängig machen, nicht speichern und nicht simulieren.
 
 ![Die Leiste der KI-Änderung mit der Markierung auf dem Blatt](../assets/media/light/ai-edit-bar.png)
 
@@ -79,6 +93,8 @@ Jeder Reiter hat seine eigene Unterhaltung. Manche Arbeit gehört in einen ander
 
 - an einen Bauteil-, Rahmen- oder Bibliotheksreiter: Der Reiter erledigt die Aufgabe, und seine Antwort kommt als eine Zeile zurück: *Ergebnis von „…“: …*;
 - an eine **Szene** (eine neue oder eine des Projekts), eine **Baugruppe** des Projekts (eine neue, eine vorhandene oder eine Baugruppendatei) oder das **SPS-Programmblatt** einer CPU: Der Reiter arbeitet an der Aufgabe und **berichtet** danach **zurück**. Circuit Simulator wechselt zurück zum ersten Reiter, sein Chat zeigt *Bericht von „…“: …*, und der erste Reiter setzt seine Aufgabe fort.
+
+Während Aufgaben weitergegeben werden, zeigt ein Streifen oben im Chat die Kette. **Alle anhalten** hält den Assistenten in jedem Reiter der Kette an. Ein Reiter, der eine Aufgabe bekommen hat, zeigt *Aufgabe aus …*, und **Zurück zu …** bringt Sie zum Reiter, der sie übergeben hat.
 
 Ein Beispiel: Auf dem SPS-Programmblatt der Fußgängerampel bitten Sie *„Erstelle eine Szene mit einer Straße, einer Autoampel und einer Fußgängerampel, die dem Programm folgen.“* Das Programmblatt übergibt die Szene an einen neuen Szenen-Reiter. Der Assistent der Szene zeichnet die Straße, übergibt eine eigene Fußgängerampel an einen neuen Baugruppen-Reiter, platziert die Teile, sobald dieser zurückberichtet, und verknüpft sie mit den Ausgängen der SPS. Danach berichtet er an das Programmblatt.
 

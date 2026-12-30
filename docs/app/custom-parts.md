@@ -71,7 +71,7 @@ Your part is in two places now:
 
 ## Changing the part later
 
-- **Your own part:** double-click it in the Project panel, or right-click it in the Component Browser or the Project panel and choose **Edit Symbol**. There you can also **Rename...** and **Delete** it; **Delete** works only while the part is not placed.
+- **Your own part:** double-click it in the Project panel, or right-click it in the Component Browser or the Project panel and choose **Edit Symbol**. On the sheet, right-click a placed buzzer and choose **Edit Part**. In the Component Browser and the Project panel you can also **Rename...** and **Delete** it; **Delete** works only while the part is not placed.
 - **What the part is:** on the **Info** page, **Based on** shows it. You can change it while the part is not placed anywhere. A part without a behaviour (from an older version, for example) says "This part has no behaviour, so it does not simulate." there, and the simulation names it in the Messages panel.
 - **A part of your own library:** right-click it in the Component Browser or the Project panel and choose **Edit in Library**. The part opens in the tab of its library. Save the library there, then choose **Update from Library** in the project. The symbol editor of such a part in the project has an **Edit in Library** button as well.
 - **A part of the standard library:** it is read-only. Right-click it in the Component Browser and choose **Edit Copy**: the copy goes into your project.

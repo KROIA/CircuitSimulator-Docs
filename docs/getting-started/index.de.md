@@ -20,9 +20,12 @@ Ein neueres Installationsprogramm aktualisiert die vorhandene Installation an Or
 
 Startet Circuit Simulator ohne Projekt, füllt die **Startseite** das Fenster:
 
+![Die Startseite: links Start, Zuletzt verwendet, Übungen und Hilfe, rechts die Beispiele nach Themen](../assets/media/light/start-page.png)
+
 - **Neues Elektrik-Projekt**, **Neues Logik-Projekt** und **Neues SPS-Projekt** beginnen ein leeres Projekt.
 - **Öffnen...** und die Liste der zuletzt geöffneten Dateien öffnen Ihre eigenen Projekte.
 - Rechts stehen die Beispiele nach Themen. Ganz oben steht **Selbsthaltung (hier beginnen)**: eine kleine Steuerschaltung, die Sie sofort laufen lassen können.
+- **Übung öffnen...** öffnet eine Übungsdatei von Ihrer Lehrkraft; **Neue Übung** beginnt eine für Ihre Schülerinnen und Schüler.
 - **Erste Schritte** zeigt die eingebaute Anleitung *Ihre erste Schaltung*. Sie funktioniert auch ohne Internet.
 
 Beim Start fragt Circuit Simulator nicht nach einer Lizenz. Eine Lizenz brauchen nur einzelne Funktionen, etwa der KI-Assistent oder das Bearbeiten von SPS-Programmen (**Hilfe** → **Lizenz...**).

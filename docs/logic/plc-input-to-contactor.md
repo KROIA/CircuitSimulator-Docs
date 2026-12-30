@@ -49,7 +49,7 @@ Open the sheet `Main – Logic` in the **Project** panel. The domain chip now re
 1. Right-click K2 and choose **Place Other Side**. Circuit Simulator places its electrical side on `Main`, the first Electrical sheet of the project.
 2. Open `Main`. Place a **Contactor / relay coil** (Q1) below K2.
 3. Wire **L+** of K2 to the 24 V rail, **Q** of K2 to **A1** of Q1, and **M** of K2 and **A2** of Q1 to the 0 V rail.
-4. Click **Simulation → Check Circuit**. The **Messages** panel should show no errors and no warnings. The note that Q1 has no contacts is fine for this tutorial.
+4. Click **Simulation → Check → Circuit**. The **Messages** panel should show no errors and no warnings. The note that Q1 has no contacts is fine for this tutorial.
 
 ## 5. Edit both halves in the split tab
 
@@ -84,10 +84,10 @@ Open the sheet `Main – Logic` in the **Project** panel. The domain chip now re
 
 | Symptom | What it means | What to do |
 |---|---|---|
-| The digital input is not in the **Component Browser** | The active sheet is a Logic sheet, and the browser shows the logic parts. | Open `Main` or search: parts of the other domain show greyed with a hint. |
+| The digital input is not in the **Component Browser** | The active sheet is a Logic sheet, and the browser shows the logic parts. | Open `Main` or search: parts of the other domain show greyed with a hint; clicking one offers **New Electrical Sheet** in the status bar. |
 | The timer got the tag K2 | It was placed before the digital output. | Rename it in **Properties**, or undo and place the digital output first. |
 | *Interface K2: the electrical side is not placed; its pins are open.* | Only one side of K2 is placed. | Right-click K2 and choose **Place Other Side**. |
-| Q1 never pulls in | L+ or M of K2 is not wired. | Check the wires of K2 on `Main` and click **Check Circuit**. |
+| Q1 never pulls in | L+ or M of K2 is not wired. | Check the wires of K2 on `Main` and click **Simulation → Check → Circuit**. |
 | Q1 drops out at once | The wire from **Q** of K3 to K2 goes from **ET** instead. | Wire **Q** of K3 to **IN** of K2. |
 
 ## Related pages

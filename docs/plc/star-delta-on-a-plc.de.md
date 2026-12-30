@@ -109,13 +109,13 @@ Das Oszilloskop zeigt 5 s lang `%Q0.1`, dann `%Q0.2`. Die beiden Spuren überlap
 
 ## 7. Einen Eingang forcen
 
-Klicken Sie, während der Motor läuft, mit der rechten Maustaste auf den Kontakt `Stop` in Netzwerk 1 und wählen Sie **A1.%I0.0 auf 0 forcen**.
+Klicken Sie, während der Motor läuft, mit der rechten Maustaste auf den Kontakt `Stop` in Netzwerk 1 und wählen Sie **Stop (%I0.0) auf 0 forcen**.
 
 - Der Kontakt zeigt ein **F**, und die Statusleiste zeigt **Forcen aktiv**.
 - Das Programm sieht den Aus-Taster jetzt als gedrückt: `K1` fällt ab, und der Motor hält an.
 - Solange der Force wirkt, startet `S1` den Motor nicht.
 
-Klicken Sie wieder mit der rechten Maustaste auf den Kontakt und wählen Sie **Forcen von A1.%I0.0 aufheben**. Jetzt startet `S1` den Motor wieder. Alle Forces enden auch, wenn Sie die Simulation stoppen.
+Klicken Sie wieder mit der rechten Maustaste auf den Kontakt und wählen Sie **Forcen von Stop (%I0.0) aufheben**. Jetzt startet `S1` den Motor wieder. Alle Forces enden auch, wenn Sie die Simulation stoppen.
 
 <figure markdown="span">
   ![%I0.0 auf 0 geforct: die Markierung F am Kontakt Stop, Forcen aktiv in der Statusleiste](../assets/media/light/plc-forcing.png){ width="800" }
@@ -123,12 +123,12 @@ Klicken Sie wieder mit der rechten Maustaste auf den Kontakt und wählen Sie **F
 
 ## 8. In STOP und zurück schalten
 
-Klicken Sie auf dem Blatt **PLC A1** auf **Simulation → SPS → SPS STOP**. Alle Ausgänge gehen auf 0, und der Motor hält an. Klicken Sie auf **SPS RUN**: Die CPU macht einen **Kaltstart**. Die Selbsthaltung ging in STOP verloren, daher bleibt der Motor aus, bis Sie wieder `S1` drücken.
+Klicken Sie auf dem Blatt **PLC A1** auf den Schalter **Simulation → SPS → SPS RUN/STOP**. Die CPU geht in STOP: Alle Ausgänge gehen auf 0, und der Motor hält an. Klicken Sie erneut auf den Schalter: Die CPU geht in RUN und macht einen **Kaltstart**. Die Selbsthaltung ging in STOP verloren, daher bleibt der Motor aus, bis Sie wieder `S1` drücken.
 
 Sie können auch auf dem Blatt **Main** auf die CPU klicken, um zwischen RUN und STOP umzuschalten.
 
 <figure markdown="span">
-  ![Die Registerkarte Simulation auf einem Programmblatt mit der Gruppe SPS: SPS RUN und SPS STOP](../assets/media/light/plc-ribbon-simulation.png){ width="600" }
+  ![Die Registerkarte Simulation auf einem Programmblatt mit der Gruppe SPS: der Schalter SPS RUN/STOP und Alles Forcen aufheben](../assets/media/light/plc-ribbon-simulation.png){ width="600" }
 </figure>
 
 ## 9. Die Sternzeit ändern
@@ -161,7 +161,7 @@ die 12 Zeilen als CSV-Datei. Mit `--test :/examples/plc-stardelta.test.js` läuf
 | Anzeichen | Was es bedeutet | Was Sie tun |
 |---|---|---|
 | Beim Drücken von `S1` passiert nichts | `Q0` ist aus, also ist `Q0_On` 0; oder ein Eingang ist noch geforct. | Schalten Sie `Q0` ein. Achten Sie auf **Forcen aktiv** in der Statusleiste und heben Sie den Force auf. |
-| Die CPU bleibt in STOP | Ihre Versorgung L+ gegen M liegt unter 19,2 V, oder sie wurde in STOP geschaltet. | Lesen Sie den Bereich **Meldungen**; klicken Sie auf **SPS RUN**. |
+| Die CPU bleibt in STOP | Ihre Versorgung L+ gegen M liegt unter 19,2 V, oder sie wurde in STOP geschaltet. | Lesen Sie die Warnung im Bereich **Meldungen**; schalten Sie sie mit **SPS RUN/STOP** auf RUN. |
 | Die Simulation startet nicht; **Meldungen** nennt ein Netzwerk | Das Netzwerk besteht nicht aus Reihen- und Parallelschaltungen, oder ein Operand ist unbekannt. | Korrigieren Sie das Netzwerk oder den Operanden, den die Meldung nennt. |
 | Sie können das Programm nicht ändern | Die Lizenz hat die Funktion **SPS** nicht, oder die Simulation läuft. | Stoppen Sie die Simulation; siehe [Lizenz](../features/plc.md#lizenz). |
 | Die Oszilloskop-Spuren fehlen nach dem erneuten Öffnen | Version 0.18 hat SPS-Spuren nur für die aktuelle Sitzung behalten. | Fügen Sie sie wieder hinzu und speichern Sie; seit 0.19 werden sie gespeichert. |

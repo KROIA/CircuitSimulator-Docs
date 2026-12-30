@@ -3,6 +3,258 @@
         {
             "durationMs": 0,
             "frames": 1,
+            "height": 1000,
+            "kind": "png",
+            "scene": "exercise-teacher",
+            "theme": "light",
+            "width": 1600
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 900,
+            "kind": "png",
+            "scene": "exercise-student",
+            "theme": "light",
+            "width": 1600
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 110,
+            "kind": "png",
+            "scene": "exercise-grading",
+            "theme": "light",
+            "width": 860
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 795,
+            "kind": "png",
+            "scene": "exercise-test-checks",
+            "theme": "light",
+            "width": 640
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 420,
+            "kind": "png",
+            "scene": "exercise-grading-dialog",
+            "theme": "light",
+            "width": 1000
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 156,
+            "kind": "png",
+            "scene": "grafcet-ribbon",
+            "theme": "light",
+            "width": 1600
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 1120,
+            "kind": "png",
+            "scene": "grafcet-chart",
+            "theme": "light",
+            "width": 1292
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 1120,
+            "kind": "png",
+            "scene": "grafcet-monitor",
+            "theme": "light",
+            "width": 1292
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 202,
+            "kind": "png",
+            "scene": "grafcet-step-menu",
+            "theme": "light",
+            "width": 541
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 281,
+            "kind": "png",
+            "scene": "grafcet-transition-menu",
+            "theme": "light",
+            "width": 483
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 220,
+            "kind": "png",
+            "scene": "grafcet-scope",
+            "theme": "light",
+            "width": 1600
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 560,
+            "kind": "png",
+            "scene": "st-editor",
+            "theme": "light",
+            "width": 1280
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 319,
+            "kind": "png",
+            "scene": "st-block",
+            "theme": "light",
+            "width": 660
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 560,
+            "kind": "png",
+            "scene": "st-editor-monitor",
+            "theme": "light",
+            "width": 1280
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 900,
+            "kind": "png",
+            "scene": "plc-hardware",
+            "theme": "light",
+            "width": 1600
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 454,
+            "kind": "png",
+            "scene": "plc-cpu-menu",
+            "theme": "light",
+            "width": 480
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 900,
+            "kind": "png",
+            "scene": "plc-program-sheet",
+            "theme": "light",
+            "width": 1600
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 340,
+            "kind": "png",
+            "scene": "plc-symbol-table",
+            "theme": "light",
+            "width": 1600
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 1000,
+            "kind": "png",
+            "scene": "plc-monitor",
+            "theme": "light",
+            "width": 1600
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 156,
+            "kind": "png",
+            "scene": "plc-ribbon-simulation",
+            "theme": "light",
+            "width": 1600
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 192,
+            "kind": "png",
+            "scene": "plc-scope",
+            "theme": "light",
+            "width": 1600
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 1000,
+            "kind": "png",
+            "scene": "plc-forcing",
+            "theme": "light",
+            "width": 1600
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 234,
+            "kind": "png",
+            "scene": "plc-forced-only",
+            "theme": "light",
+            "width": 1600
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 1000,
+            "kind": "png",
+            "scene": "plc-stop-badge",
+            "theme": "light",
+            "width": 1600
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 384,
+            "kind": "png",
+            "scene": "plc-tools-menu",
+            "theme": "light",
+            "width": 539
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 1000,
+            "kind": "png",
+            "scene": "plc-fbd-feedback",
+            "theme": "light",
+            "width": 1600
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 900,
+            "kind": "png",
+            "scene": "plc-operand-links",
+            "theme": "light",
+            "width": 1600
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 323,
+            "kind": "png",
+            "scene": "plc-io-list",
+            "theme": "light",
+            "width": 1516
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
             "height": 900,
             "kind": "png",
             "scene": "home-hero",
@@ -28,8 +280,8 @@
             "width": 1280
         },
         {
-            "durationMs": 13166,
-            "frames": 99,
+            "durationMs": 13000,
+            "frames": 91,
             "height": 800,
             "kind": "gif",
             "scene": "home-ai",
@@ -66,7 +318,7 @@
         {
             "durationMs": 0,
             "frames": 1,
-            "height": 616,
+            "height": 595,
             "kind": "png",
             "scene": "component-browser",
             "theme": "light",
@@ -75,7 +327,7 @@
         {
             "durationMs": 0,
             "frames": 1,
-            "height": 616,
+            "height": 595,
             "kind": "png",
             "scene": "properties-panel",
             "theme": "light",
@@ -93,34 +345,16 @@
         {
             "durationMs": 0,
             "frames": 1,
-            "height": 166,
+            "height": 484,
             "kind": "png",
-            "scene": "symbol-editor-new-part",
+            "scene": "file-new-menu",
             "theme": "light",
-            "width": 238
+            "width": 775
         },
         {
             "durationMs": 0,
             "frames": 1,
-            "height": 1005,
-            "kind": "png",
-            "scene": "symbol-editor",
-            "theme": "light",
-            "width": 1280
-        },
-        {
-            "durationMs": 0,
-            "frames": 1,
-            "height": 1005,
-            "kind": "png",
-            "scene": "symbol-editor-rules",
-            "theme": "light",
-            "width": 1280
-        },
-        {
-            "durationMs": 0,
-            "frames": 1,
-            "height": 616,
+            "height": 595,
             "kind": "png",
             "scene": "libraries-component-browser",
             "theme": "light",
@@ -129,11 +363,11 @@
         {
             "durationMs": 0,
             "frames": 1,
-            "height": 320,
+            "height": 480,
             "kind": "png",
             "scene": "libraries-update",
             "theme": "light",
-            "width": 560
+            "width": 956
         },
         {
             "durationMs": 0,
@@ -201,7 +435,7 @@
         {
             "durationMs": 12333,
             "frames": 121,
-            "height": 760,
+            "height": 782,
             "kind": "gif",
             "scene": "symbol",
             "theme": "light",
@@ -210,7 +444,7 @@
         {
             "durationMs": 8250,
             "frames": 42,
-            "height": 534,
+            "height": 512,
             "kind": "gif",
             "scene": "nav-pan-zoom",
             "theme": "light",
@@ -273,7 +507,7 @@
         {
             "durationMs": 0,
             "frames": 1,
-            "height": 816,
+            "height": 795,
             "kind": "png",
             "scene": "blueprints-browser",
             "theme": "light",
@@ -318,20 +552,371 @@
         {
             "durationMs": 0,
             "frames": 1,
+            "height": 551,
+            "kind": "png",
+            "scene": "settings-ai",
+            "theme": "light",
+            "width": 871
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 800,
+            "kind": "png",
+            "scene": "workspace-tabs",
+            "theme": "light",
+            "width": 1280
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 156,
+            "kind": "png",
+            "scene": "workspace-domain-chip",
+            "theme": "light",
+            "width": 1280
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 1028,
+            "kind": "png",
+            "scene": "workspace-own-window",
+            "theme": "light",
+            "width": 1688
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 800,
+            "kind": "png",
+            "scene": "workspace-tab-groups",
+            "theme": "light",
+            "width": 1280
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 800,
+            "kind": "png",
+            "scene": "frames-editor",
+            "theme": "light",
+            "width": 1280
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 800,
+            "kind": "png",
+            "scene": "symbol-editor-library",
+            "theme": "light",
+            "width": 1280
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
             "height": 900,
             "kind": "png",
-            "scene": "ai-sim-strip",
+            "scene": "ai-per-tab",
             "theme": "light",
             "width": 1600
         },
         {
             "durationMs": 0,
             "frames": 1,
-            "height": 752,
+            "height": 330,
             "kind": "png",
-            "scene": "settings-ai",
+            "scene": "library-sync",
             "theme": "light",
-            "width": 871
+            "width": 1220
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 254,
+            "kind": "png",
+            "scene": "library-browser-parts",
+            "theme": "light",
+            "width": 400
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 300,
+            "kind": "png",
+            "scene": "library-history",
+            "theme": "light",
+            "width": 820
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 172,
+            "kind": "png",
+            "scene": "library-browser-frames",
+            "theme": "light",
+            "width": 400
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 900,
+            "kind": "png",
+            "scene": "assembly-editor",
+            "theme": "light",
+            "width": 1600
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 309,
+            "kind": "png",
+            "scene": "assembly-shape-tree",
+            "theme": "light",
+            "width": 250
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 380,
+            "kind": "png",
+            "scene": "assembly-flow",
+            "theme": "light",
+            "width": 1600
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 643,
+            "kind": "png",
+            "scene": "assembly-gizmo",
+            "theme": "light",
+            "width": 978
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 695,
+            "kind": "png",
+            "scene": "assembly-interface",
+            "theme": "light",
+            "width": 360
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 663,
+            "kind": "png",
+            "scene": "assembly-simulate",
+            "theme": "light",
+            "width": 1600
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 900,
+            "kind": "png",
+            "scene": "scene-tab",
+            "theme": "light",
+            "width": 1600
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 900,
+            "kind": "png",
+            "scene": "scene-link-lines",
+            "theme": "light",
+            "width": 1600
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 300,
+            "kind": "png",
+            "scene": "scene-signal-interface",
+            "theme": "light",
+            "width": 1600
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 900,
+            "kind": "png",
+            "scene": "scene-hover",
+            "theme": "light",
+            "width": 1600
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 848,
+            "kind": "png",
+            "scene": "scene-edge-port",
+            "theme": "light",
+            "width": 1992
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 900,
+            "kind": "png",
+            "scene": "scene-presentation",
+            "theme": "light",
+            "width": 1600
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 643,
+            "kind": "png",
+            "scene": "starter-widgets",
+            "theme": "light",
+            "width": 798
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 643,
+            "kind": "png",
+            "scene": "starter-sensors",
+            "theme": "light",
+            "width": 798
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 643,
+            "kind": "png",
+            "scene": "starter-machines",
+            "theme": "light",
+            "width": 798
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 900,
+            "kind": "png",
+            "scene": "example-garage",
+            "theme": "light",
+            "width": 1600
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 900,
+            "kind": "png",
+            "scene": "example-carpark",
+            "theme": "light",
+            "width": 1600
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 357,
+            "kind": "png",
+            "scene": "scene-click-operates",
+            "theme": "light",
+            "width": 380
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 900,
+            "kind": "png",
+            "scene": "logic-sheet",
+            "theme": "light",
+            "width": 1600
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 900,
+            "kind": "png",
+            "scene": "interface-split",
+            "theme": "light",
+            "width": 1600
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 900,
+            "kind": "png",
+            "scene": "workspace-split-tab",
+            "theme": "light",
+            "width": 1600
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 250,
+            "kind": "png",
+            "scene": "interface-pair",
+            "theme": "light",
+            "width": 608
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 216,
+            "kind": "png",
+            "scene": "older-format-dialog",
+            "theme": "light",
+            "width": 412
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 800,
+            "kind": "png",
+            "scene": "start-page",
+            "theme": "light",
+            "width": 1280
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 800,
+            "kind": "png",
+            "scene": "run-findings",
+            "theme": "light",
+            "width": 1280
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 240,
+            "kind": "png",
+            "scene": "scope-empty",
+            "theme": "light",
+            "width": 1280
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 800,
+            "kind": "png",
+            "scene": "scope-add-signal",
+            "theme": "light",
+            "width": 1280
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 900,
+            "kind": "png",
+            "scene": "link-shaft",
+            "theme": "light",
+            "width": 1600
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 366,
+            "kind": "png",
+            "scene": "shaft-list",
+            "theme": "light",
+            "width": 1600
         },
         {
             "durationMs": 0,
@@ -376,7 +961,7 @@
             "kind": "png",
             "scene": "simulation-tunable",
             "theme": "light",
-            "width": 1302
+            "width": 1280
         },
         {
             "durationMs": 12916,
@@ -484,7 +1069,7 @@
             "kind": "png",
             "scene": "protection-trip",
             "theme": "light",
-            "width": 1521
+            "width": 1280
         },
         {
             "durationMs": 0,
@@ -525,7 +1110,7 @@
         {
             "durationMs": 0,
             "frames": 1,
-            "height": 616,
+            "height": 595,
             "kind": "png",
             "scene": "doc-device-properties",
             "theme": "light",
@@ -629,15 +1214,6 @@
             "scene": "blocks-parameters",
             "theme": "light",
             "width": 900
-        },
-        {
-            "durationMs": 0,
-            "frames": 1,
-            "height": 900,
-            "kind": "png",
-            "scene": "blocks-split-view",
-            "theme": "light",
-            "width": 1600
         },
         {
             "durationMs": 0,
@@ -687,7 +1263,7 @@
         {
             "durationMs": 12166,
             "frames": 107,
-            "height": 562,
+            "height": 540,
             "kind": "gif",
             "scene": "place",
             "theme": "light",
@@ -696,34 +1272,34 @@
         {
             "durationMs": 11750,
             "frames": 99,
-            "height": 462,
+            "height": 444,
             "kind": "gif",
             "scene": "wire",
             "theme": "light",
-            "width": 676
+            "width": 650
         },
         {
             "durationMs": 14416,
             "frames": 92,
-            "height": 472,
+            "height": 452,
             "kind": "gif",
             "scene": "bind",
             "theme": "light",
-            "width": 528
+            "width": 506
         },
         {
             "durationMs": 11333,
             "frames": 119,
-            "height": 648,
+            "height": 264,
             "kind": "gif",
             "scene": "stardelta",
             "theme": "light",
-            "width": 1088
+            "width": 446
         },
         {
             "durationMs": 15666,
-            "frames": 126,
-            "height": 562,
+            "frames": 125,
+            "height": 540,
             "kind": "gif",
             "scene": "blocks",
             "theme": "light",
@@ -731,12 +1307,12 @@
         },
         {
             "durationMs": 10500,
-            "frames": 69,
-            "height": 430,
+            "frames": 68,
+            "height": 412,
             "kind": "gif",
             "scene": "labels",
             "theme": "light",
-            "width": 758
+            "width": 728
         },
         {
             "durationMs": 0,
@@ -759,11 +1335,74 @@
         {
             "durationMs": 5166,
             "frames": 38,
-            "height": 534,
+            "height": 512,
             "kind": "gif",
             "scene": "destruction",
             "theme": "light",
             "width": 1180
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 695,
+            "kind": "png",
+            "scene": "logic-component-browser",
+            "theme": "light",
+            "width": 300
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 695,
+            "kind": "png",
+            "scene": "logic-function-blocks",
+            "theme": "light",
+            "width": 300
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 800,
+            "kind": "png",
+            "scene": "logic-and-gate",
+            "theme": "light",
+            "width": 1280
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 800,
+            "kind": "png",
+            "scene": "logic-clock-scope",
+            "theme": "light",
+            "width": 1280
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 800,
+            "kind": "png",
+            "scene": "logic-numeric-displays",
+            "theme": "light",
+            "width": 1280
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 567,
+            "kind": "png",
+            "scene": "logic-value-badge",
+            "theme": "light",
+            "width": 974
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 800,
+            "kind": "png",
+            "scene": "logic-x-z",
+            "theme": "light",
+            "width": 1280
         },
         {
             "durationMs": 0,
@@ -784,6 +1423,15 @@
             "width": 1280
         },
         {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 900,
+            "kind": "png",
+            "scene": "logic-bridges",
+            "theme": "light",
+            "width": 1600
+        },
+        {
             "durationMs": 9083,
             "frames": 92,
             "height": 760,
@@ -791,6 +1439,258 @@
             "scene": "logic",
             "theme": "light",
             "width": 1180
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 1000,
+            "kind": "png",
+            "scene": "exercise-teacher",
+            "theme": "dark",
+            "width": 1600
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 900,
+            "kind": "png",
+            "scene": "exercise-student",
+            "theme": "dark",
+            "width": 1600
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 110,
+            "kind": "png",
+            "scene": "exercise-grading",
+            "theme": "dark",
+            "width": 860
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 795,
+            "kind": "png",
+            "scene": "exercise-test-checks",
+            "theme": "dark",
+            "width": 640
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 420,
+            "kind": "png",
+            "scene": "exercise-grading-dialog",
+            "theme": "dark",
+            "width": 1000
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 156,
+            "kind": "png",
+            "scene": "grafcet-ribbon",
+            "theme": "dark",
+            "width": 1600
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 1120,
+            "kind": "png",
+            "scene": "grafcet-chart",
+            "theme": "dark",
+            "width": 1292
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 1120,
+            "kind": "png",
+            "scene": "grafcet-monitor",
+            "theme": "dark",
+            "width": 1292
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 202,
+            "kind": "png",
+            "scene": "grafcet-step-menu",
+            "theme": "dark",
+            "width": 541
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 281,
+            "kind": "png",
+            "scene": "grafcet-transition-menu",
+            "theme": "dark",
+            "width": 483
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 220,
+            "kind": "png",
+            "scene": "grafcet-scope",
+            "theme": "dark",
+            "width": 1600
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 560,
+            "kind": "png",
+            "scene": "st-editor",
+            "theme": "dark",
+            "width": 1280
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 319,
+            "kind": "png",
+            "scene": "st-block",
+            "theme": "dark",
+            "width": 660
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 560,
+            "kind": "png",
+            "scene": "st-editor-monitor",
+            "theme": "dark",
+            "width": 1280
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 900,
+            "kind": "png",
+            "scene": "plc-hardware",
+            "theme": "dark",
+            "width": 1600
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 454,
+            "kind": "png",
+            "scene": "plc-cpu-menu",
+            "theme": "dark",
+            "width": 480
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 900,
+            "kind": "png",
+            "scene": "plc-program-sheet",
+            "theme": "dark",
+            "width": 1600
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 340,
+            "kind": "png",
+            "scene": "plc-symbol-table",
+            "theme": "dark",
+            "width": 1600
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 1000,
+            "kind": "png",
+            "scene": "plc-monitor",
+            "theme": "dark",
+            "width": 1600
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 156,
+            "kind": "png",
+            "scene": "plc-ribbon-simulation",
+            "theme": "dark",
+            "width": 1600
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 192,
+            "kind": "png",
+            "scene": "plc-scope",
+            "theme": "dark",
+            "width": 1600
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 1000,
+            "kind": "png",
+            "scene": "plc-forcing",
+            "theme": "dark",
+            "width": 1600
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 234,
+            "kind": "png",
+            "scene": "plc-forced-only",
+            "theme": "dark",
+            "width": 1600
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 1000,
+            "kind": "png",
+            "scene": "plc-stop-badge",
+            "theme": "dark",
+            "width": 1600
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 384,
+            "kind": "png",
+            "scene": "plc-tools-menu",
+            "theme": "dark",
+            "width": 539
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 1000,
+            "kind": "png",
+            "scene": "plc-fbd-feedback",
+            "theme": "dark",
+            "width": 1600
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 900,
+            "kind": "png",
+            "scene": "plc-operand-links",
+            "theme": "dark",
+            "width": 1600
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 323,
+            "kind": "png",
+            "scene": "plc-io-list",
+            "theme": "dark",
+            "width": 1516
         },
         {
             "durationMs": 0,
@@ -821,7 +1721,7 @@
         },
         {
             "durationMs": 13000,
-            "frames": 99,
+            "frames": 92,
             "height": 800,
             "kind": "gif",
             "scene": "home-ai",
@@ -858,7 +1758,7 @@
         {
             "durationMs": 0,
             "frames": 1,
-            "height": 616,
+            "height": 595,
             "kind": "png",
             "scene": "component-browser",
             "theme": "dark",
@@ -867,7 +1767,7 @@
         {
             "durationMs": 0,
             "frames": 1,
-            "height": 616,
+            "height": 595,
             "kind": "png",
             "scene": "properties-panel",
             "theme": "dark",
@@ -885,34 +1785,16 @@
         {
             "durationMs": 0,
             "frames": 1,
-            "height": 166,
+            "height": 484,
             "kind": "png",
-            "scene": "symbol-editor-new-part",
+            "scene": "file-new-menu",
             "theme": "dark",
-            "width": 238
+            "width": 775
         },
         {
             "durationMs": 0,
             "frames": 1,
-            "height": 1005,
-            "kind": "png",
-            "scene": "symbol-editor",
-            "theme": "dark",
-            "width": 1280
-        },
-        {
-            "durationMs": 0,
-            "frames": 1,
-            "height": 1005,
-            "kind": "png",
-            "scene": "symbol-editor-rules",
-            "theme": "dark",
-            "width": 1280
-        },
-        {
-            "durationMs": 0,
-            "frames": 1,
-            "height": 616,
+            "height": 595,
             "kind": "png",
             "scene": "libraries-component-browser",
             "theme": "dark",
@@ -921,11 +1803,11 @@
         {
             "durationMs": 0,
             "frames": 1,
-            "height": 320,
+            "height": 480,
             "kind": "png",
             "scene": "libraries-update",
             "theme": "dark",
-            "width": 560
+            "width": 956
         },
         {
             "durationMs": 0,
@@ -993,7 +1875,7 @@
         {
             "durationMs": 12333,
             "frames": 121,
-            "height": 760,
+            "height": 782,
             "kind": "gif",
             "scene": "symbol",
             "theme": "dark",
@@ -1002,7 +1884,7 @@
         {
             "durationMs": 8250,
             "frames": 42,
-            "height": 534,
+            "height": 512,
             "kind": "gif",
             "scene": "nav-pan-zoom",
             "theme": "dark",
@@ -1065,7 +1947,7 @@
         {
             "durationMs": 0,
             "frames": 1,
-            "height": 816,
+            "height": 795,
             "kind": "png",
             "scene": "blueprints-browser",
             "theme": "dark",
@@ -1110,20 +1992,371 @@
         {
             "durationMs": 0,
             "frames": 1,
+            "height": 551,
+            "kind": "png",
+            "scene": "settings-ai",
+            "theme": "dark",
+            "width": 871
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 800,
+            "kind": "png",
+            "scene": "workspace-tabs",
+            "theme": "dark",
+            "width": 1280
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 156,
+            "kind": "png",
+            "scene": "workspace-domain-chip",
+            "theme": "dark",
+            "width": 1280
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 1028,
+            "kind": "png",
+            "scene": "workspace-own-window",
+            "theme": "dark",
+            "width": 1688
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 800,
+            "kind": "png",
+            "scene": "workspace-tab-groups",
+            "theme": "dark",
+            "width": 1280
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 800,
+            "kind": "png",
+            "scene": "frames-editor",
+            "theme": "dark",
+            "width": 1280
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 800,
+            "kind": "png",
+            "scene": "symbol-editor-library",
+            "theme": "dark",
+            "width": 1280
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
             "height": 900,
             "kind": "png",
-            "scene": "ai-sim-strip",
+            "scene": "ai-per-tab",
             "theme": "dark",
             "width": 1600
         },
         {
             "durationMs": 0,
             "frames": 1,
-            "height": 752,
+            "height": 330,
             "kind": "png",
-            "scene": "settings-ai",
+            "scene": "library-sync",
             "theme": "dark",
-            "width": 871
+            "width": 1220
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 254,
+            "kind": "png",
+            "scene": "library-browser-parts",
+            "theme": "dark",
+            "width": 400
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 300,
+            "kind": "png",
+            "scene": "library-history",
+            "theme": "dark",
+            "width": 820
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 188,
+            "kind": "png",
+            "scene": "library-browser-frames",
+            "theme": "dark",
+            "width": 400
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 900,
+            "kind": "png",
+            "scene": "assembly-editor",
+            "theme": "dark",
+            "width": 1600
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 309,
+            "kind": "png",
+            "scene": "assembly-shape-tree",
+            "theme": "dark",
+            "width": 250
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 380,
+            "kind": "png",
+            "scene": "assembly-flow",
+            "theme": "dark",
+            "width": 1600
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 643,
+            "kind": "png",
+            "scene": "assembly-gizmo",
+            "theme": "dark",
+            "width": 978
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 695,
+            "kind": "png",
+            "scene": "assembly-interface",
+            "theme": "dark",
+            "width": 360
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 663,
+            "kind": "png",
+            "scene": "assembly-simulate",
+            "theme": "dark",
+            "width": 1600
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 900,
+            "kind": "png",
+            "scene": "scene-tab",
+            "theme": "dark",
+            "width": 1600
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 900,
+            "kind": "png",
+            "scene": "scene-link-lines",
+            "theme": "dark",
+            "width": 1600
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 300,
+            "kind": "png",
+            "scene": "scene-signal-interface",
+            "theme": "dark",
+            "width": 1600
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 900,
+            "kind": "png",
+            "scene": "scene-hover",
+            "theme": "dark",
+            "width": 1600
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 848,
+            "kind": "png",
+            "scene": "scene-edge-port",
+            "theme": "dark",
+            "width": 1992
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 900,
+            "kind": "png",
+            "scene": "scene-presentation",
+            "theme": "dark",
+            "width": 1600
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 643,
+            "kind": "png",
+            "scene": "starter-widgets",
+            "theme": "dark",
+            "width": 798
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 643,
+            "kind": "png",
+            "scene": "starter-sensors",
+            "theme": "dark",
+            "width": 798
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 643,
+            "kind": "png",
+            "scene": "starter-machines",
+            "theme": "dark",
+            "width": 798
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 900,
+            "kind": "png",
+            "scene": "example-garage",
+            "theme": "dark",
+            "width": 1600
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 900,
+            "kind": "png",
+            "scene": "example-carpark",
+            "theme": "dark",
+            "width": 1600
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 357,
+            "kind": "png",
+            "scene": "scene-click-operates",
+            "theme": "dark",
+            "width": 380
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 900,
+            "kind": "png",
+            "scene": "logic-sheet",
+            "theme": "dark",
+            "width": 1600
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 900,
+            "kind": "png",
+            "scene": "interface-split",
+            "theme": "dark",
+            "width": 1600
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 900,
+            "kind": "png",
+            "scene": "workspace-split-tab",
+            "theme": "dark",
+            "width": 1600
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 250,
+            "kind": "png",
+            "scene": "interface-pair",
+            "theme": "dark",
+            "width": 608
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 216,
+            "kind": "png",
+            "scene": "older-format-dialog",
+            "theme": "dark",
+            "width": 412
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 800,
+            "kind": "png",
+            "scene": "start-page",
+            "theme": "dark",
+            "width": 1280
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 800,
+            "kind": "png",
+            "scene": "run-findings",
+            "theme": "dark",
+            "width": 1280
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 240,
+            "kind": "png",
+            "scene": "scope-empty",
+            "theme": "dark",
+            "width": 1280
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 800,
+            "kind": "png",
+            "scene": "scope-add-signal",
+            "theme": "dark",
+            "width": 1280
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 900,
+            "kind": "png",
+            "scene": "link-shaft",
+            "theme": "dark",
+            "width": 1600
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 366,
+            "kind": "png",
+            "scene": "shaft-list",
+            "theme": "dark",
+            "width": 1600
         },
         {
             "durationMs": 0,
@@ -1168,7 +2401,7 @@
             "kind": "png",
             "scene": "simulation-tunable",
             "theme": "dark",
-            "width": 1302
+            "width": 1280
         },
         {
             "durationMs": 12916,
@@ -1276,7 +2509,7 @@
             "kind": "png",
             "scene": "protection-trip",
             "theme": "dark",
-            "width": 1521
+            "width": 1280
         },
         {
             "durationMs": 0,
@@ -1317,7 +2550,7 @@
         {
             "durationMs": 0,
             "frames": 1,
-            "height": 616,
+            "height": 595,
             "kind": "png",
             "scene": "doc-device-properties",
             "theme": "dark",
@@ -1425,15 +2658,6 @@
         {
             "durationMs": 0,
             "frames": 1,
-            "height": 900,
-            "kind": "png",
-            "scene": "blocks-split-view",
-            "theme": "dark",
-            "width": 1600
-        },
-        {
-            "durationMs": 0,
-            "frames": 1,
             "height": 800,
             "kind": "png",
             "scene": "parts-pushbutton-contacts",
@@ -1478,8 +2702,8 @@
         },
         {
             "durationMs": 12166,
-            "frames": 109,
-            "height": 562,
+            "frames": 107,
+            "height": 540,
             "kind": "gif",
             "scene": "place",
             "theme": "dark",
@@ -1488,34 +2712,34 @@
         {
             "durationMs": 11750,
             "frames": 99,
-            "height": 462,
+            "height": 444,
             "kind": "gif",
             "scene": "wire",
             "theme": "dark",
-            "width": 676
+            "width": 650
         },
         {
             "durationMs": 14416,
             "frames": 92,
-            "height": 472,
+            "height": 452,
             "kind": "gif",
             "scene": "bind",
             "theme": "dark",
-            "width": 528
+            "width": 506
         },
         {
             "durationMs": 11333,
             "frames": 119,
-            "height": 648,
+            "height": 264,
             "kind": "gif",
             "scene": "stardelta",
             "theme": "dark",
-            "width": 1088
+            "width": 446
         },
         {
             "durationMs": 15666,
-            "frames": 126,
-            "height": 562,
+            "frames": 125,
+            "height": 540,
             "kind": "gif",
             "scene": "blocks",
             "theme": "dark",
@@ -1523,12 +2747,12 @@
         },
         {
             "durationMs": 10500,
-            "frames": 69,
-            "height": 430,
+            "frames": 68,
+            "height": 412,
             "kind": "gif",
             "scene": "labels",
             "theme": "dark",
-            "width": 758
+            "width": 728
         },
         {
             "durationMs": 0,
@@ -1551,11 +2775,74 @@
         {
             "durationMs": 5166,
             "frames": 38,
-            "height": 534,
+            "height": 512,
             "kind": "gif",
             "scene": "destruction",
             "theme": "dark",
             "width": 1180
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 695,
+            "kind": "png",
+            "scene": "logic-component-browser",
+            "theme": "dark",
+            "width": 300
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 695,
+            "kind": "png",
+            "scene": "logic-function-blocks",
+            "theme": "dark",
+            "width": 300
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 800,
+            "kind": "png",
+            "scene": "logic-and-gate",
+            "theme": "dark",
+            "width": 1280
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 800,
+            "kind": "png",
+            "scene": "logic-clock-scope",
+            "theme": "dark",
+            "width": 1280
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 800,
+            "kind": "png",
+            "scene": "logic-numeric-displays",
+            "theme": "dark",
+            "width": 1280
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 567,
+            "kind": "png",
+            "scene": "logic-value-badge",
+            "theme": "dark",
+            "width": 974
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 800,
+            "kind": "png",
+            "scene": "logic-x-z",
+            "theme": "dark",
+            "width": 1280
         },
         {
             "durationMs": 0,
@@ -1576,6 +2863,15 @@
             "width": 1280
         },
         {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 900,
+            "kind": "png",
+            "scene": "logic-bridges",
+            "theme": "dark",
+            "width": 1600
+        },
+        {
             "durationMs": 9083,
             "frames": 92,
             "height": 760,
@@ -1587,234 +2883,9 @@
         {
             "durationMs": 0,
             "frames": 1,
-            "height": 800,
-            "kind": "png",
-            "scene": "workspace-tabs",
-            "theme": "light",
-            "width": 1280
-        },
-        {
-            "durationMs": 0,
-            "frames": 1,
-            "height": 156,
-            "kind": "png",
-            "scene": "workspace-domain-chip",
-            "theme": "light",
-            "width": 1280
-        },
-        {
-            "durationMs": 0,
-            "frames": 1,
-            "height": 1028,
-            "kind": "png",
-            "scene": "workspace-own-window",
-            "theme": "light",
-            "width": 1688
-        },
-        {
-            "durationMs": 0,
-            "frames": 1,
-            "height": 800,
-            "kind": "png",
-            "scene": "frames-editor",
-            "theme": "light",
-            "width": 1280
-        },
-        {
-            "durationMs": 0,
-            "frames": 1,
-            "height": 800,
-            "kind": "png",
-            "scene": "symbol-editor-library",
-            "theme": "light",
-            "width": 1280
-        },
-        {
-            "durationMs": 0,
-            "frames": 1,
             "height": 900,
             "kind": "png",
-            "scene": "ai-per-tab",
-            "theme": "light",
-            "width": 1600
-        },
-        {
-            "durationMs": 0,
-            "frames": 1,
-            "height": 800,
-            "kind": "png",
-            "scene": "workspace-tabs",
-            "theme": "dark",
-            "width": 1280
-        },
-        {
-            "durationMs": 0,
-            "frames": 1,
-            "height": 156,
-            "kind": "png",
-            "scene": "workspace-domain-chip",
-            "theme": "dark",
-            "width": 1280
-        },
-        {
-            "durationMs": 0,
-            "frames": 1,
-            "height": 1028,
-            "kind": "png",
-            "scene": "workspace-own-window",
-            "theme": "dark",
-            "width": 1688
-        },
-        {
-            "durationMs": 0,
-            "frames": 1,
-            "height": 800,
-            "kind": "png",
-            "scene": "frames-editor",
-            "theme": "dark",
-            "width": 1280
-        },
-        {
-            "durationMs": 0,
-            "frames": 1,
-            "height": 800,
-            "kind": "png",
-            "scene": "symbol-editor-library",
-            "theme": "dark",
-            "width": 1280
-        },
-        {
-            "durationMs": 0,
-            "frames": 1,
-            "height": 900,
-            "kind": "png",
-            "scene": "ai-per-tab",
-            "theme": "dark",
-            "width": 1600
-        },
-        {
-            "durationMs": 0,
-            "frames": 1,
-            "height": 330,
-            "kind": "png",
-            "scene": "library-sync",
-            "theme": "light",
-            "width": 1220
-        },
-        {
-            "durationMs": 0,
-            "frames": 1,
-            "height": 236,
-            "kind": "png",
-            "scene": "library-browser-parts",
-            "theme": "light",
-            "width": 400
-        },
-        {
-            "durationMs": 0,
-            "frames": 1,
-            "height": 300,
-            "kind": "png",
-            "scene": "library-history",
-            "theme": "light",
-            "width": 820
-        },
-        {
-            "durationMs": 0,
-            "frames": 1,
-            "height": 156,
-            "kind": "png",
-            "scene": "library-browser-frames",
-            "theme": "light",
-            "width": 400
-        },
-        {
-            "durationMs": 0,
-            "frames": 1,
-            "height": 330,
-            "kind": "png",
-            "scene": "library-sync",
-            "theme": "dark",
-            "width": 1220
-        },
-        {
-            "durationMs": 0,
-            "frames": 1,
-            "height": 236,
-            "kind": "png",
-            "scene": "library-browser-parts",
-            "theme": "dark",
-            "width": 400
-        },
-        {
-            "durationMs": 0,
-            "frames": 1,
-            "height": 300,
-            "kind": "png",
-            "scene": "library-history",
-            "theme": "dark",
-            "width": 820
-        },
-        {
-            "durationMs": 0,
-            "frames": 1,
-            "height": 156,
-            "kind": "png",
-            "scene": "library-browser-frames",
-            "theme": "dark",
-            "width": 400
-        },
-        {
-            "durationMs": 0,
-            "frames": 1,
-            "height": 900,
-            "kind": "png",
-            "scene": "assembly-editor",
-            "theme": "light",
-            "width": 1600
-        },
-        {
-            "durationMs": 0,
-            "frames": 1,
-            "height": 309,
-            "kind": "png",
-            "scene": "assembly-shape-tree",
-            "theme": "light",
-            "width": 250
-        },
-        {
-            "durationMs": 0,
-            "frames": 1,
-            "height": 380,
-            "kind": "png",
-            "scene": "assembly-flow",
-            "theme": "light",
-            "width": 1600
-        },
-        {
-            "durationMs": 0,
-            "frames": 1,
-            "height": 643,
-            "kind": "png",
-            "scene": "assembly-gizmo",
-            "theme": "light",
-            "width": 978
-        },
-        {
-            "durationMs": 0,
-            "frames": 1,
-            "height": 695,
-            "kind": "png",
-            "scene": "assembly-interface",
-            "theme": "light",
-            "width": 360
-        },
-        {
-            "durationMs": 0,
-            "frames": 1,
-            "height": 663,
-            "kind": "png",
-            "scene": "assembly-simulate",
+            "scene": "blocks-split-view",
             "theme": "light",
             "width": 1600
         },
@@ -1823,80 +2894,8 @@
             "frames": 1,
             "height": 900,
             "kind": "png",
-            "scene": "assembly-editor",
+            "scene": "blocks-split-view",
             "theme": "dark",
-            "width": 1600
-        },
-        {
-            "durationMs": 0,
-            "frames": 1,
-            "height": 309,
-            "kind": "png",
-            "scene": "assembly-shape-tree",
-            "theme": "dark",
-            "width": 250
-        },
-        {
-            "durationMs": 0,
-            "frames": 1,
-            "height": 380,
-            "kind": "png",
-            "scene": "assembly-flow",
-            "theme": "dark",
-            "width": 1600
-        },
-        {
-            "durationMs": 0,
-            "frames": 1,
-            "height": 643,
-            "kind": "png",
-            "scene": "assembly-gizmo",
-            "theme": "dark",
-            "width": 978
-        },
-        {
-            "durationMs": 0,
-            "frames": 1,
-            "height": 695,
-            "kind": "png",
-            "scene": "assembly-interface",
-            "theme": "dark",
-            "width": 360
-        },
-        {
-            "durationMs": 0,
-            "frames": 1,
-            "height": 663,
-            "kind": "png",
-            "scene": "assembly-simulate",
-            "theme": "dark",
-            "width": 1600
-        },
-        {
-            "durationMs": 0,
-            "frames": 1,
-            "height": 216,
-            "kind": "png",
-            "scene": "older-format-dialog",
-            "theme": "light",
-            "width": 412
-        },
-        {
-            "durationMs": 0,
-            "frames": 1,
-            "height": 216,
-            "kind": "png",
-            "scene": "older-format-dialog",
-            "theme": "dark",
-            "width": 412
-        },
-        {
-            "durationMs": 0,
-            "frames": 1,
-            "height": 900,
-            "kind": "png",
-            "scene": "logic-sheet",
-            "theme": "light",
             "width": 1600
         },
         {
@@ -1904,88 +2903,34 @@
             "frames": 1,
             "height": 900,
             "kind": "png",
-            "scene": "interface-split",
+            "scene": "ai-sim-strip",
             "theme": "light",
             "width": 1600
         },
         {
             "durationMs": 0,
             "frames": 1,
-            "height": 900,
+            "height": 1351,
             "kind": "png",
-            "scene": "workspace-split-tab",
-            "theme": "light",
-            "width": 1600
-        },
-        {
-            "durationMs": 0,
-            "frames": 1,
-            "height": 250,
-            "kind": "png",
-            "scene": "interface-pair",
-            "theme": "light",
-            "width": 608
-        },
-        {
-            "durationMs": 0,
-            "frames": 1,
-            "height": 695,
-            "kind": "png",
-            "scene": "logic-component-browser",
-            "theme": "light",
-            "width": 300
-        },
-        {
-            "durationMs": 0,
-            "frames": 1,
-            "height": 695,
-            "kind": "png",
-            "scene": "logic-function-blocks",
-            "theme": "light",
-            "width": 300
-        },
-        {
-            "durationMs": 0,
-            "frames": 1,
-            "height": 800,
-            "kind": "png",
-            "scene": "logic-and-gate",
+            "scene": "symbol-editor",
             "theme": "light",
             "width": 1280
         },
         {
             "durationMs": 0,
             "frames": 1,
-            "height": 800,
+            "height": 258,
             "kind": "png",
-            "scene": "logic-clock-scope",
+            "scene": "symbol-editor-new-part",
             "theme": "light",
-            "width": 1280
+            "width": 420
         },
         {
             "durationMs": 0,
             "frames": 1,
-            "height": 800,
+            "height": 1351,
             "kind": "png",
-            "scene": "logic-numeric-displays",
-            "theme": "light",
-            "width": 1280
-        },
-        {
-            "durationMs": 0,
-            "frames": 1,
-            "height": 567,
-            "kind": "png",
-            "scene": "logic-value-badge",
-            "theme": "light",
-            "width": 974
-        },
-        {
-            "durationMs": 0,
-            "frames": 1,
-            "height": 800,
-            "kind": "png",
-            "scene": "logic-x-z",
+            "scene": "symbol-editor-rules",
             "theme": "light",
             "width": 1280
         },
@@ -1994,608 +2939,40 @@
             "frames": 1,
             "height": 900,
             "kind": "png",
-            "scene": "logic-bridges",
-            "theme": "light",
-            "width": 1600
-        },
-        {
-            "durationMs": 0,
-            "frames": 1,
-            "height": 900,
-            "kind": "png",
-            "scene": "logic-sheet",
+            "scene": "ai-sim-strip",
             "theme": "dark",
             "width": 1600
         },
         {
             "durationMs": 0,
             "frames": 1,
-            "height": 900,
+            "height": 1351,
             "kind": "png",
-            "scene": "interface-split",
-            "theme": "dark",
-            "width": 1600
-        },
-        {
-            "durationMs": 0,
-            "frames": 1,
-            "height": 900,
-            "kind": "png",
-            "scene": "workspace-split-tab",
-            "theme": "dark",
-            "width": 1600
-        },
-        {
-            "durationMs": 0,
-            "frames": 1,
-            "height": 250,
-            "kind": "png",
-            "scene": "interface-pair",
-            "theme": "dark",
-            "width": 608
-        },
-        {
-            "durationMs": 0,
-            "frames": 1,
-            "height": 695,
-            "kind": "png",
-            "scene": "logic-component-browser",
-            "theme": "dark",
-            "width": 300
-        },
-        {
-            "durationMs": 0,
-            "frames": 1,
-            "height": 695,
-            "kind": "png",
-            "scene": "logic-function-blocks",
-            "theme": "dark",
-            "width": 300
-        },
-        {
-            "durationMs": 0,
-            "frames": 1,
-            "height": 800,
-            "kind": "png",
-            "scene": "logic-and-gate",
+            "scene": "symbol-editor",
             "theme": "dark",
             "width": 1280
         },
         {
             "durationMs": 0,
             "frames": 1,
-            "height": 800,
+            "height": 258,
             "kind": "png",
-            "scene": "logic-clock-scope",
+            "scene": "symbol-editor-new-part",
             "theme": "dark",
-            "width": 1280
+            "width": 420
         },
         {
             "durationMs": 0,
             "frames": 1,
-            "height": 800,
+            "height": 1351,
             "kind": "png",
-            "scene": "logic-numeric-displays",
-            "theme": "dark",
-            "width": 1280
-        },
-        {
-            "durationMs": 0,
-            "frames": 1,
-            "height": 567,
-            "kind": "png",
-            "scene": "logic-value-badge",
-            "theme": "dark",
-            "width": 974
-        },
-        {
-            "durationMs": 0,
-            "frames": 1,
-            "height": 800,
-            "kind": "png",
-            "scene": "logic-x-z",
-            "theme": "dark",
-            "width": 1280
-        },
-        {
-            "durationMs": 0,
-            "frames": 1,
-            "height": 900,
-            "kind": "png",
-            "scene": "logic-bridges",
-            "theme": "dark",
-            "width": 1600
-        },
-        {
-            "durationMs": 0,
-            "frames": 1,
-            "height": 900,
-            "kind": "png",
-            "scene": "scene-tab",
-            "theme": "light",
-            "width": 1600
-        },
-        {
-            "durationMs": 0,
-            "frames": 1,
-            "height": 900,
-            "kind": "png",
-            "scene": "scene-link-lines",
-            "theme": "light",
-            "width": 1600
-        },
-        {
-            "durationMs": 0,
-            "frames": 1,
-            "height": 300,
-            "kind": "png",
-            "scene": "scene-signal-interface",
-            "theme": "light",
-            "width": 1600
-        },
-        {
-            "durationMs": 0,
-            "frames": 1,
-            "height": 900,
-            "kind": "png",
-            "scene": "scene-hover",
-            "theme": "light",
-            "width": 1600
-        },
-        {
-            "durationMs": 0,
-            "frames": 1,
-            "height": 848,
-            "kind": "png",
-            "scene": "scene-edge-port",
-            "theme": "light",
-            "width": 1992
-        },
-        {
-            "durationMs": 0,
-            "frames": 1,
-            "height": 514,
-            "kind": "png",
-            "scene": "scene-presentation",
-            "theme": "light",
-            "width": 1600
-        },
-        {
-            "durationMs": 0,
-            "frames": 1,
-            "height": 900,
-            "kind": "png",
-            "scene": "scene-tab",
-            "theme": "dark",
-            "width": 1600
-        },
-        {
-            "durationMs": 0,
-            "frames": 1,
-            "height": 900,
-            "kind": "png",
-            "scene": "scene-link-lines",
-            "theme": "dark",
-            "width": 1600
-        },
-        {
-            "durationMs": 0,
-            "frames": 1,
-            "height": 300,
-            "kind": "png",
-            "scene": "scene-signal-interface",
-            "theme": "dark",
-            "width": 1600
-        },
-        {
-            "durationMs": 0,
-            "frames": 1,
-            "height": 900,
-            "kind": "png",
-            "scene": "scene-hover",
-            "theme": "dark",
-            "width": 1600
-        },
-        {
-            "durationMs": 0,
-            "frames": 1,
-            "height": 848,
-            "kind": "png",
-            "scene": "scene-edge-port",
-            "theme": "dark",
-            "width": 1992
-        },
-        {
-            "durationMs": 0,
-            "frames": 1,
-            "height": 514,
-            "kind": "png",
-            "scene": "scene-presentation",
-            "theme": "dark",
-            "width": 1600
-        },
-        {
-            "durationMs": 0,
-            "frames": 1,
-            "height": 1000,
-            "kind": "png",
-            "scene": "exercise-teacher",
-            "theme": "light",
-            "width": 1600
-        },
-        {
-            "durationMs": 0,
-            "frames": 1,
-            "height": 1000,
-            "kind": "png",
-            "scene": "exercise-teacher",
-            "theme": "dark",
-            "width": 1600
-        },
-        {
-            "durationMs": 0,
-            "frames": 1,
-            "height": 900,
-            "kind": "png",
-            "scene": "exercise-student",
-            "theme": "light",
-            "width": 1600
-        },
-        {
-            "durationMs": 0,
-            "frames": 1,
-            "height": 900,
-            "kind": "png",
-            "scene": "exercise-student",
-            "theme": "dark",
-            "width": 1600
-        },
-        {
-            "durationMs": 0,
-            "frames": 1,
-            "height": 110,
-            "kind": "png",
-            "scene": "exercise-grading",
-            "theme": "light",
-            "width": 860
-        },
-        {
-            "durationMs": 0,
-            "frames": 1,
-            "height": 110,
-            "kind": "png",
-            "scene": "exercise-grading",
-            "theme": "dark",
-            "width": 860
-        },
-        {
-            "durationMs": 0,
-            "frames": 1,
-            "height": 900,
-            "kind": "png",
-            "scene": "plc-hardware",
-            "theme": "light",
-            "width": 1600
-        },
-        {
-            "durationMs": 0,
-            "frames": 1,
-            "height": 900,
-            "kind": "png",
-            "scene": "plc-hardware",
-            "theme": "dark",
-            "width": 1600
-        },
-        {
-            "durationMs": 0,
-            "frames": 1,
-            "height": 504,
-            "kind": "png",
-            "scene": "plc-cpu-menu",
-            "theme": "light",
-            "width": 480
-        },
-        {
-            "durationMs": 0,
-            "frames": 1,
-            "height": 504,
-            "kind": "png",
-            "scene": "plc-cpu-menu",
-            "theme": "dark",
-            "width": 480
-        },
-        {
-            "durationMs": 0,
-            "frames": 1,
-            "height": 900,
-            "kind": "png",
-            "scene": "plc-program-sheet",
-            "theme": "light",
-            "width": 1600
-        },
-        {
-            "durationMs": 0,
-            "frames": 1,
-            "height": 900,
-            "kind": "png",
-            "scene": "plc-program-sheet",
-            "theme": "dark",
-            "width": 1600
-        },
-        {
-            "durationMs": 0,
-            "frames": 1,
-            "height": 340,
-            "kind": "png",
-            "scene": "plc-symbol-table",
-            "theme": "light",
-            "width": 1600
-        },
-        {
-            "durationMs": 0,
-            "frames": 1,
-            "height": 340,
-            "kind": "png",
-            "scene": "plc-symbol-table",
-            "theme": "dark",
-            "width": 1600
-        },
-        {
-            "durationMs": 0,
-            "frames": 1,
-            "height": 1000,
-            "kind": "png",
-            "scene": "plc-monitor",
-            "theme": "light",
-            "width": 1600
-        },
-        {
-            "durationMs": 0,
-            "frames": 1,
-            "height": 1000,
-            "kind": "png",
-            "scene": "plc-monitor",
-            "theme": "dark",
-            "width": 1600
-        },
-        {
-            "durationMs": 0,
-            "frames": 1,
-            "height": 1000,
-            "kind": "png",
-            "scene": "plc-forcing",
-            "theme": "light",
-            "width": 1600
-        },
-        {
-            "durationMs": 0,
-            "frames": 1,
-            "height": 1000,
-            "kind": "png",
-            "scene": "plc-forcing",
-            "theme": "dark",
-            "width": 1600
-        },
-        {
-            "durationMs": 0,
-            "frames": 1,
-            "height": 156,
-            "kind": "png",
-            "scene": "plc-ribbon-simulation",
-            "theme": "light",
-            "width": 1600
-        },
-        {
-            "durationMs": 0,
-            "frames": 1,
-            "height": 156,
-            "kind": "png",
-            "scene": "plc-ribbon-simulation",
-            "theme": "dark",
-            "width": 1600
-        },
-        {
-            "durationMs": 0,
-            "frames": 1,
-            "height": 192,
-            "kind": "png",
-            "scene": "plc-scope",
-            "theme": "light",
-            "width": 1600
-        },
-        {
-            "durationMs": 0,
-            "frames": 1,
-            "height": 192,
-            "kind": "png",
-            "scene": "plc-scope",
-            "theme": "dark",
-            "width": 1600
-        },
-        {
-            "durationMs": 0,
-            "frames": 1,
-            "height": 323,
-            "kind": "png",
-            "scene": "plc-io-list",
-            "theme": "light",
-            "width": 1516
-        },
-        {
-            "durationMs": 0,
-            "frames": 1,
-            "height": 323,
-            "kind": "png",
-            "scene": "plc-io-list",
-            "theme": "dark",
-            "width": 1516
-        },
-        {
-            "durationMs": 0,
-            "frames": 1,
-            "height": 156,
-            "kind": "png",
-            "scene": "grafcet-ribbon",
-            "theme": "light",
-            "width": 1600
-        },
-        {
-            "durationMs": 0,
-            "frames": 1,
-            "height": 1120,
-            "kind": "png",
-            "scene": "grafcet-chart",
-            "theme": "light",
-            "width": 1292
-        },
-        {
-            "durationMs": 0,
-            "frames": 1,
-            "height": 1120,
-            "kind": "png",
-            "scene": "grafcet-monitor",
-            "theme": "light",
-            "width": 1292
-        },
-        {
-            "durationMs": 0,
-            "frames": 1,
-            "height": 202,
-            "kind": "png",
-            "scene": "grafcet-step-menu",
-            "theme": "light",
-            "width": 541
-        },
-        {
-            "durationMs": 0,
-            "frames": 1,
-            "height": 255,
-            "kind": "png",
-            "scene": "grafcet-transition-menu",
-            "theme": "light",
-            "width": 483
-        },
-        {
-            "durationMs": 0,
-            "frames": 1,
-            "height": 220,
-            "kind": "png",
-            "scene": "grafcet-scope",
-            "theme": "light",
-            "width": 1600
-        },
-        {
-            "durationMs": 0,
-            "frames": 1,
-            "height": 560,
-            "kind": "png",
-            "scene": "st-editor",
-            "theme": "light",
-            "width": 1280
-        },
-        {
-            "durationMs": 0,
-            "frames": 1,
-            "height": 325,
-            "kind": "png",
-            "scene": "st-block",
-            "theme": "light",
-            "width": 672
-        },
-        {
-            "durationMs": 0,
-            "frames": 1,
-            "height": 560,
-            "kind": "png",
-            "scene": "st-editor-monitor",
-            "theme": "light",
-            "width": 1280
-        },
-        {
-            "durationMs": 0,
-            "frames": 1,
-            "height": 156,
-            "kind": "png",
-            "scene": "grafcet-ribbon",
-            "theme": "dark",
-            "width": 1600
-        },
-        {
-            "durationMs": 0,
-            "frames": 1,
-            "height": 1120,
-            "kind": "png",
-            "scene": "grafcet-chart",
-            "theme": "dark",
-            "width": 1292
-        },
-        {
-            "durationMs": 0,
-            "frames": 1,
-            "height": 1120,
-            "kind": "png",
-            "scene": "grafcet-monitor",
-            "theme": "dark",
-            "width": 1292
-        },
-        {
-            "durationMs": 0,
-            "frames": 1,
-            "height": 202,
-            "kind": "png",
-            "scene": "grafcet-step-menu",
-            "theme": "dark",
-            "width": 541
-        },
-        {
-            "durationMs": 0,
-            "frames": 1,
-            "height": 255,
-            "kind": "png",
-            "scene": "grafcet-transition-menu",
-            "theme": "dark",
-            "width": 483
-        },
-        {
-            "durationMs": 0,
-            "frames": 1,
-            "height": 220,
-            "kind": "png",
-            "scene": "grafcet-scope",
-            "theme": "dark",
-            "width": 1600
-        },
-        {
-            "durationMs": 0,
-            "frames": 1,
-            "height": 560,
-            "kind": "png",
-            "scene": "st-editor",
-            "theme": "dark",
-            "width": 1280
-        },
-        {
-            "durationMs": 0,
-            "frames": 1,
-            "height": 325,
-            "kind": "png",
-            "scene": "st-block",
-            "theme": "dark",
-            "width": 672
-        },
-        {
-            "durationMs": 0,
-            "frames": 1,
-            "height": 560,
-            "kind": "png",
-            "scene": "st-editor-monitor",
+            "scene": "symbol-editor-rules",
             "theme": "dark",
             "width": 1280
         }
     ],
     "generator": "DocMediaGenerator",
     "language": "de",
-    "skipped": [
-    ],
-    "version": "0.8.0"
+    "skipped": [],
+    "version": "0.21.0"
 }

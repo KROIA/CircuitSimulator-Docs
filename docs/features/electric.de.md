@@ -27,7 +27,7 @@ Zeichnen Sie die Steuerung, drücken Sie ++space++ und bedienen Sie sie mit der 
 
 ### Was Sie damit bauen
 
-Selbsthaltungen mit Schützen, Stern-Dreieck-Anläufe mit Zeitrelais, Leuchtmelder-Schaltungen, Schutz mit FI-Schutzschaltern und Motorschutzrelais und Leistungsmessung an Wechselspannung. Kombinieren Sie sie auf demselben Blatt mit [digitaler Logik](logic.md).
+Selbsthaltungen mit Schützen, Stern-Dreieck-Anläufe mit Zeitrelais, Leuchtmelder-Schaltungen, Schutz mit FI-Schutzschaltern und Motorschutzrelais und Leistungsmessung an Wechselspannung. Kombinieren Sie sie mit [digitaler Logik](logic.md) auf Logik-Blättern, verbunden über Schnittstellenpaare.
 
 </div>
 <figure class="feature-media" markdown="span">

@@ -47,7 +47,7 @@ Ein ganzes Blatt speichern Sie über einen Rechtsklick auf seinen Tab oder auf s
 
 ## 4. Die Vorlage wieder einfügen
 
-Klicken Sie auf Ihre Kachel und setzen Sie die Vorlage neben die erste Schaltung. Achten Sie auf die Kennzeichen: Die Kopie heißt **S3**, **S4** und **K2**, weil S1, S2 und K1 schon vergeben sind. Beim Einfügen nummeriert Circuit Simulator die Betriebsmittelkennzeichen immer neu; Netznamen und Potenziale bleiben, wie sie sind.
+Klicken Sie auf Ihre Kachel und setzen Sie die Vorlage neben die erste Schaltung. Achten Sie auf die BMK: Die Kopie heißt **S3**, **S4** und **K2**, weil S1, S2 und K1 schon vergeben sind. Beim Einfügen nummeriert Circuit Simulator die Betriebsmittelkennzeichen immer neu; Netznamen und Potenziale bleiben, wie sie sind.
 
 Jedes Einfügen ist ein eigener Rückgängig-Schritt. Mit **Strg+Z** nehmen Sie es zurück.
 
@@ -67,6 +67,6 @@ Jede eigene Vorlage ist eine `*.csim`-Datei im Ordner `Blueprints` Ihres Datenor
 
 ## Mit dem KI-Assistenten
 
-Im Bearbeitungsmodus kann der KI-Assistent die Vorlagen auflisten und verwenden. Bitten Sie ihn zum Beispiel: *„Beginne eine neue Seite mit der Drehstromeinspeisung und zeichne darauf einen Direktstarter für einen Motor.“*
+Darf er ändern, kann der KI-Assistent die Vorlagen auflisten und verwenden. Bitten Sie ihn zum Beispiel: *„Beginne eine neue Seite mit der Drehstromeinspeisung und zeichne darauf einen Direktstarter für einen Motor.“*
 
 Siehe auch: [Referenz → KI-Werkzeuge](../reference/ai-tools.md).

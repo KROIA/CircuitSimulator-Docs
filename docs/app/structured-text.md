@@ -41,7 +41,9 @@ The editor shows the selected ST block. Its name and CPU are at the top, for exa
 
 - **Colours** mark keywords, types, functions, numbers and times, comments, operands of the CPU and steps.
 - **Completion:** type two letters or a `.`, or press ++ctrl+space++. The list has the keywords, the symbols of the CPU, its free channel addresses, its steps, and the local variables and function blocks of the block with their outputs (`DryRun`, `DryRun.Q`, `DryRun.ET`). ++enter++ or ++tab++ takes the entry.
-- **Checks:** 0.3 s after you stop typing, the editor checks the code. A wavy line marks the place, red for an error and amber for a warning, and the line number gets a dot. Point at it to read the message. Only the first syntax error is shown.
+- **Checks:** 0.3 s after you stop typing, the editor checks the code. A wavy line marks the place, red for an error and amber for a warning, and the line number gets a dot. Point at it to read the message. Only the first syntax error is shown. The first finding is also written under the code (*Line 3: ...*, errors first); click it to put the cursor there. **GRAFCET / ST → Check ST** runs the same check at once.
+- **Addresses without `%`:** an address typed as `I0.1` is stored as `%I0.1` when the code is applied; the status bar lists what it changed.
+- **An empty editor** says how to begin: select or double-click an ST block, or make one with **GRAFCET / ST → New ST Block**.
 
 ### Applying code
 
@@ -54,7 +56,7 @@ The code goes into the block when you:
 
 Each apply is one undo step, so ++ctrl+z++ takes it back.
 
-The editor is read-only, with a note at the top, while the simulation runs, without the **PLC** feature, while the project is view-only, and for a student when the block or its sheet is locked in the exercise. On a sheet without a CPU you can type, but the code is not checked.
+The editor is read-only, with a note at the top, while the simulation runs, without the **PLC** feature (a student copy of an exercise needs none), while the project is view-only, and for a student when the block or its sheet is locked in the exercise. On a sheet without a CPU you can type, but the code is not checked.
 
 ++f1++ in the ST editor, or with an ST block selected on the sheet, opens this page.
 
@@ -126,7 +128,7 @@ Fix the code, then switch the CPU to STOP and back to RUN, or start the simulati
 
 - Each line of the ST editor shows its value after the last scan, for example `= 42.5`. A BOOL shows as `TRUE` or `FALSE`. An assignment shows the value it wrote; a line that calls a function block instance, such as `DryRun(IN := ..., PT := T#10s);`, shows the instance's main output (`Q`; `QU` for CTUD, `Q1` for SR and RS), not the last input it set. When the line did not run in the last scan, for example the other branch of an IF, it keeps the value of the scan it last ran in, drawn grey; a line that has not run since the start shows no value.
 - The ST block on the sheet shows **RUN** or **STOP** in its top right corner.
-- Right-click an operand in the editor. The menu names the operand in the CPU's notation, for example for `Ack`: **Force A1.%I0.0** (a bit to the opposite of its value, a word at its value), **Unforce A1.%I0.0** and **Add A1.%I0.0 to Scope**. Only inputs and outputs can be forced. Local variables cannot be forced and cannot go to the Scope; their values show only in the editor.
+- Right-click an operand in the editor. The menu names the operand in the CPU's notation, for example for `Ack`: **Force Ack (%I0.0)** (a bit to the opposite of its value, a word at its value), **Unforce Ack (%I0.0)** and **Add A1.%I0.0 to Scope**. Only inputs and outputs can be forced. **Add ... to Scope** is in the menu while the simulation is stopped too; the lane fills from the next start. Local variables cannot be forced and cannot go to the Scope; their values show only in the editor.
 
 <figure markdown="span">
   ![The ST editor while the simulation runs: each line shows its value; the lines of the branch that did not run are grey](../assets/media/light/st-editor-monitor.png){ width="800" }
@@ -177,7 +179,7 @@ On the command line, `CircuitSimCli --project :/examples/plc-tank.csim --test :/
 |---|---|---|
 | The editor shows *No ST block* | No ST block is selected. | Double-click an ST block on a program sheet. |
 | You can't type in the editor | The simulation runs, the licence has no **PLC** feature, the project is view-only, or the block is locked in an exercise. | Read the note at the top of the editor. |
-| The code has no marks although it is wrong | The sheet belongs to no CPU, so the code is not checked. | Make the program sheet with **New PLC Program** on the CPU. |
+| The code has no marks although it is wrong | The sheet belongs to no CPU, so the code is not checked. | Make the program sheet with **New PLC Program Sheet** in the context menu of the CPU. |
 | The CPU goes to STOP and the block shows a STOP badge in the warning colour | A loop did not end (scan budget). | Fix the loop at the line in **Messages**; switch the CPU to STOP and back to RUN. |
 | The simulation does not start; **Messages** names the block | A check failed. | Fix the line and column that the message names. |
 

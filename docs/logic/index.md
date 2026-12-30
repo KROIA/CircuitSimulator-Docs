@@ -54,4 +54,4 @@ The logic domain simulates digital circuits event by event: gates, flip-flops, c
 
 - [Logic parts](parts.md): every logic part with its inputs, outputs and parameters.
 - [Scope and timing diagram](../app/scope-and-timing-diagram.md): record logic signals over time.
-- [PLC](../plc/index.md): a PLC CPU with I/O modules and its program in Ladder or FBD. GRAFCET is planned ([Roadmap](../roadmap.md)).
+- [PLC](../plc/index.md): a PLC CPU with I/O modules and its program in Ladder, FBD, GRAFCET or Structured Text.

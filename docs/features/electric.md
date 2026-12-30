@@ -15,7 +15,7 @@ Build the control circuit, press ++space++ and operate it with the mouse. Contac
 
 - **Operate it live**: hold a push button and watch the contactor pull in and its contacts change. Wire colours show each potential, moving dots show the current.
 - **AC and DC**: single and three phase (L1, L2, L3, N, PE) and DC (DC+ and M).
-- **Real control devices**: push buttons, switches, selector and key switches, sensors, contactors and relays with linked contacts, timers.
+- **Real control devices**: push buttons, switches, selector and key switches, sensors, contactors and relays with bound contacts, timers.
 - **Loads**: lamps in several colours, motors (one phase, three phase and DC) with speed, resistors, coils and capacitors.
 - **Protection that trips**: fuses, circuit breakers, RCDs, overload relays and motor protection switches.
 - **Measure everything**: voltmeter, ammeter, P/Q/S power, phasors, the scope and the timing diagram.
@@ -27,7 +27,7 @@ Build the control circuit, press ++space++ and operate it with the mouse. Contac
 
 ### What you can build
 
-Self-holding contactor circuits, star-delta starters with a timer, lamp circuits, protection with RCDs and overload relays, and AC power measurement. Mix them with [digital logic](logic.md) on the same sheet.
+Self-holding contactor circuits, star-delta starters with a timer, lamp circuits, protection with RCDs and overload relays, and AC power measurement. Combine them with [digital logic](logic.md) on Logic sheets, joined by interface pairs.
 
 </div>
 <figure class="feature-media" markdown="span">

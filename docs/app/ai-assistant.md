@@ -5,44 +5,58 @@ description: "Turn on the optional AI assistant, choose a provider, ask about yo
 
 # Working with the AI assistant
 
-Circuit Simulator has an optional AI assistant. You ask it about your project in a chat panel. In edit mode it can also build and change circuits. You always decide whether its changes stay.
+Circuit Simulator has an optional AI assistant. You ask it about your project in a chat panel. When it **may edit**, it can also build and change circuits. You always decide whether its changes stay.
 
 The assistant is **off by default**. While it is off, Circuit Simulator makes no connection for it.
 
 ## 1. Choose a provider
 
-1. Open **Settings → AI assistant** and tick **Enable the AI assistant**.
-2. In the ribbon, open **Tools → AI → AI Settings** (German: *Werkzeuge → KI → KI-Einstellungen*).
-3. Choose one of three providers:
+The first time, choose **Tools › AI Assistant...** in the menu (German *Werkzeuge › KI-Assistent...*), or **Set Up the Assistant...** in the empty chat. The guided setup **Set Up the AI Assistant** has three steps:
+
+1. **License**: the assistant needs a license file with the AI feature. **Open License...** shows the license page (also **Help › License...**).
+2. **Provider**: choose which AI answers and press **Test Connection**. It asks the provider once whether it answers, sends no prompt and tells you what is missing (for example *Is Ollama running?* or a model to pull).
+3. **Mode**: **Read only** or **May edit** (see section 2).
+
+**Open the Chat** turns the assistant on with these choices and opens the AI chat. After that, **Tools › AI Assistant...** just shows the chat.
+
+To change the provider later, open **Tools → AI → AI Settings** in the ribbon (German *Werkzeuge → KI → KI-Einstellungen*) or the gear button above the chat. The **Tools → AI** group and the AI entries of the Tools menu are shown while the assistant is on. **Settings → AI assistant** holds the switch **Enable the AI assistant**, the mode and the limits per request; **Provider settings...** there opens the AI Settings too. The three providers:
+
    - **Ollama (local models)**: runs on your computer. Install [Ollama](https://ollama.com), then pull a model, for example `ollama pull qwen3`. Choose it in the **Model** list. Circuit Simulator asks Ollama for a large enough context (up to 65,536 tokens). If the model is too slow or does not load, set a smaller **Context limit** on the **Context** tab (at least about 16,000).
    - **Claude subscription (Claude Code login)**: install Claude Code, run `claude` once in a terminal and log in. No key is needed.
    - **OpenAI-compatible server**: LM Studio, llama.cpp, vLLM or a hosted service. Enter the address, the model and, if needed, the API key.
-4. Click **Apply**.
+
+In the AI Settings, click **Apply** when you are done.
 
 **API keys** are stored encrypted for your Windows user in `QtLLM\credentials.json` in the settings folder. They are never stored in the settings file or in a project. The environment variable `OPENAI_API_KEY` wins over the stored key.
 
-## 2. Read-only and edit mode
+## 2. Read only or May edit
 
-- **Read-only** (default, German *Nur lesen*): the assistant reads and explains the project, points at parts on the sheet and runs private simulations.
-- **Edit Mode** (German *Bearbeitungsmodus*): it also places, connects and changes parts, adds sheets and can control your simulation.
+- **Read only** (default, German *Nur lesen*): the assistant reads and explains the project, points at parts on the sheet and runs private simulations. It changes nothing.
+- **May edit** (German *Darf ändern*): it also places, connects and changes parts, adds sheets and can control your simulation. Its changes wait for your **Accept**.
 
-Switch with the **Edit Mode** button in **Tools → AI**.
+Switch at the top of the AI chat (**The assistant:** *Read only* / *May edit*), or with **AI May Edit** (German *KI darf ändern*) in **Tools → AI** or the Tools menu.
 
 ## 3. Ask a question
 
-Open **AI Chat** (German *KI-Chat*). Ask, for example: *"Why does K1 not stay on after I release S2?"* The assistant reads the netlist and the check messages and answers. When it names a part, it can open the sheet and make the part pulse.
+Open **AI Chat** (German *KI-Chat*). An empty chat offers three example requests for the open editor; a click puts one into the input. Ask, for example: *"Why does K1 not stay on after I release S2?"* The assistant reads the netlist and the check messages and answers. When it names a part, it can open the sheet and make the part pulse. Below each answer a line shows how long it took and how many tokens it used (or the cost).
+
+In the **Messages** panel, right-click a message and choose **Ask the AI About This Message** to ask about a check finding.
+
+To keep a conversation, use **Save Conversation**: as text with formatting (`.md`), or as JSON with the tool log for a bug report.
 
 ## 4. Let it build a circuit
 
-1. Start a new project and switch to **Edit Mode**.
+1. Start a new project and switch the assistant to **May edit**.
 2. Ask: *"Create a motor self-holding circuit: motor 230 V AC, control 24 V DC."*
 3. The assistant places the parts in current paths, connects them, runs the check and tests the circuit with a private simulation.
-4. All its changes form one **AI edit** (German *KI-Änderung*). The **AI edit bar** above the sheets counts what was added, changed and removed. On the sheet, added parts are outlined in green, changed ones in blue, removed ones dashed.
+4. All its changes form one **AI edit** (German *KI-Änderung*). The **AI edit bar** above the sheets counts what was added, changed and removed and says what waits for your decision. On the sheet, added parts are outlined in green, changed ones in blue, removed ones dashed.
 5. Click **Show Changes** to visit each change, then **Accept** (*Übernehmen*) or **Reject** (*Verwerfen*).
 
-Accept makes the whole AI edit one undo step. Reject puts the project back exactly as before.
+Accept makes the whole AI edit one undo step. Reject puts the project back exactly as before; the status bar then offers **Restore** for a while, until you change the project again.
 
-While an AI edit is pending, you cannot edit, undo, simulate or open, close or save files. Accept or reject first.
+While the assistant is still working, **Accept** stays greyed out. **Reject** asks first and offers **Stop and Discard**.
+
+Until you accept or reject an AI edit, you cannot edit, undo, save or simulate the project.
 
 ![The AI edit bar with the overlay](../assets/media/light/ai-edit-bar.png)
 
@@ -79,6 +93,8 @@ Each tab has its own conversation. Some work belongs to another editor, so the a
 
 - a part, frame or library tab: the tab does the task and its answer comes back as one line, *Result from "…": …*;
 - a **scene** (a new one or one of the project), an **assembly** of the project (a new one, an existing one or an assembly file) or the **PLC program sheet** of a CPU: the tab works on the task and then **reports back** (German *Bericht*). The app goes back to the first tab, its chat shows *Report from "…": …*, and the first tab goes on with its task.
+
+While tasks are handed on, a strip at the top of the chat shows the chain. **Stop All** stops the assistant in every tab of the chain. A tab that got a task shows *Task from …*, and **Back to …** takes you to the tab that handed it.
 
 Example: on the PLC program sheet of the pedestrian crossing you ask *"Make a scene with a road, a car light and a pedestrian light that follow the program."* The program sheet hands the scene to a new scene tab. The scene assistant draws the road, hands a custom pedestrian light to a new Assembly tab, places the parts when that tab reports back and links them to the PLC outputs. Then it reports to the program sheet.
 

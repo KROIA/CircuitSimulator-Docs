@@ -25,7 +25,7 @@ Lengths are in mm and angles in degrees. The y axis points down.
 3. **Insert → Rectangle**: draw a long thin arm to the right of the post. Name it `Arm`.
 4. **Insert → Ellipse**: draw a small lamp on the post. Name it `Lamp`.
 
-Give every shape that moves a name. The flow finds shapes by their name.
+Each new shape gets a name of its kind, such as `Rectangle1`. Give every shape that moves a clear name: the flow finds shapes by their name. While a tool is active, the status bar says what the next click does.
 
 The **Shape Tree** on the left lists the shapes in drawing order: the first row is drawn at the back. Click a row to select the shape, drag rows to change the order, and double-click a name to rename it.
 
@@ -38,7 +38,7 @@ The **Shape Tree** on the left lists the shapes in drawing order: the first row 
 The arm must turn around its left end, not around its middle. A shape turns around its **pivot**.
 
 1. Click **Select** and select `Arm`. The **gizmo** appears at its pivot.
-2. Hold **Alt** and drag the square in the centre of the gizmo to the left end of the arm, onto the post. Only the pivot moves; the arm stays where it is.
+2. Choose **Home → Pivot** (or hold **Alt**) and drag the square in the centre of the gizmo to the left end of the arm, onto the post. Only the pivot moves; the arm stays where it is.
 3. Test it: press **R** and move the mouse. The arm turns around the post. Press **Esc** to cancel.
 
 <figure markdown="span">
@@ -64,7 +64,7 @@ If Circuit Simulator refuses a change (a name that is already used, an unknown u
 1. **Insert → Text**: draw it under the post (the open arm stands above it). Name it `Label`.
 2. In **Properties → Text**, type `{angle} °`. You can also pick `angle` in **Show value**.
 
-The label shows the number only, so write the unit into the text.
+The label shows the number only, so write the unit into the text. To change a text later, select it and press **F2**, or double-click it, and type on the canvas.
 
 ## 5. Build the flow
 
@@ -73,16 +73,16 @@ The **Flow** panel at the bottom shows the inputs on the left rail and the outpu
 1. Click **+ Input angle** and **+ Input open** to add their blocks.
 2. Place a **Map range** block: click it in the palette, then click in the flow. Double-click each parameter and set **inMin** 0, **inMax** 90, **outMin** 0, **outMax** -90 and **unit** `deg`. The arm turns up, so the angle is negative (y points down).
 3. Drag a wire from the output of **angle** into the input of **Map range**.
-4. Under **Drive a shape property:** choose `Arm` and **Rotation**. Drag a wire from the output of **Map range** onto the bind slot on the right.
+4. Under **Drive a shape property or a joint:** choose `Arm` and **Rotation**. Drag a wire from the output of **Map range** onto the bind slot on the right.
 5. Place two **Constant** blocks with the values `#e11d48` (red) and `#10b981` (green), and a **Select** block.
 6. Wire **open** into **sel**, green into **a** and red into **b**.
-7. Under **Drive a shape property:** choose `Lamp` and **Fill colour**. Drag a wire from the output of **Select** onto the bind slot.
+7. Under **Drive a shape property or a joint:** choose `Lamp` and **Fill colour**. Drag a wire from the output of **Select** onto the bind slot.
 
 <figure markdown="span">
   ![The Flow panel of the barrier: angle to Map range to Arm rotation, open to Select (two Constant colours into a and b) to Lamp fill colour](../assets/media/light/assembly-flow.png){ width="800" }
 </figure>
 
-Circuit Simulator refuses a wire whose units do not fit, or a wire that makes a loop. After each change the flow runs once with the default inputs and shows the values at the ports. Each change is one undo step.
+Point at a block in the palette to read what it does. Circuit Simulator refuses a wire whose units do not fit, or a wire that makes a loop. After each change the flow runs once with the default inputs and shows the values at the ports. Each change is one undo step.
 
 ## 6. Test it with Simulate
 
@@ -107,7 +107,7 @@ The assembly is now a library item like a part: it has an id, a revision and a h
 
 | Symptom | What it means | What to do |
 |---|---|---|
-| The arm turns around its middle | The pivot is still in the centre of the arm. | Select `Arm` and Alt + drag the centre square to the left end. |
+| The arm turns around its middle | The pivot is still in the centre of the arm. | Select `Arm`, choose **Pivot** and drag the centre square to the left end. |
 | The arm turns down | **outMax** is 90 instead of -90. | Set **outMax** of **Map range** to -90. |
 | A wire is refused | The units do not fit, or the wire makes a loop. | Read the status line under the canvas. |
 | No gizmo, the Flow panel shows a banner | No licence with the **Visualisation** feature. | You can still view and simulate the assembly. |

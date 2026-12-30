@@ -9,7 +9,7 @@ An **exercise** is a project that a teacher prepares for students. In a **troubl
 
 The teacher works in the **master** file. It holds the task, the faults, the hints, the checks and the sample solution. The teacher exports a **student copy** and hands it out. The students solve it, save it and hand it back. The teacher grades all copies at once against the master.
 
-Making and changing an exercise needs the **Education** feature of the license. The feature costs nothing at the moment (price *No charge*), but it needs a licence file: **Help › License...** in the app. Opening and solving an exercise, measuring, the practice points and grading need no license.
+Making and changing an exercise needs the **Education** feature of the license. The feature costs nothing at the moment (price *No charge*), but it needs a licence file: **Help › License...** in the app. Opening and solving an exercise, measuring, the practice points and grading on the command line need no license. **Grade Submissions...** and **Test Checks** belong to the master and need the Education feature too.
 
 ## Make an exercise
 
@@ -25,7 +25,7 @@ Making and changing an exercise needs the **Education** feature of the license. 
   ![The teacher's master of the latch exercise: the Exercise tab, the fault marker F1 on the self-hold wire, and the Exercise panel with the task, the settings, the fault list and two hints](../assets/media/light/exercise-teacher.png){ width="600" }
 </figure>
 
-A new troubleshooting exercise starts with every sheet locked and no parts to place. A new build exercise starts with nothing locked and all parts allowed.
+A new troubleshooting exercise starts with every sheet locked and no parts to place. A new build exercise starts with nothing locked and all parts allowed. You can switch the **Kind:** in the Exercise panel at any time. When the locks or the allowed parts do not fit the new kind, the app asks: **Unlock and Allow All Parts** for a build exercise, **Lock Sheets and Allow No Parts** for a troubleshooting exercise, or **Keep Them**.
 
 ### Faults
 
@@ -42,10 +42,12 @@ Right-click a wire or a part and choose **Add Fault**. The submenu offers only t
 
 Each fault gets an id (`F1`, `F2`, ...) and shows in the master as a red cross with its id. Only the teacher sees these markers; they are never printed or exported. The faults act from the start of the simulation. The drawing, the circuit check and the **Messages** panel always show the circuit without faults, so they give nothing away.
 
+There is no **Add Fault** on a PLC program sheet: the program runs apart from the wiring, so a fault there would do nothing. Put the fault on the wiring of the I/O module instead, for example a wire break or a welded contact of a sensor.
+
 ### Hints, checks and solution
 
 - **Hints:** type the text, set the cost in points and click **Add Hint**. The students open them one at a time; each one costs its points.
-- **Checks:** a test script (see [Test scripts](test-scripts.md)) that grades the answer. `test.faultFound('F1', { points: 3 })` gives points when the student marked fault `F1`; the right place with the wrong kind gets half the points. `test.measured('K1.13', 'K1.14', { points: 1 })` gives points for a measurement between two points. `test.measurements()` and `test.hintsUsed()` count the measurements and the hints.
+- **Checks:** a test script (see [Test scripts](test-scripts.md)) that grades the answer. `test.faultFound('F1', { points: 3 })` gives points when the student marked fault `F1`; the right place with the wrong kind gets half the points. `test.measured('K1.13', 'K1.14', { points: 1 })` gives points for a measurement between two points. `test.measurements()` and `test.hintsUsed()` count the measurements and the hints. For a build exercise, press the buttons, wait and check the outputs: **Insert Check** → **Press, Wait, Expect** adds such lines. A misspelt check is shown with a suggestion, for example *test.signal is no check. Did you mean test.expect?*
 - **Sample solution:** the explanation that a practice copy shows after **Submit**.
 
 ### Settings
@@ -64,8 +66,9 @@ Each fault gets an id (`F1`, `F2`, ...) and shows in the master as a red cross w
 - **Allowed Parts...** sets the parts a student may place: **All parts** or a list.
 - **Simulate with Faults** switches the faults on or off for your own simulation, from the next start.
 - **Preview as Student** shows the project as the students see it, read-only and without the markers. Click it again to edit.
-- **Export for Students...** writes the student copy, by default `<master>-student.csim`. The checks and the solution stay in the master, except in a practice copy.
-- **Test Checks** runs the checks twice, without changing the exercise: on the **master circuit without an answer** (a troubleshooting exercise should get few or no points here) and on a **sample answer** that marks every fault and logs each measurement the checks ask for (it should get every point). The panel shows one row per check, for example *Fault F1 found* or *Measured between S1:2 and S2:2*, with *pass* or *FAIL* and the reason.
+- **Export for Students...** writes the student copy, by default `<master>-student.csim`. The checks and the solution stay in the master, except in a practice copy. First it lists what may be wrong, for example an empty task, no checks, or in a build exercise locked sheets (**Lock for Students** → **Unlock Everything**) or no allowed parts; click **Export Anyway** or **Cancel**.
+- **Test Checks** runs the checks twice, without changing the exercise: on the **master circuit without an answer** (a troubleshooting exercise should get few or no points here) and on a **sample answer** that marks every fault and logs each measurement the checks ask for (it should get every point). The panel shows one row per check, read as a sentence, for example *Fault F1 found*, *Measured between S1:2 and S2:2* or *K1.output is true at 0.20 s*, with *pass* or *FAIL* and the reason.
+- In a **build exercise** the master is the students' start, not the solution. **Test Checks** runs the checks on it (*The students' start (this master), no answer*: it should get few points) and on your solution. Build the solution in a copy of the master and save it, then choose it with **Test Against a Solution File...** (it should get every point).
 
 <figure markdown="span">
   ![Test Checks in the Exercise panel of the latch master: the master circuit without an answer and the sample answer, with one row per check](../assets/media/light/exercise-test-checks.png){ width="600" }
@@ -76,7 +79,7 @@ Each fault gets an id (`F1`, `F2`, ...) and shows in the master as a red cross w
 
 ## Solve an exercise
 
-Open the teacher's file with **File** → **Open...**, or with **Open Exercise...** on the start page. A student copy opens in student mode. The **Exercise** panel shows the task (if it is hidden: **View** → **Exercise**). The **Simulation** ribbon tab has the group **Exercise** with **Measure**, **Mark Fault**, **Hint** and **Submit**.
+Open the teacher's file with **File** → **Open...**, or with **Open Exercise...** on the start page. A student copy opens in student mode, on its first sheet that is not locked. The **Exercise** panel shows the task (if it is hidden: **View** → **Exercise**). The **Simulation** ribbon tab has **Measure** (key ++p++) in the group **Measuring**, and **Mark Fault**, **Hint** and **Submit** in the group **Exercise**. A build exercise has no faults to find: its panel shows **Tools** with only **Measure** and the note *Build the circuit the task asks for, test it with Run, then Submit.*
 
 <figure markdown="span">
   ![The student copy of the latch exercise while simulating: a Measure reading at the black lead, an orange mark on a wire, and the Exercise panel with the task, the marks, one hint shown and the measurement list](../assets/media/light/exercise-student.png){ width="600" }
@@ -151,6 +154,12 @@ The assistant never sees the hidden faults; its own simulation runs without them
 
 Start the simulation, press and release S2, measure along the self-hold, mark the broken wire and click **Submit**.
 
+## Exercises on a PLC program
+
+A build exercise can ask for a PLC program. Lock the wiring sheets and leave the PLC program sheet unlocked. The students open their copy on that sheet and write the program **without a PLC license**: in a student copy the unlocked program sheets and the symbol table can be edited. The wiring stays locked. The teacher's master, and any project that is no student copy, still need the **PLC** feature to change a program. **Export for Students...** notes this before it writes the copy.
+
+Write the checks on the PLC's operands or the plant's signals, for example `test.expect('A1.%Q0.0', true, { points: 1 })`, and try them with **Test Against a Solution File...** on a copy with your program.
+
 ## If something goes wrong
 
 | Message or symptom | What it means | What to do |
@@ -158,6 +167,8 @@ Start the simulation, press and release S2, measure along the self-hold, mark th
 | The **Exercise** buttons are greyed | The project is no exercise yet, the file is a student copy, or the license has no Education feature. | Click **New Exercise**; open the master; check the license. |
 | *... is locked in this exercise.* | The sheet or element is locked for students. | Nothing: the teacher locked it on purpose. |
 | *... is not one of the parts this exercise allows.* | The part is not in **Allowed Parts**. | Use an allowed part. |
+| *A fault of the kind ... cannot be put on ...* | The fault does not fit that element, or the element is on a PLC program sheet. | Choose another part or kind; put PLC faults on the wiring of the I/O module. |
+| **Test Checks** of a build exercise gets no points | The master is the students' start, not the solution. | Use **Test Against a Solution File...** with a copy that holds your solution. |
 | **Measure** shows nothing | The simulation is not running, or the point is not electrical. | Start the simulation; measure on electrical pins and wires. |
 | A copy grades as `tampered` | The master changed after the export. | Export again and hand out the new copy. |
 

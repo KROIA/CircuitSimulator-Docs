@@ -9,12 +9,12 @@ This page shows how to draw a schematic: placing parts, drawing wires, and chang
 
 ## Place parts
 
-1. Find the part in the **Component Browser** on the left. Its groups follow the library, for example *Sources* or *Switches and pushbuttons*. Type into **Filter parts** or press ++"/"++ to search by name.
+1. Find the part in the **Component Browser** on the left. Its groups follow the library, for example *Sources* or *Switches and pushbuttons*. Type into **Find a part** or press ++"/"++ (**Find Part**). The search knows everyday words too, such as *lamp*, *stop*, *motor* or *24V*. A part's tooltip says in short what it is; right-click it and choose **About This Part...** for the full text.
 2. Click the part. It follows the mouse.
 3. Click the sheet to place it. ++r++ turns it a quarter turn before you click, ++shift+m++ mirrors it.
 4. ++esc++ or a right click stops placing.
 
-You can also drag a part from the Component Browser onto the sheet. The **Insert** tab has the parts by group and **Recently used** for the last ones.
+You can also drag a part from the Component Browser onto the sheet. The **Insert** tab has **Find Part** and **Recently used** for the last ones. A part that belongs on a sheet of another kind, such as a logic gate on an Electrical sheet, offers a new sheet of that kind (for example **New Logic Sheet**).
 
 A part that drives a device (a coil, a push button, a lamp) gets its tag right away: `Q1`, `S1`, `P1`. Contacts start without a tag. [Bind them](#bind-contacts-to-a-coil) to the coil or button they belong to.
 
@@ -36,13 +36,21 @@ Points snap to pins first, then to wires, then to the grid. A whole wire is one 
 |---|---|
 | a part or one wire segment | click it |
 | more elements, or take one away | ++ctrl++ + click |
-| everything inside an area | ++shift++ + drag from left to right (or drag with the right mouse button) |
-| everything an area touches | ++shift++ + drag from right to left |
+| everything inside an area | drag over empty space from left to right (with ++shift++ the drag may start on a part) |
+| everything an area touches | drag over empty space from right to left |
 | the run of a wire up to the next joint | double-click the wire; double-click again for the whole net |
 | the whole net of a selected wire | ++u++ |
 | everything on the sheet | **Edit** → **Select All** |
 
 ++esc++ clears the selection. A click on empty space does too.
+
+## Zoom, pan and turn pages
+
+- The mouse wheel zooms, ++f++ fits the sheet into the view.
+- A drag with the middle mouse button pans the view. While the simulation runs, a left drag on empty space pans too.
+- If you prefer to pan with the left mouse button, turn on **Tools** → **Settings** → **General** → **Editing** → *Left drag on empty space pans the view*. Then ++shift++ + drag or a drag with the right mouse button draws the selection box.
+- ++page-down++ and ++page-up++ turn to the next and the previous sheet.
+- A double-click on the title block opens its fields (**Project Properties**).
 
 ## Move, turn and delete
 
@@ -65,9 +73,11 @@ An aux contact or a further contact of a push button switches with its device on
 
 Or select the contact and choose the device under **Bound to** in the **Properties** panel.
 
+To bind several separate contacts to one push button or switch, right-click it and choose **Bind Contacts...**: the tool stays armed, so click each contact in turn. **Unbind** (on a contact) and **Unbind Contacts** (on the push button or switch) take the binding away again.
+
 ## Find a part
 
-On a big sheet, **Edit** → **Find** (++ctrl+f++) finds a part by its tag or name and shows it. **Edit** → **Command Palette** (++ctrl+shift+p++) runs any command by its name.
+On a big sheet, **Edit** → **Find** (++ctrl+f++) finds a part by its tag or name and shows it. Right-click a placed part for **Edit Part** (your own part, in the symbol editor) or, for a part from a library, **Edit in Library**. **Edit** → **Command Palette** (++ctrl+shift+p++) runs any command by its name.
 
 ## If something goes wrong
 
@@ -75,6 +85,8 @@ On a big sheet, **Edit** → **Find** (++ctrl+f++) finds a part by its tag or na
 |---|---|---|
 | No dot where two wires meet | They only cross. | Draw the wire again and end it on the other wire. |
 | A contact does not switch in the simulation | It is not bound to a device. | Bind it (see above). |
+| A left drag draws a box instead of moving the view | Since version 0.22 a left drag on empty space selects. | Pan with the middle mouse button, or turn on the setting (see above). |
+| A key such as ++w++ or ++del++ only shows a message | The simulation runs, and editing waits for it. | Stop the simulation with ++space++. |
 
 ## Related pages
 

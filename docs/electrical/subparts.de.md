@@ -35,7 +35,7 @@ Seit Version 0.8.0 haben die Schutzgeräte ihre Hilfskontakte als **Unterbauteil
 
 - **Platzierkette:** Sobald ein Klick das Gerät platziert hat, hängt das erste angebotene Unterbauteil an der Maus. Ein Klick setzt es ab (ein Rückgängig-Schritt), **Esc** überspringt es, ein **Rechtsklick** beendet die Kette, **R** dreht es. Danach hängt wieder das Gerät an der Maus.
 - **Eigenschaften → Unterbauteile:** eine Zeile je Unterbauteil mit seinem Platz (*auf 1.3* oder *nicht platziert*), **Platzieren** (ausgegraut, solange es platziert ist) und **Gehe zu**.
-- **Von Hand:** Ein Hilfskontakt aus der Bibliothek, den Sie dem Gerät zuordnen (Werkzeug **Zuordnen**, **Kontakte verknüpfen...**), belegt das erste freie Unterbauteil seiner Art und übernimmt dessen Klemmenbezeichnungen.
+- **Von Hand:** Ein Hilfskontakt aus der Bibliothek, den Sie dem Gerät zuordnen (**Zuordnen**, Taste ++b++, oder **Kontakte zuordnen...**), belegt das erste freie Unterbauteil seiner Art und übernimmt dessen Klemmenbezeichnungen.
 - **Löschen:** Ein Unterbauteil löschen Sie wie jedes andere Bauteil; sein Platz wird danach wieder frei.
 - **Einfügen:** Ein eingefügter Hilfskontakt behält seinen Platz nur, wenn dieser frei ist. Sonst belegt er den nächsten freien Platz seiner Art.
 

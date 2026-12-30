@@ -49,7 +49,7 @@ Unter jede Seite schreibt Circuit Simulator, wo die andere Seite steht, zum Beis
 1. Klicken Sie mit der rechten Maustaste auf K2 und wählen Sie **Andere Seite platzieren**. Circuit Simulator platziert die elektrische Seite auf `Main`, dem ersten Elektrik-Blatt des Projekts.
 2. Öffnen Sie `Main`. Platzieren Sie unter K2 eine **Schütz- / Relaisspule** (Q1).
 3. Verbinden Sie **L+** von K2 mit der 24-V-Schiene, **Q** von K2 mit **A1** von Q1 und **M** von K2 sowie **A2** von Q1 mit der 0-V-Schiene.
-4. Klicken Sie **Simulation → Schaltung prüfen**. Das Fenster **Meldungen** sollte keine Fehler und keine Warnungen zeigen. Der Hinweis, dass Q1 keine Kontakte hat, ist für dieses Tutorial in Ordnung.
+4. Klicken Sie **Simulation → Prüfen → Schaltung**. Das Fenster **Meldungen** sollte keine Fehler und keine Warnungen zeigen. Der Hinweis, dass Q1 keine Kontakte hat, ist für dieses Tutorial in Ordnung.
 
 ## 5. Beide Hälften im geteilten Reiter bearbeiten
 
@@ -84,10 +84,10 @@ Unter jede Seite schreibt Circuit Simulator, wo die andere Seite steht, zum Beis
 
 | Symptom | Bedeutung | Was tun |
 |---|---|---|
-| Der Digitaleingang fehlt im **Bauteilbrowser** | Das aktive Blatt ist ein Logik-Blatt, und der Browser zeigt die Logikbauteile. | Öffnen Sie `Main` oder suchen Sie: Bauteile der anderen Domäne erscheinen ausgegraut mit einem Hinweis. |
+| Der Digitaleingang fehlt im **Bauteilbrowser** | Das aktive Blatt ist ein Logik-Blatt, und der Browser zeigt die Logikbauteile. | Öffnen Sie `Main` oder suchen Sie: Bauteile der anderen Domäne erscheinen ausgegraut mit einem Hinweis; ein Klick darauf bietet in der Statusleiste **Neues Elektroblatt** an. |
 | Das Zeitglied hat das BMK K2 erhalten | Es wurde vor dem Digitalausgang platziert. | Benennen Sie es in den **Eigenschaften** um, oder machen Sie den Schritt rückgängig und platzieren Sie zuerst den Digitalausgang. |
 | Eine Warnung meldet, dass die elektrische Seite von K2 nicht platziert ist | Nur eine Seite von K2 ist platziert. | Klicken Sie mit der rechten Maustaste auf K2 und wählen Sie **Andere Seite platzieren**. |
-| Q1 zieht nie an | L+ oder M von K2 ist nicht verdrahtet. | Prüfen Sie die Leitungen von K2 auf `Main` und klicken Sie **Schaltung prüfen**. |
+| Q1 zieht nie an | L+ oder M von K2 ist nicht verdrahtet. | Prüfen Sie die Leitungen von K2 auf `Main` und klicken Sie **Simulation → Prüfen → Schaltung**. |
 | Q1 fällt sofort ab | Die Leitung zu K2 kommt von **ET** statt von **Q** von K3. | Verbinden Sie **Q** von K3 mit **IN** von K2. |
 
 ## Verwandte Seiten

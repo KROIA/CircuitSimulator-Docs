@@ -13,10 +13,10 @@ The menu bar holds the commands that don't depend on the editor:
 
 | Menu | What is in it |
 |---|---|
-| **File** | **New** (a project, a part, a library, ...), **Open**, **Open Recent**, **Open Example**, **Save**, **Print...**, **Export...**, **Project Properties** |
+| **File** | **New** (a project, a part, a library, ...), **Open**, **Open Recent**, **Open Example**, **Save**, **Print Preview...**, **Print...**, **Export...**, **Export Reports...**, **Project Properties** |
 | **Edit** | **Undo**, **Redo**, cut, copy, paste, **Duplicate**, delete, select all, **Find**, **Command Palette** |
 | **View** | the zoom (**Fit**), pages, splitting a tab, the theme, every panel to show or hide, and **Reset This Editor's Layout** |
-| **Tools** | **Settings**, **Libraries** and the tools of the editor |
+| **Tools** | **Settings**, **Libraries**, **Exercise**, **PLC**, **AI Assistant...** and the tools of the editor |
 | **Help** | **Help** (++f1++), **Getting Started**, **Keyboard Shortcuts**, bug reports and feedback, **License...**, **About** |
 
 <figure markdown="span">
@@ -29,10 +29,10 @@ The ribbon under the menu bar shows the tools of the editor you work in. Its tab
 
 | Tab | What you do there |
 |---|---|
-| **Home** | clipboard, undo, the tools **Select** (++v++), **Wire** (++w++) and **Bind** (++b++), **Rotate** (++r++), **Mirror**, **Find** |
-| **Insert** | parts by group, **Search Parts** (++"/"++), blocks, sheets, labels and drawing shapes |
-| **Simulation** | **Start Simulation** (++space++), pause, single steps, speed, the scope, measuring, **Check Circuit** |
-| **Tools** | libraries, blueprints, buses, automation and the AI assistant |
+| **Home** | clipboard, undo, the tools **Select** (++v++), **Wire** (++w++) and **Bind** (++b++), **Rotate** (++r++), **Mirror**, **Find**, and **Display**: **Current flow**, **Legend** and the **Previous** / **Next** page |
+| **Insert** | the recently used parts, **Find Part** (++"/"++), blocks, sheets, labels and drawing shapes |
+| **Simulation** | **Start Simulation** (++space++), pause, single steps, speed, the scope, **Measure** (++p++), **Check** → **Circuit** |
+| **Tools** | libraries, blueprints, buses, automation, **Output** (print preview, print, export, reports) and the AI assistant |
 | **Exercise** | making exercises for students (see [Exercises](../app/exercises.md)) |
 | **Block** | only inside a block: its appearance, parameters and lock |
 
@@ -40,7 +40,7 @@ The ribbon under the menu bar shows the tools of the editor you work in. Its tab
 
 ## The sheet and its tabs
 
-The middle shows the open documents as tabs: the sheets of a project, and part, frame or library files. A project's sheet tab shows the drawing on its paper. Zoom with the mouse wheel, pan by dragging empty space, and press ++f++ to fit the sheet into the view.
+The middle shows the open documents as tabs: the sheets of a project, and part, frame or library files. A project's sheet tab shows the drawing on its paper. Zoom with the mouse wheel, pan by dragging with the middle mouse button, and press ++f++ to fit the sheet into the view. A left drag on empty space draws a selection box; if you prefer to pan with it, turn on **Tools** → **Settings** → **General** → **Editing** → *Left drag on empty space pans the view*.
 
 An empty sheet says in its middle how to start. A sheet is in one of two modes:
 

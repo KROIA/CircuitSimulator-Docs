@@ -41,7 +41,9 @@ Der Editor zeigt den ausgewählten ST-Baustein. Oben stehen sein Name und seine 
 
 - **Farben** kennzeichnen Schlüsselwörter, Typen, Funktionen, Zahlen und Zeiten, Kommentare, Operanden der CPU und Schritte.
 - **Vervollständigung:** Tippen Sie zwei Buchstaben oder einen `.`, oder drücken Sie ++ctrl+space++. Die Liste enthält die Schlüsselwörter, die Symbole der CPU, ihre freien Kanaladressen, ihre Schritte sowie die lokalen Variablen und Funktionsbausteine des Bausteins mit ihren Ausgängen (`DryRun`, `DryRun.Q`, `DryRun.ET`). ++enter++ oder ++tab++ übernimmt den Eintrag.
-- **Prüfungen:** 0,3 s, nachdem Sie aufgehört haben zu tippen, prüft der Editor den Code. Eine Wellenlinie markiert die Stelle, rot für einen Fehler und gelb für eine Warnung, und die Zeilennummer bekommt einen Punkt. Zeigen Sie mit der Maus darauf, um die Meldung zu lesen. Nur der erste Syntaxfehler wird angezeigt.
+- **Prüfungen:** 0,3 s, nachdem Sie aufgehört haben zu tippen, prüft der Editor den Code. Eine Wellenlinie markiert die Stelle, rot für einen Fehler und gelb für eine Warnung, und die Zeilennummer bekommt einen Punkt. Zeigen Sie mit der Maus darauf, um die Meldung zu lesen. Nur der erste Syntaxfehler wird angezeigt. Der erste Befund steht auch unter dem Code (*Zeile 3: ...*, Fehler zuerst); ein Klick darauf setzt den Cursor dorthin. **GRAFCET / ST → ST prüfen** führt dieselbe Prüfung sofort aus.
+- **Adressen ohne `%`:** Eine als `E0.1` (oder `I0.1`) getippte Adresse wird beim Übernehmen als `%I0.1` gespeichert; die Statusleiste nennt, was geändert wurde.
+- **Ein leerer Editor** sagt, wie Sie beginnen: einen ST-Baustein auswählen oder doppelklicken, oder einen mit **GRAFCET / ST → Neuer ST-Baustein** anlegen.
 
 ### Code übernehmen
 
@@ -54,7 +56,7 @@ Der Code geht in den Baustein, wenn Sie:
 
 Jedes Übernehmen ist ein Rückgängig-Schritt; ++"Strg"+z++ nimmt es zurück.
 
-Der Editor ist schreibgeschützt, mit einem Hinweis oben, solange die Simulation läuft, ohne die Funktion **SPS**, solange das Projekt nur zur Ansicht ist, und für Lernende, wenn der Baustein oder sein Blatt in der Übung gesperrt ist. Auf einem Blatt ohne CPU können Sie tippen, aber der Code wird nicht geprüft.
+Der Editor ist schreibgeschützt, mit einem Hinweis oben, solange die Simulation läuft, ohne die Funktion **SPS** (eine Fassung für Lernende einer Übung braucht sie nicht), solange das Projekt nur zur Ansicht ist, und für Lernende, wenn der Baustein oder sein Blatt in der Übung gesperrt ist. Auf einem Blatt ohne CPU können Sie tippen, aber der Code wird nicht geprüft.
 
 ++f1++ im ST-Editor, oder wenn ein ST-Baustein auf dem Blatt ausgewählt ist, öffnet diese Seite.
 
@@ -126,7 +128,7 @@ Korrigieren Sie den Code, schalten Sie dann die CPU auf STOP und wieder auf RUN,
 
 - Jede Zeile des ST-Editors zeigt ihren Wert nach dem letzten Zyklus, zum Beispiel `= 42,5`. Ein BOOL erscheint als `TRUE` oder `FALSE`. Eine Zuweisung zeigt den geschriebenen Wert; eine Zeile, die eine Funktionsbaustein-Instanz aufruft, etwa `DryRun(IN := ..., PT := T#10s);`, zeigt den Hauptausgang der Instanz (`Q`; `QU` bei CTUD, `Q1` bei SR und RS), nicht den zuletzt gesetzten Eingang. Wurde die Zeile im letzten Zyklus nicht ausgeführt, zum Beispiel im anderen Zweig eines IF, behält sie grau den Wert des Zyklus, in dem sie zuletzt lief; eine Zeile, die seit dem Start noch nicht lief, zeigt keinen Wert.
 - Der ST-Baustein auf dem Blatt zeigt oben rechts **RUN** oder **STOP**.
-- Klicken Sie mit der rechten Maustaste auf einen Operanden im Editor. Das Menü nennt den Operanden in der Schreibweise der CPU, zum Beispiel für `Ack`: **A1.%I0.0 forcen** (ein Bit auf das Gegenteil seines Werts, ein Wort auf seinen Wert), **Forcen von A1.%I0.0 aufheben** und **A1.%I0.0 zum Oszilloskop hinzufügen**. Nur Eingänge und Ausgänge können geforct werden. Lokale Variablen können weder geforct werden noch ins Oszilloskop; ihre Werte stehen nur im Editor.
+- Klicken Sie mit der rechten Maustaste auf einen Operanden im Editor. Das Menü nennt den Operanden in der Schreibweise der CPU, zum Beispiel für `Ack`: **Ack (%I0.0) forcen** (ein Bit auf das Gegenteil seines Werts, ein Wort auf seinen Wert), **Forcen von Ack (%I0.0) aufheben** und **A1.%I0.0 zum Oszilloskop hinzufügen**. Nur Eingänge und Ausgänge können geforct werden. **... zum Oszilloskop hinzufügen** steht auch bei gestoppter Simulation im Menü; die Spur füllt sich ab dem nächsten Start. Lokale Variablen können weder geforct werden noch ins Oszilloskop; ihre Werte stehen nur im Editor.
 
 <figure markdown="span">
   ![Der ST-Editor während der Simulation: jede Zeile zeigt ihren Wert; die Zeilen des Zweigs, der nicht lief, sind grau](../assets/media/light/st-editor-monitor.png){ width="800" }
@@ -177,7 +179,7 @@ Auf der Kommandozeile führt `CircuitSimCli --project :/examples/plc-tank.csim -
 |---|---|---|
 | Der Editor zeigt *Kein ST-Baustein* | Kein ST-Baustein ist ausgewählt. | Doppelklicken Sie auf einen ST-Baustein auf einem Programmblatt. |
 | Sie können im Editor nicht tippen | Die Simulation läuft, die Lizenz hat keine Funktion **SPS**, das Projekt ist nur zur Ansicht, oder der Baustein ist in einer Übung gesperrt. | Lesen Sie den Hinweis oben im Editor. |
-| Der Code hat keine Markierungen, obwohl er falsch ist | Das Blatt gehört zu keiner CPU, also wird der Code nicht geprüft. | Legen Sie das Programmblatt mit **Neues SPS-Programm** an der CPU an. |
+| Der Code hat keine Markierungen, obwohl er falsch ist | Das Blatt gehört zu keiner CPU, also wird der Code nicht geprüft. | Legen Sie das Programmblatt mit **Neues SPS-Programmblatt** im Kontextmenü der CPU an. |
 | Die CPU geht in STOP, und der Baustein zeigt STOP in der Warnfarbe | Eine Schleife endete nicht (Zyklusbudget). | Korrigieren Sie die Schleife in der Zeile aus **Meldungen**; schalten Sie die CPU auf STOP und wieder auf RUN. |
 | Die Simulation startet nicht; **Meldungen** nennt den Baustein | Eine Prüfung ist fehlgeschlagen. | Korrigieren Sie die Zeile und Spalte, die die Meldung nennt. |
 

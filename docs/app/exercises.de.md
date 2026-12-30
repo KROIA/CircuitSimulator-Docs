@@ -9,7 +9,7 @@ Eine **Übung** ist ein Projekt, das eine Lehrperson für Lernende vorbereitet. 
 
 Die Lehrperson arbeitet in der **Masterdatei**. Sie enthält die Aufgabe, die Störungen, die Hinweise, die Prüfungen und die Musterlösung. Daraus exportiert die Lehrperson eine **Fassung für Lernende** und gibt sie aus. Die Lernenden lösen sie, speichern sie und geben sie zurück. Bewertet werden alle Fassungen auf einmal, gegen die Masterdatei.
 
-Zum Erstellen und Ändern einer Übung braucht die Lizenz die Funktion **Ausbildung**. Die Funktion kostet zurzeit nichts (Preis *Kostenlos*), braucht aber eine Lizenzdatei: **Hilfe › Lizenz...** in der App. Übungen öffnen und lösen, messen, die Punkte im Übungsmodus und das Bewerten gehen ohne Lizenz.
+Zum Erstellen und Ändern einer Übung braucht die Lizenz die Funktion **Ausbildung**. Die Funktion kostet zurzeit nichts (Preis *Kostenlos*), braucht aber eine Lizenzdatei: **Hilfe › Lizenz...** in der App. Übungen öffnen und lösen, messen, die Punkte im Übungsmodus und das Bewerten auf der Kommandozeile gehen ohne Lizenz. **Abgaben bewerten...** und **Prüfungen testen** gehören zur Masterdatei und brauchen ebenfalls die Funktion Ausbildung.
 
 ## Eine Übung erstellen
 
@@ -25,7 +25,7 @@ Zum Erstellen und Ändern einer Übung braucht die Lizenz die Funktion **Ausbild
   ![Die Masterdatei der Selbsthaltungsübung: der Tab Übung, die Störungsmarke F1 auf der Selbsthalteleitung und der Bereich Übung mit Aufgabe, Einstellungen, Störungsliste und zwei Hinweisen](../assets/media/light/exercise-teacher.png){ width="600" }
 </figure>
 
-Eine neue Fehlersuche beginnt mit gesperrten Blättern und ohne platzierbare Bauteile. Bei einer neuen Aufbauübung ist nichts gesperrt, und alle Bauteile sind erlaubt.
+Eine neue Fehlersuche beginnt mit gesperrten Blättern und ohne platzierbare Bauteile. Bei einer neuen Aufbauübung ist nichts gesperrt, und alle Bauteile sind erlaubt. Die **Art:** im Bereich Übung können Sie jederzeit umstellen. Passen die Sperren oder die erlaubten Bauteile nicht zur neuen Art, fragt die App nach: **Entsperren und alle Bauteile erlauben** für eine Aufbauübung, **Blätter sperren, keine Bauteile erlauben** für eine Fehlersuche, oder **Beibehalten**.
 
 ### Störungen
 
@@ -42,10 +42,12 @@ Klicken Sie mit der rechten Maustaste auf eine Leitung oder ein Bauteil und wäh
 
 Jede Störung erhält eine ID (`F1`, `F2`, ...) und erscheint in der Masterdatei als rotes Kreuz mit dieser ID. Diese Marken sieht nur die Lehrperson; sie werden nie gedruckt oder exportiert. Die Störungen wirken ab dem Start der Simulation. Zeichnung, Schaltungsprüfung und der Bereich **Meldungen** zeigen immer die Schaltung ohne Störungen und verraten deshalb nichts.
 
+Auf einem SPS-Programmblatt gibt es kein **Störung hinzufügen**: Das Programm läuft getrennt von der Verdrahtung, eine Störung dort würde also nichts bewirken. Setzen Sie die Störung stattdessen auf die Verdrahtung der I/O-Baugruppe, zum Beispiel eine Leitungsunterbrechung oder einen verschweißten Kontakt eines Sensors.
+
 ### Hinweise, Prüfungen und Lösung
 
 - **Hinweise:** Text eingeben, Kosten in Punkten setzen und auf **Hinweis hinzufügen** klicken. Die Lernenden öffnen die Hinweise einzeln; jeder kostet seine Punkte.
-- **Prüfungen:** ein Testskript (siehe [Testskripte](test-scripts.md)), das die Antwort bewertet. `test.faultFound('F1', { points: 3 })` gibt Punkte, wenn die Störung `F1` markiert ist; die richtige Stelle mit der falschen Art ergibt die halben Punkte. `test.measured('K1.13', 'K1.14', { points: 1 })` gibt Punkte für eine Messung zwischen zwei Punkten. `test.measurements()` und `test.hintsUsed()` zählen die Messungen und die Hinweise.
+- **Prüfungen:** ein Testskript (siehe [Testskripte](test-scripts.md)), das die Antwort bewertet. `test.faultFound('F1', { points: 3 })` gibt Punkte, wenn die Störung `F1` markiert ist; die richtige Stelle mit der falschen Art ergibt die halben Punkte. `test.measured('K1.13', 'K1.14', { points: 1 })` gibt Punkte für eine Messung zwischen zwei Punkten. `test.measurements()` und `test.hintsUsed()` zählen die Messungen und die Hinweise. Bei einer Aufbauübung drücken Sie die Taster, warten und prüfen die Ausgänge: **Prüfung einfügen** → **Drücken, Warten, Erwarten** fügt solche Zeilen ein. Eine falsch geschriebene Prüfung wird mit einem Vorschlag gemeldet, zum Beispiel *test.signal ist keine Prüfung. Meinten Sie test.expect?*
 - **Musterlösung:** die Erklärung, die eine Fassung im Übungsmodus nach dem **Abgeben** zeigt.
 
 ### Einstellungen
@@ -64,8 +66,9 @@ Jede Störung erhält eine ID (`F1`, `F2`, ...) und erscheint in der Masterdatei
 - **Erlaubte Bauteile...** legt fest, welche Bauteile die Lernenden platzieren dürfen: alle oder eine Liste.
 - **Mit Störungen simulieren** schaltet die Störungen für Ihre eigene Simulation ein oder aus, ab dem nächsten Start.
 - **Als Lernende ansehen** zeigt das Projekt so, wie die Lernenden es sehen: schreibgeschützt und ohne Marken. Ein zweiter Klick beendet die Ansicht.
-- **Für Lernende exportieren...** schreibt die Fassung für Lernende, standardmässig als `<master>-student.csim`. Prüfungen und Lösung bleiben in der Masterdatei, ausser im Übungsmodus.
-- **Prüfungen testen** führt die Prüfungen zweimal aus, ohne die Übung zu ändern: mit der **Masterschaltung ohne Antwort** (eine Fehlersuche sollte hier wenige oder keine Punkte erhalten) und mit einer **Musterantwort**, die jede Störung markiert und jede Messung protokolliert, nach der die Prüfungen fragen (sie sollte alle Punkte erhalten). Der Bereich zeigt eine Zeile pro Prüfung, zum Beispiel *Störung F1 gefunden* oder *Gemessen zwischen S1:2 und S2:2*, mit *bestanden* oder *NICHT BESTANDEN* und dem Grund.
+- **Für Lernende exportieren...** schreibt die Fassung für Lernende, standardmässig als `<master>-schueler.csim`. Prüfungen und Lösung bleiben in der Masterdatei, ausser im Übungsmodus. Zuerst listet der Export auf, was nicht passen könnte, zum Beispiel eine leere Aufgabe, keine Prüfungen oder bei einer Aufbauübung gesperrte Blätter (**Für Lernende sperren** → **Alles freigeben**) oder keine erlaubten Bauteile; klicken Sie auf **Trotzdem exportieren** oder **Abbrechen**.
+- **Prüfungen testen** führt die Prüfungen zweimal aus, ohne die Übung zu ändern: mit der **Masterschaltung ohne Antwort** (eine Fehlersuche sollte hier wenige oder keine Punkte erhalten) und mit einer **Musterantwort**, die jede Störung markiert und jede Messung protokolliert, nach der die Prüfungen fragen (sie sollte alle Punkte erhalten). Der Bereich zeigt eine Zeile pro Prüfung, als Satz zu lesen, zum Beispiel *Störung F1 gefunden*, *Gemessen zwischen S1:2 und S2:2* oder *K1.output ist true bei 0,20 s*, mit *bestanden* oder *NICHT BESTANDEN* und dem Grund.
+- Bei einer **Aufbauübung** ist die Masterdatei der Start der Lernenden, nicht die Lösung. **Prüfungen testen** führt die Prüfungen darauf aus (*Start der Lernenden (dieser Master), ohne Antwort*: wenige Punkte) und auf Ihrer Lösung. Bauen Sie die Lösung in einer Kopie der Masterdatei auf, speichern Sie sie und wählen Sie sie mit **Mit Lösungsdatei testen...** (sie sollte alle Punkte erhalten).
 
 <figure markdown="span">
   ![Prüfungen testen im Bereich Übung der Selbsthaltungs-Masterdatei: die Masterschaltung ohne Antwort und die Musterantwort, mit einer Zeile pro Prüfung](../assets/media/light/exercise-test-checks.png){ width="600" }
@@ -76,7 +79,7 @@ Jede Störung erhält eine ID (`F1`, `F2`, ...) und erscheint in der Masterdatei
 
 ## Eine Übung lösen
 
-Öffnen Sie die Datei der Lehrperson mit **Datei** → **Öffnen...** oder auf der Startseite mit **Übung öffnen...**. Eine Fassung für Lernende öffnet sich im Modus für Lernende. Der Bereich **Übung** zeigt die Aufgabe (falls er verborgen ist: **Ansicht** → **Übung**). Im Menüband-Tab **Simulation** stehen in der Gruppe **Übung** die Schaltflächen **Messen**, **Störung markieren**, **Hinweis** und **Abgeben**.
+Öffnen Sie die Datei der Lehrperson mit **Datei** → **Öffnen...** oder auf der Startseite mit **Übung öffnen...**. Eine Fassung für Lernende öffnet sich im Modus für Lernende, auf ihrem ersten Blatt, das nicht gesperrt ist. Der Bereich **Übung** zeigt die Aufgabe (falls er verborgen ist: **Ansicht** → **Übung**). Im Menüband-Tab **Simulation** steht **Messen** (Taste ++p++) in der Gruppe **Messen**, **Störung markieren**, **Hinweis** und **Abgeben** in der Gruppe **Übung**. Eine Aufbauübung hat keine Störungen zu finden: Ihr Bereich zeigt **Werkzeuge** mit nur **Messen** und den Hinweis *Bauen Sie die Schaltung auf, die die Aufgabe verlangt, testen Sie sie mit Ausführen und geben Sie sie dann ab.*
 
 <figure markdown="span">
   ![Die Fassung für Lernende der Selbsthaltungsübung während der Simulation: ein Messwert an der schwarzen Messspitze, eine orange Markierung auf einer Leitung und der Bereich Übung mit Aufgabe, Markierungen, einem angezeigten Hinweis und der Messliste](../assets/media/light/exercise-student.png){ width="600" }
@@ -151,6 +154,12 @@ Die verborgenen Störungen sieht der Assistent nie; seine eigene Simulation läu
 
 Starten Sie die Simulation, drücken Sie S2 und lassen Sie ihn los. Messen Sie entlang der Selbsthaltung, markieren Sie die unterbrochene Leitung und klicken Sie auf **Abgeben**.
 
+## Übungen zu einem SPS-Programm
+
+Eine Aufbauübung kann nach einem SPS-Programm fragen. Sperren Sie die Verdrahtungsblätter und lassen Sie das SPS-Programmblatt frei. Die Lernenden öffnen ihre Fassung auf diesem Blatt und schreiben das Programm **ohne SPS-Lizenz**: In einer Fassung für Lernende lassen sich die nicht gesperrten Programmblätter und die Symboltabelle bearbeiten. Die Verdrahtung bleibt gesperrt. Die Masterdatei der Lehrperson und jedes Projekt, das keine Fassung für Lernende ist, brauchen weiterhin die Funktion **SPS**, um ein Programm zu ändern. **Für Lernende exportieren...** weist vor dem Schreiben darauf hin.
+
+Schreiben Sie die Prüfungen auf die Operanden der SPS oder die Signale der Anlage, zum Beispiel `test.expect('A1.%Q0.0', true, { points: 1 })`, und probieren Sie sie mit **Mit Lösungsdatei testen...** an einer Kopie mit Ihrem Programm aus.
+
 ## Wenn etwas nicht klappt
 
 | Meldung oder Symptom | Bedeutung | Abhilfe |
@@ -158,6 +167,8 @@ Starten Sie die Simulation, drücken Sie S2 und lassen Sie ihn los. Messen Sie e
 | Die Schaltflächen im Tab **Übung** sind ausgegraut | Das Projekt ist noch keine Übung, die Datei ist eine Fassung für Lernende, oder die Lizenz enthält die Funktion Ausbildung nicht. | **Neue Übung** klicken, die Masterdatei öffnen oder die Lizenz prüfen. |
 | Ein Blatt oder Element lässt sich nicht ändern | Es ist für Lernende gesperrt. | Nichts tun: Die Lehrperson hat es absichtlich gesperrt. |
 | Ein Bauteil lässt sich nicht platzieren | Es fehlt in der Liste unter **Erlaubte Bauteile...**. | Ein erlaubtes Bauteil verwenden. |
+| *Eine Störung der Art ... lässt sich nicht auf ... setzen* | Die Störung passt nicht zum Element, oder das Element liegt auf einem SPS-Programmblatt. | Ein anderes Bauteil oder eine andere Art wählen; SPS-Störungen auf die Verdrahtung der I/O-Baugruppe setzen. |
+| **Prüfungen testen** gibt einer Aufbauübung keine Punkte | Die Masterdatei ist der Start der Lernenden, nicht die Lösung. | **Mit Lösungsdatei testen...** mit einer Kopie wählen, die Ihre Lösung enthält. |
 | **Messen** zeigt nichts | Die Simulation läuft nicht, oder der Punkt ist nicht elektrisch. | Simulation starten; an elektrischen Anschlüssen und Leitungen messen. |
 | Eine Fassung wird als `tampered` bewertet | Die Masterdatei wurde nach dem Export geändert. | Neu exportieren und die neue Fassung ausgeben. |
 

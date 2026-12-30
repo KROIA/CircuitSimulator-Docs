@@ -42,10 +42,10 @@ The CPU and its modules are **one device** with one tag, for example **A1**. A n
   ![The Electrical sheet of the example: the PLC A1 with CPU, DI 8 and DQ 4 relay, the I/O labels at the channels](../assets/media/light/plc-hardware.png){ width="800" }
 </figure>
 
-Right-click the CPU for **New PLC Program** and **Symbol Table**.
+Right-click the CPU for **New PLC Program Sheet** and **Symbol Table**.
 
 <figure markdown="span">
-  ![The context menu of the CPU A1 with New PLC Program and Symbol Table](../assets/media/light/plc-cpu-menu.png){ width="400" }
+  ![The context menu of the CPU A1 with New PLC Program Sheet and Symbol Table](../assets/media/light/plc-cpu-menu.png){ width="400" }
 </figure>
 
 ## Addresses
@@ -58,11 +58,11 @@ Right-click the CPU for **New PLC Program** and **Symbol Table**.
 | `%IW64`, `%QW64`, `%MW10` | word (INT); the byte number is even |
 | `%MD8` | double word (REAL); the byte number is divisible by 4 |
 
-Bytes go from 0 to 127, bits from 0 to 7. Words and bits of one area overlap: `%MW0` holds `%M0.0` to `%M1.7`. German PLCs write E and A instead of I and Q; Circuit Simulator always writes `%I` and `%Q`.
+Bytes go from 0 to 127, bits from 0 to 7. Words and bits of one area overlap: `%MW0` holds `%M0.0` to `%M1.7`. German PLCs write E and A instead of I and Q; Circuit Simulator always writes `%I` and `%Q`. You may type an address without its `%`, for example `I0.1` (in the German user interface also `E0.1`): it is stored as `%I0.1`, and Properties or the status bar says so.
 
 Outside the program (Scope, scripts, stimulus files) you name an operand with the CPU's tag in front: `A1.%Q0.0`, or with a symbol in double quotes: `A1."K1_Line"`.
 
-In the program you can also write `TRUE`, `FALSE`, numbers and times such as `T#5s`.
+In the program you can also write `TRUE`, `FALSE`, numbers and times such as `T#5s`, `T#500ms` or `T#1m30s`.
 
 ## Symbol table
 
@@ -73,14 +73,15 @@ A symbol gives an address a name, for example `Start` for `%I0.1`. Open the tabl
 </figure>
 
 - The columns are **Name**, **Address**, **Type** and **Comment**. The type follows from the address.
-- **Add** adds a symbol at the first free marker bit; **Remove** removes the selected ones.
+- **Add** adds a symbol at the first free marker bit; **Remove** removes the selected ones in one undo step. Elements that still name a removed symbol keep the name, drawn in the warning colour.
+- While the table is empty, a note says how to begin.
 - **Symbols from Wiring** adds a symbol for every wired channel that has none, named after the device at the other end, for example `K1`.
 
 A symbol name has the letters A to Z, digits and `_`, at most 64 characters. It does not start with a digit. Names and addresses must be unique per CPU. When you rename a symbol, every operand of the program follows.
 
 ## Program sheets and networks
 
-Each CPU has one or more **program sheets**. Make one with **New PLC Program** on the CPU, or with **Insert → Network → New Program Sheet** on a program sheet. On a program sheet the ribbon and the Component Browser switch to the **PLC** domain.
+Each CPU has one or more **program sheets**. The quickest start is **New PLC Project** on the start page or **File → New → PLC Project**: it places a 24 V DC supply, a CPU, a DI 8 and a DQ 8 with L+ and M already wired, and opens the CPU's program sheet; **Start** puts the CPU in RUN at once. In a project, make a program sheet with **New PLC Program Sheet** in the context menu of the CPU, or with **Insert → Network → New PLC Program Sheet** on a program sheet. On a program sheet the ribbon and the Component Browser switch to the **PLC** domain.
 
 <figure markdown="span">
   ![The program sheet PLC A1 with five Ladder networks and the PLC ribbon with the groups Ladder, Boxes and Network](../assets/media/light/plc-program-sheet.png){ width="800" }
@@ -92,15 +93,17 @@ A **network** is one group of connected elements. The CPU runs the networks of i
 
 A Ladder network starts at the **left rail**. Contacts in series are AND, contacts in parallel are OR; the coil is at the right. The **Insert** tab has the groups:
 
-- **Ladder**: Left Rail, NO Contact, NC Contact, Coil; the arrow of a button lists all its elements: *Right rail* under Left Rail, the edge contacts under NO Contact, *Negated coil*, *Set coil* and *Reset coil* under Coil;
+- **Ladder**: Left Rail, NO Contact, NC Contact, Coil, Parallel Contact; the arrow of a button lists all its elements: *Right rail* under Left Rail, the edge contacts under NO Contact, *Negated coil*, *Set coil* and *Reset coil* under Coil;
 - **Boxes**: TON (TOF, TP), CTU (CTD, CTUD), R_TRIG (F_TRIG), SR (RS);
-- **Network**: New Network, New Program Sheet.
+- **Network**: New Network, New PLC Program Sheet.
+
+**Parallel Contact** makes an OR branch, for example the self-hold of a start button: select one or more contacts of a rung and click it, or right-click them → **Parallel Contact**. A new NO contact goes below them, wired around them, and is selected, so you type its operand next.
 
 A Ladder network must be made of series and parallel connections. A bridge between two branches stops the start of the simulation, and the Messages panel shows where it is.
 
 ### FBD
 
-In FBD you wire boxes: AND, OR, XOR, NOT, compare (EQ, NE, GT, GE, LT, LE), math (ADD, SUB, MUL, DIV, LIMIT), MOVE, NORM_X, SCALE_X, timers and counters. **Read variable** brings an operand into the network, **Write variable** writes a result. An FBD network runs in the order of its data flow.
+In FBD you wire boxes: AND, OR, XOR, NOT, compare (EQ, NE, GT, GE, LT, LE), math (ADD, SUB, MUL, DIV, LIMIT), MOVE, NORM_X, SCALE_X, timers and counters. **Read variable** brings an operand into the network, **Write variable** writes a result. The ribbon tab **FBD** has the groups **Bit Logic** (AND, OR, XOR, NOT), **Functions** (compare, math, MOVE, NORM_X, SCALE_X), **Variables** (Read Variable, Write Variable) and **Network** (**Wire**). A search for **FBD** in the Component Browser lists all FBD elements. An FBD network runs in the order of its data flow.
 
 Since 0.21 an FBD network may have a **feedback** loop: boxes that feed each other, or a box that feeds its own input. You need no marker for it. The CPU cuts the loop at its first box (the highest one on the sheet; at the same height the left one). The input of that box that comes from the loop reads the value of the **last** scan. So a loop of ADD 1 and MOVE counts up by one per scan. The Messages panel shows the Info *feedback, read one scan late* at the box and the wires of the loop, and while the simulation runs the input shows a small **feedback** badge. A Ladder network still must not contain such a loop.
 
@@ -110,9 +113,11 @@ Since 0.21 an FBD network may have a **feedback** loop: boxes that feed each oth
 
 ### Operands
 
-Each contact, coil and variable has the parameter **Operand** in **Properties**. Type an address or a symbol; the field suggests the symbols of the CPU.
+Each contact, coil and variable has the parameter **Operand** in **Properties**. Type an address or a symbol; the field suggests the symbols of the CPU. A timer's preset time **PT** takes seconds (`5`), `500 ms` or an IEC time such as `T#5s` or `T#1m30s`.
 
-Double-click an element to edit its operand in place. The field opens over the operand text and follows the sheet when you zoom or scroll. ++enter++ stores the text, ++esc++ cancels; a click elsewhere closes the field.
+A name that is not in the symbol table yet, for example `Lamp`, is kept. The sheet draws it in the warning colour, and **Properties** shows *Lamp is not in the symbol table; Run refuses the program until it is.* with the button **Add Lamp to Symbol Table**, which adds it as a BOOL marker. Change its address in the symbol table if it is an input or an output.
+
+Double-click an element to edit its operand in place; on a timer the field edits **PT**, on a counter **PV**. The field opens over the operand text and follows the sheet when you zoom or scroll. ++enter++ stores the text, ++esc++ cancels; a click elsewhere closes the field. A text the field refuses stays in it, marked red, with the reason in its tooltip and in the status bar.
 
 Select a contact, coil, variable or GRAFCET action: the other elements on the same sheet that use the same operand get a backdrop and a dashed line from the selected element. A symbol and its address count as the same operand.
 
@@ -139,13 +144,13 @@ The CPU works in a fixed **cycle**: it reads all inputs, runs all networks in or
 
 The CPU starts in RUN. While the simulation runs, click the CPU on the Electrical sheet, or click the switch **Simulation → PLC → PLC RUN/STOP**. The switch is in the Simulation tab of a program sheet and, while the project has a CPU, of the Electrical sheets. It is pressed while the CPU is on RUN; its tooltip shows the position (*A1 is on RUN. Click to switch it to STOP.*). It switches the CPU of the program sheet shown, else the selected CPU or the only one.
 
-In STOP all outputs are 0; the inputs are still read. A program sheet of a CPU in STOP shows the badge **A1: STOP** at its top right (**A1: STOP - no supply** without enough supply voltage, **A1: STOP - scan time exceeded** after a scan took too long) and draws the whole program grey: nothing conducts. Going from STOP to RUN is a **cold restart**: markers, timers, counters and edges start from 0.
+In STOP all outputs are 0; the inputs are still read. A program sheet of a CPU in STOP shows the badge **A1: STOP** at its top right (**A1: STOP - no supply** without enough supply voltage, **A1: STOP - scan time exceeded** after a scan took too long) and draws the whole program grey: nothing conducts. Going from STOP to RUN is a **cold restart**: markers, timers, counters and edges start from 0. A CPU without enough supply voltage stays in STOP even on RUN: the Messages panel shows a warning that says to wire a 24 V DC supply to L+ and M, and the tooltip of the RUN/STOP switch says the same.
 
 <figure markdown="span">
   ![The program sheet PLC A1 with the CPU in STOP: the badge A1: STOP at the top right, and all networks grey](../assets/media/light/plc-stop-badge.png){ width="800" }
 </figure>
 
-**Tools → PLC** has the PLC commands in one place: New PLC Program Sheet, New Network, New GRAFCET Chart, New ST Block, Check ST, Symbols from Wiring, PLC RUN/STOP, Unforce All and the Symbol Table and ST Editor panels. An entry that cannot run now is greyed; its tooltip says why.
+**Tools → PLC** has the PLC commands in one place: New PLC Program Sheet, New Network, New GRAFCET Chart, New ST Block, Check ST, Symbols from Wiring, PLC RUN/STOP, Unforce All, the Symbol Table and ST Editor panels and **I/O List...**. An entry that cannot run now is greyed; its tooltip says why.
 
 <figure markdown="span">
   ![The Tools → PLC menu](../assets/media/light/plc-tools-menu.png){ width="600" }
@@ -163,7 +168,7 @@ While the simulation runs:
 
 **Forcing** holds an input or output at a value, whatever the circuit or the program does.
 
-- Right-click a contact, coil or variable: **Force A1.%I0.0 to 0** (or 1), **Unforce A1.%I0.0**.
+- Right-click a contact, coil or variable: **Force Stop (%I0.0) to 0** (or 1), **Unforce Stop (%I0.0)**. An address without a symbol is named alone (**Force %Q0.1 to 1**).
 - Or type a value in the **Force** column of the Symbol table, or use its buttons **Force** and **Unforce**.
 - **Unforce All** removes every force of the CPU. It is in the context menu, in **Simulation → PLC**, in **Tools → PLC** and below the Symbol table.
 
@@ -179,7 +184,7 @@ A forced input is set before the program runs, a forced output after it. Markers
 
 ## Scope
 
-**Add A1.%Q0.1 to Scope** in the context menu, or **Add to Scope** in the Symbol table, records an operand. A bit is a logic lane, a word a number lane. Since version 0.19 these lanes are saved with the project. GRAFCET steps go to the Scope as `A1.X3` and `A1.X3.T`.
+**Add A1.%Q0.1 to Scope** in the context menu, or **Add to Scope** in the Symbol table, records an operand, also while the simulation is stopped (the lane fills from the next start). A bit is a logic lane, a word a number lane. Since version 0.19 these lanes are saved with the project. GRAFCET steps go to the Scope as `A1.X3` and `A1.X3.T`.
 
 <figure markdown="span">
   ![The Scope with the lanes A1.%Q0.1 and A1.%Q0.2: star for 5 s, then delta](../assets/media/light/plc-scope.png){ width="800" }
@@ -187,7 +192,7 @@ A forced input is set before the program runs, a forced output after it. Markers
 
 ## Checks
 
-These errors stop the start of the simulation: a Ladder network that is not series-parallel, a loop in a Ladder network, an element without an operand, an unknown operand, an FBD connection driven by two outputs, and (since 0.21) an operand that is **written in more than one place**: two coils, a coil and a Write variable, a coil and a GRAFCET action, a coil and an ST block, two ST blocks or two charts. Write it in one place and join the conditions there (parallel contacts for OR). Set and Reset coils may share an operand with each other and with one coil. The N, D and L actions of the steps of one chart are joined by OR and count as one place.
+These errors stop the start of the simulation: a Ladder network that is not series-parallel, a loop in a Ladder network, an element without an operand, an unknown operand, an FBD connection driven by two outputs, and (since 0.21) an operand that is **written in more than one place**: two coils, a coil and a Write variable, a coil and a GRAFCET action, a coil and an ST block, two ST blocks or two charts. Write it in one place and join the conditions there (parallel contacts for OR); the message names the symbol and its address, for example *Motor (%Q0.0)*. Set and Reset coils may share an operand with each other and with one coil. The N, D and L actions of the steps of one chart are joined by OR and count as one place.
 
 These warnings are listed in **Project Settings**, tab **ERC**, where you can set each to Off, Info, Warning or Error: *PLC program sheet without a CPU*, *PLC operand of the wrong type*, *PLC address without an I/O module*, *PLC I/O modules on the same addresses*, and since 0.19 the GRAFCET and ST warnings *GRAFCET chart without an initial step*, *GRAFCET step no transition leads to*, *GRAFCET transition without a receptivity*, *PLC symbol named like a GRAFCET step* and *ST CASE label covered twice*.
 
@@ -197,7 +202,7 @@ The checks of charts and ST blocks are on the pages [GRAFCET](../plc/grafcet.md#
 
 ## I/O list
 
-The **I/O list** has one row per module channel: address, symbol, type, comment, module, terminal, connected device and location. Its pages follow the bill of materials and the wire list in print and PDF. **File → Export Reports...** with **BOM and wire list** adds it to the Excel workbook. On the command line: `CircuitSimCli --project my.csim --export-report plcio io.xlsx`.
+The **I/O list** has one row per module channel: address, symbol, type, comment, module, terminal, connected device and location. Its pages follow the bill of materials and the wire list in print and PDF. **Tools → PLC → I/O List...** opens **File → Export Reports...** with the report **I/O list** chosen (CSV or Excel); **BOM, wire list and I/O list** writes all three into one Excel workbook. On the command line: `CircuitSimCli --project my.csim --export-report plcio io.xlsx`.
 
 <figure markdown="span">
   ![The I/O list of the example with 12 rows](../assets/media/light/plc-io-list.png){ width="800" }
@@ -215,7 +220,7 @@ On a program sheet the AI assistant reads the program as text (for example `%Q0.
 
 ## Licence
 
-Opening, viewing, simulating, monitoring, forcing, RUN/STOP, tests, grading and checking ST code are free. Editing program sheets (also GRAFCET charts and ST blocks) and the symbol table, and placing PLC hardware, need a licence with the **PLC** feature. The feature costs nothing at the moment (price *No charge*), but it needs a licence file: **Help › License...** in the app. Without it, the electrical circuit stays editable, so a project with a PLC never becomes view-only.
+Opening, viewing, simulating, monitoring, forcing, RUN/STOP, tests, grading and checking ST code are free. Editing program sheets (also GRAFCET charts and ST blocks) and the symbol table, and placing PLC hardware, need a licence with the **PLC** feature. The feature costs nothing at the moment (price *No charge*), but it needs a licence file: **Help › License...** in the app. Without it, **New PLC Project** and the PLC element buttons are greyed with the reason as their tooltip, and the electrical circuit stays editable, so a project with a PLC never becomes view-only. A student copy of an exercise is the exception: its unlocked program sheets and its symbol table can be edited without the licence (see [Exercises](../app/exercises.md#exercises-on-a-plc-program)).
 
 ## Related pages
 

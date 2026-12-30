@@ -21,11 +21,11 @@ A **contactor** is a switch that a coil operates: when current flows through the
 1. On the start page, click **New Electrical Project**. Or choose **File** → **New** → **Project**.
 2. An empty Electrical sheet opens. The middle of the sheet says how to start.
 
-On the sheet, the mouse wheel zooms and dragging empty space pans the view. ++f++ fits the sheet into the view.
+On the sheet, the mouse wheel zooms and a drag with the middle mouse button pans the view. A left drag on empty space draws a selection box. ++f++ fits the sheet into the view.
 
 ## 2. Place the parts
 
-The **Component Browser** on the left lists the parts by group. Click a part, then click the sheet to place it, or drag the part onto the sheet. ++"/"++ searches a part by name. ++r++ turns the part while you place it, ++esc++ stops placing.
+The **Component Browser** on the left lists the parts by group. Click a part, then click the sheet to place it, or drag the part onto the sheet. ++"/"++ (**Find Part**) puts the cursor in its search field; everyday words such as *lamp*, *stop* or *24V* find the parts too. ++r++ turns the part while you place it, ++esc++ stops placing.
 
 Place these parts. The exact place doesn't matter.
 
@@ -88,11 +88,12 @@ Press ++w++ (**Wire**). Click a pin to start a wire and click the next pin to fi
 
 ## If something goes wrong
 
-**Simulation** → **Check Circuit** lists what is wrong. The **Messages** panel shows each finding; double-click one to see the place.
+In the ribbon, **Simulation** → **Check** → **Circuit** (*Check Circuit*) lists what is wrong. The **Messages** panel shows each finding; double-click one to see the place.
 
 | What you see | What it means | What to do |
 |---|---|---|
-| A message ends in *the part is not linked to one* | An aux contact is not bound. | Do step 3 again for that contact. |
+| A message says *This contact is not bound to a coil or button* | An aux contact is not bound. | Do step 3 again for that contact. |
+| A warning says *No supply* | The circuit has no supply, or `G1` is missing. | Place the **DC supply** from **Sources** and wire it (wires 1 and 4). |
 | Nothing happens when you click `S2` | **L+** or **M** of `G1` is not wired, or a wire doesn't end on a pin. | Check wires 1 and 4. |
 | `Q1` drops out when you let go of `S2` | The self-holding contact is not parallel to `S2`, or it belongs to another device. | Check wires 2 and 3 and the contact's **Bound to**. |
 | `P1` stays dark while `Q1` is on | The lamp contact is not bound to `Q1`, or **X2** is not wired to **M**. | Bind the contact, check wire 5. |

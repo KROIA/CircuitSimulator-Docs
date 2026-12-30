@@ -27,19 +27,19 @@ Choose **File → Open Example → Barrier lesson**. The project has:
 
 ## 2. Open the scene tab
 
-In the Project panel, double-click **Gate** under **Scenes** (or select it and press **Enter**). The scene tab opens with its own colour. Its ribbon has the tabs **Home**, **Insert** and **Arrange**; the **Scene Hierarchy** lists the scene parts.
+The project opens with its first scene, `Gate`, in a split beside the sheet. To open it again, double-click **Gate** under **Scenes** in the Project panel (or select it and press **Enter**); the **Pages** panel lists the scenes too. The scene tab has its own colour. Its ribbon has the tabs **Home**, **Insert** and **Arrange**: **Insert** has **Scene Part**, the **Links** group with **Link to Signal...** and **Link Shaft...**, and the groups **Shapes** and **Text and Image** for drawings of the scene's own; **Arrange** groups shapes and changes their order. The **Scene Hierarchy** lists the scene parts.
 
 ## 3. Place the barrier
 
 The example already has the scene part `Barrier1`. To place one more:
 
-1. Click **Insert → Scene Part** and choose **Barrier**, or drag **Barrier** from the **Assembly Library** onto the scene.
+1. Click **Insert → Scene Part** and choose **Barrier**, or drag **Barrier** from the **Assembly Library** onto the scene. An assembly file of your own goes in with **Scene Part → From File...** or by dropping the `.csasm` file onto the scene: it is copied into the project.
 2. The new scene part is selected and gets a name, for example `Barrier2`. Rename it in **Properties**.
 3. Move it with the gizmo or the key **M**.
 
 You can also select `Barrier1` and press ++ctrl+d++ (**Duplicate**), or copy it with ++ctrl+c++ and paste it with ++ctrl+v++, also into another scene.
 
-**Properties** shows the inputs of the part, for example `speed`. The value you type is used when nothing drives the input. Press **Ctrl+Z** to remove the extra part again.
+**Properties** shows the inputs of the part, for example `speed`. The value you type is used when nothing drives the input. Press **Ctrl+Z** to remove the extra part again. A double-click on a scene part (or **Open Assembly** in its context menu) opens its assembly.
 
 ## 4. Link the signals
 
@@ -56,9 +56,10 @@ Written as text, the barrier input is `scene:Gate/Barrier1.open`.
 To make a link yourself:
 
 - drag a signal in the **Signal interface** panel onto a port of the scene part, or
-- right-click `K1` on the sheet and choose **Link to Scene Port...**, or right-click the scene part and choose **Link to Signal...**.
+- select the scene part and click **Insert → Link to Signal...**, or right-click it and choose **Link to Signal...**, or
+- right-click `K1` on the sheet and choose **Link to Scene Port...**.
 
-Only signals that fit are listed: the units must be of the same kind. Click **x** on a link to remove it. Each link is one undo step.
+The signals whose unit fits come first, and the filter field finds one by name; if the list is empty, it says why. The units of both ends must be of the same kind. The **Signal interface** panel lists all signal links of the project; click **×** on a link to remove it. Each link is one undo step. When you delete a linked scene part, the status bar says which links now lead nowhere; **Undo** brings the part back.
 
 <figure markdown="span">
   ![The Signal interface panel: the signals of K1 and the ports of Barrier1 with their links and live values](../assets/media/light/scene-signal-interface.png){ width="800" }
@@ -81,7 +82,7 @@ Hold the mouse over `Barrier1` to see the values of its ports and its links.
 
 ## 6. Show the link lines
 
-While the simulation runs, hold **Ctrl** and click `Barrier1` (or `K1` on the sheet). Lines show its signal links: green is on, grey is off, blue is a number that is not 0. The parts at the other ends glow. **Esc** hides the lines.
+While the simulation runs, hold **Ctrl** and click `Barrier1` (or `K1` on the sheet). Lines show its signal links: green is on, grey is off, blue is a number that is not 0. The parts at the other ends glow. **Esc** hides the lines. While you edit, select a part and choose **View → Show Links**: the links show as grey lines.
 
 <figure markdown="span">
   ![Show Links for Barrier1: the sheet and the scene tab side by side, lines from K1 and R1 to the barrier, a line from the barrier to B1](../assets/media/light/scene-link-lines.png){ width="800" }

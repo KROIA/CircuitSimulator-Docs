@@ -42,10 +42,10 @@ Die CPU und ihre Baugruppen sind **ein Betriebsmittel** mit einem BMK, zum Beisp
   ![Das Elektrik-Blatt des Beispiels: die SPS A1 mit CPU, DI 8 und DQ 4 Relais, die I/O-Beschriftungen an den Kanälen](../assets/media/light/plc-hardware.png){ width="800" }
 </figure>
 
-Ein Rechtsklick auf die CPU bietet **Neues SPS-Programm** und **Symboltabelle**.
+Ein Rechtsklick auf die CPU bietet **Neues SPS-Programmblatt** und **Symboltabelle**.
 
 <figure markdown="span">
-  ![Das Kontextmenü der CPU A1 mit Neues SPS-Programm und Symboltabelle](../assets/media/light/plc-cpu-menu.png){ width="400" }
+  ![Das Kontextmenü der CPU A1 mit Neues SPS-Programmblatt und Symboltabelle](../assets/media/light/plc-cpu-menu.png){ width="400" }
 </figure>
 
 ## Adressen
@@ -58,7 +58,7 @@ Ein Rechtsklick auf die CPU bietet **Neues SPS-Programm** und **Symboltabelle**.
 | `%IW64`, `%QW64`, `%MW10` | Wort (INT); die Bytenummer ist gerade |
 | `%MD8` | Doppelwort (REAL); die Bytenummer ist durch 4 teilbar |
 
-Bytes gehen von 0 bis 127, Bits von 0 bis 7. Wörter und Bits eines Bereichs überlappen: `%MW0` enthält `%M0.0` bis `%M1.7`. Deutsche Steuerungen schreiben E und A statt I und Q; Circuit Simulator schreibt immer `%I` und `%Q`.
+Bytes gehen von 0 bis 127, Bits von 0 bis 7. Wörter und Bits eines Bereichs überlappen: `%MW0` enthält `%M0.0` bis `%M1.7`. Deutsche Steuerungen schreiben E und A statt I und Q; Circuit Simulator schreibt immer `%I` und `%Q`. Sie können eine Adresse ohne `%` tippen, zum Beispiel `E0.1` (oder `I0.1`): Sie wird als `%I0.1` gespeichert, und die Eigenschaften oder die Statusleiste sagen es.
 
 Außerhalb des Programms (Oszilloskop, Skripte, Stimulusdateien) nennen Sie einen Operanden mit dem BMK der CPU davor: `A1.%Q0.0`, oder mit einem Symbol in doppelten Anführungszeichen: `A1."K1_Line"`.
 
@@ -73,14 +73,15 @@ Ein Symbol gibt einer Adresse einen Namen, zum Beispiel `Start` für `%I0.1`. Si
 </figure>
 
 - Die Spalten sind **Name**, **Adresse**, **Typ** und **Kommentar**. Der Typ folgt aus der Adresse.
-- **Hinzufügen** legt ein Symbol auf dem ersten freien Merkerbit an; **Entfernen** entfernt die ausgewählten.
+- **Hinzufügen** legt ein Symbol auf dem ersten freien Merkerbit an; **Entfernen** entfernt die ausgewählten in einem Rückgängig-Schritt. Elemente, die ein entferntes Symbol noch nennen, behalten den Namen, in der Warnfarbe gezeichnet.
+- Solange die Tabelle leer ist, sagt ein Hinweis, wie Sie beginnen.
 - **Symbole aus Verdrahtung** legt für jeden verdrahteten Kanal ohne Symbol eines an, benannt nach dem Betriebsmittel am anderen Ende, zum Beispiel `K1`.
 
 Ein Symbolname besteht aus den Buchstaben A bis Z, Ziffern und `_`, höchstens 64 Zeichen. Er beginnt nicht mit einer Ziffer. Namen und Adressen sind je CPU eindeutig. Wenn Sie ein Symbol umbenennen, folgt jeder Operand des Programms.
 
 ## Programmblätter und Netzwerke
 
-Jede CPU hat ein oder mehrere **Programmblätter**. Sie legen eines mit **Neues SPS-Programm** an der CPU an oder auf einem Programmblatt mit **Einfügen → Netzwerk → Neues Programmblatt**. Auf einem Programmblatt wechseln das Menüband und der Bauteilbrowser in die Domäne **SPS**.
+Jede CPU hat ein oder mehrere **Programmblätter**. Am schnellsten beginnen Sie mit **Neues SPS-Projekt** auf der Startseite oder **Datei → Neu → SPS-Projekt**: Es setzt eine 24-V-DC-Versorgung, eine CPU, eine DI 8 und eine DQ 8 mit bereits verdrahtetem L+ und M und öffnet das Programmblatt der CPU; **Starten** schaltet die CPU sofort in RUN. In einem Projekt legen Sie ein Programmblatt mit **Neues SPS-Programmblatt** im Kontextmenü der CPU an oder auf einem Programmblatt mit **Einfügen → Netzwerk → Neues SPS-Programmblatt**. Auf einem Programmblatt wechseln das Menüband und der Bauteilbrowser in die Domäne **SPS**.
 
 <figure markdown="span">
   ![Das Programmblatt PLC A1 mit fünf KOP-Netzwerken und dem SPS-Menüband mit den Gruppen Kontaktplan, Bausteine und Netzwerk](../assets/media/light/plc-program-sheet.png){ width="800" }
@@ -92,15 +93,17 @@ Ein **Netzwerk** ist eine Gruppe verbundener Elemente. Die CPU führt die Netzwe
 
 Ein KOP-Netzwerk beginnt an der **linken Schiene**. Kontakte in Reihe sind UND, Kontakte parallel sind ODER; die Spule steht rechts. Die Registerkarte **Einfügen** hat die Gruppen:
 
-- **Kontaktplan**: Linke Stromschiene, Schliesser, Öffner, Spule; der Pfeil einer Schaltfläche listet alle ihre Elemente: *Rechte Stromschiene* unter Linke Stromschiene, die Flankenkontakte unter Schliesser, *Negierte Spule*, *Setzspule* und *Rücksetzspule* unter Spule;
+- **Kontaktplan**: Linke Stromschiene, Schliesser, Öffner, Spule, Kontakt parallel; der Pfeil einer Schaltfläche listet alle ihre Elemente: *Rechte Stromschiene* unter Linke Stromschiene, die Flankenkontakte unter Schliesser, *Negierte Spule*, *Setzspule* und *Rücksetzspule* unter Spule;
 - **Bausteine**: TON (TOF, TP), CTU (CTD, CTUD), R_TRIG (F_TRIG), SR (RS);
-- **Netzwerk**: Neues Netzwerk, Neues Programmblatt.
+- **Netzwerk**: Neues Netzwerk, Neues SPS-Programmblatt.
+
+**Kontakt parallel** legt einen ODER-Zweig an, zum Beispiel die Selbsthaltung eines Starttasters: Wählen Sie einen oder mehrere Kontakte eines Strompfads aus und klicken Sie darauf, oder Rechtsklick → **Kontakt parallel**. Ein neuer Schliesser kommt darunter, um sie herum verdrahtet, und ist ausgewählt, damit Sie gleich seinen Operanden eingeben.
 
 Ein KOP-Netzwerk muss aus Reihen- und Parallelschaltungen bestehen. Eine Brücke zwischen zwei Zweigen verhindert den Start der Simulation, und der Bereich Meldungen zeigt, wo sie liegt.
 
 ### Funktionsplan (FUP)
 
-Im FUP verdrahten Sie Bausteine: UND, ODER, XOR, NICHT, Vergleicher (EQ, NE, GT, GE, LT, LE), Rechnen (ADD, SUB, MUL, DIV, LIMIT), MOVE, NORM_X, SCALE_X, Zeiten und Zähler. **Variable lesen** bringt einen Operanden ins Netzwerk, **Variable schreiben** schreibt ein Ergebnis. Ein FUP-Netzwerk läuft in der Reihenfolge seines Datenflusses.
+Im FUP verdrahten Sie Bausteine: UND, ODER, XOR, NICHT, Vergleicher (EQ, NE, GT, GE, LT, LE), Rechnen (ADD, SUB, MUL, DIV, LIMIT), MOVE, NORM_X, SCALE_X, Zeiten und Zähler. **Variable lesen** bringt einen Operanden ins Netzwerk, **Variable schreiben** schreibt ein Ergebnis. Die Registerkarte **FUP** hat die Gruppen **Bitverknüpfung** (UND, ODER, XOR, NICHT), **Funktionen** (Vergleicher, Rechnen, MOVE, NORM_X, SCALE_X), **Variablen** (Variable lesen, Variable schreiben) und **Netzwerk** (**Leitung**). Eine Suche nach **FUP** im Bauteilbrowser listet alle FUP-Elemente. Ein FUP-Netzwerk läuft in der Reihenfolge seines Datenflusses.
 
 Seit 0.21 darf ein FUP-Netzwerk eine **Rückführung** haben: Bausteine, die sich gegenseitig speisen, oder ein Baustein, der seinen eigenen Eingang speist. Dafür brauchen Sie keine Markierung. Die CPU schneidet die Schleife bei ihrem ersten Baustein auf (dem obersten auf dem Blatt; bei gleicher Höhe dem linken). Der Eingang dieses Bausteins, der aus der Schleife kommt, liest den Wert des **letzten** SPS-Zyklus. Eine Schleife aus ADD 1 und MOVE zählt also pro SPS-Zyklus um eins hoch. Der Bereich Meldungen zeigt beim Baustein und bei den Drähten der Schleife die Info *Rückführung, einen SPS-Zyklus später gelesen*, und während die Simulation läuft, zeigt der Eingang ein kleines Schild **Rückführung**. Ein KOP-Netzwerk darf eine solche Schleife weiterhin nicht enthalten.
 
@@ -112,7 +115,9 @@ Seit 0.21 darf ein FUP-Netzwerk eine **Rückführung** haben: Bausteine, die sic
 
 Jeder Kontakt, jede Spule und jede Variable hat in **Eigenschaften** den Parameter **Operand**. Geben Sie eine Adresse oder ein Symbol ein; das Feld schlägt die Symbole der CPU vor.
 
-Doppelklicken Sie auf ein Element, um seinen Operanden direkt zu bearbeiten. Das Feld öffnet sich über dem Operandentext und folgt dem Blatt, wenn Sie zoomen oder verschieben. ++enter++ übernimmt den Text, ++esc++ bricht ab; ein Klick daneben schließt das Feld.
+Ein Name, der noch nicht in der Symboltabelle steht, zum Beispiel `Lampe`, bleibt erhalten. Das Blatt zeichnet ihn in der Warnfarbe, und **Eigenschaften** zeigt *Lampe steht nicht in der Symboltabelle; bis dahin weist Ausführen das Programm zurück.* mit der Schaltfläche **Lampe zur Symboltabelle hinzufügen**, die ihn als BOOL-Merker anlegt. Ändern Sie seine Adresse in der Symboltabelle, wenn er ein Eingang oder Ausgang ist. Die Vorgabezeit **PT** eines Zeitglieds nimmt Sekunden (`5`), `500 ms` oder eine IEC-Zeit wie `T#5s` oder `T#1m30s`.
+
+Doppelklicken Sie auf ein Element, um seinen Operanden direkt zu bearbeiten; bei einem Zeitglied bearbeitet das Feld **PT**, bei einem Zähler **PV**. Das Feld öffnet sich über dem Operandentext und folgt dem Blatt, wenn Sie zoomen oder verschieben. ++enter++ übernimmt den Text, ++esc++ bricht ab; ein Klick daneben schließt das Feld. Ein Text, den das Feld zurückweist, bleibt darin stehen, rot markiert, mit dem Grund im Tooltip und in der Statusleiste.
 
 Wählen Sie einen Kontakt, eine Spule, eine Variable oder eine GRAFCET-Aktion aus: Die anderen Elemente auf demselben Blatt, die denselben Operanden verwenden, erhalten einen Hintergrund und eine gestrichelte Linie vom ausgewählten Element. Ein Symbol und seine Adresse gelten als derselbe Operand.
 
@@ -139,13 +144,13 @@ Die CPU arbeitet in einem festen **Zyklus**: Sie liest alle Eingänge, führt al
 
 Die CPU startet in RUN. Klicken Sie während der Simulation auf die CPU im Elektrik-Blatt, oder klicken Sie auf den Schalter **Simulation → SPS → SPS RUN/STOP**. Der Schalter ist im Register Simulation eines Programmblatts und, solange das Projekt eine CPU hat, der Elektrik-Blätter. Er ist gedrückt, solange die CPU auf RUN steht; sein Tooltip zeigt die Stellung (*A1 steht auf RUN. Klicken, um auf STOP zu schalten.*). Er schaltet die CPU des gezeigten Programmblatts, sonst die ausgewählte oder die einzige CPU.
 
-In STOP sind alle Ausgänge 0; die Eingänge werden weiter gelesen. Ein Programmblatt einer CPU in STOP zeigt oben rechts das Schild **A1: STOP** (**A1: STOP - keine Versorgung** ohne genügend Versorgungsspannung, **A1: STOP - Zykluszeit überschritten** nach einem zu langen Zyklus) und zeichnet das ganze Programm grau: nichts leitet. Der Wechsel von STOP nach RUN ist ein **Kaltstart**: Merker, Zeiten, Zähler und Flanken beginnen wieder bei 0.
+In STOP sind alle Ausgänge 0; die Eingänge werden weiter gelesen. Ein Programmblatt einer CPU in STOP zeigt oben rechts das Schild **A1: STOP** (**A1: STOP - keine Versorgung** ohne genügend Versorgungsspannung, **A1: STOP - Zykluszeit überschritten** nach einem zu langen Zyklus) und zeichnet das ganze Programm grau: nichts leitet. Der Wechsel von STOP nach RUN ist ein **Kaltstart**: Merker, Zeiten, Zähler und Flanken beginnen wieder bei 0. Eine CPU ohne genügend Versorgungsspannung bleibt auch auf RUN in STOP: Der Bereich Meldungen zeigt eine Warnung, die sagt, dass eine 24-V-DC-Versorgung an L+ und M gehört, und der Tooltip des Schalters RUN/STOP sagt dasselbe.
 
 <figure markdown="span">
   ![Das Programmblatt SPS A1 mit der CPU in STOP: das Schild A1: STOP oben rechts, alle Netzwerke grau](../assets/media/light/plc-stop-badge.png){ width="800" }
 </figure>
 
-**Extras → SPS** hat die SPS-Befehle an einem Ort: Neues SPS-Programmblatt, Neues Netzwerk, Neue GRAFCET-Ablaufkette, Neuer ST-Baustein, ST prüfen, Symbole aus Verdrahtung, SPS RUN/STOP, Alles Forcen aufheben und die Bereiche Symboltabelle und ST-Editor. Ein Eintrag, der gerade nicht ausführbar ist, ist grau; sein Tooltip sagt, warum.
+**Extras → SPS** hat die SPS-Befehle an einem Ort: Neues SPS-Programmblatt, Neues Netzwerk, Neue GRAFCET-Ablaufkette, Neuer ST-Baustein, ST prüfen, Symbole aus Verdrahtung, SPS RUN/STOP, Alles Forcen aufheben, die Bereiche Symboltabelle und ST-Editor und **I/O-Liste...**. Ein Eintrag, der gerade nicht ausführbar ist, ist grau; sein Tooltip sagt, warum.
 
 <figure markdown="span">
   ![Das Menü Extras → SPS](../assets/media/light/plc-tools-menu.png){ width="600" }
@@ -163,7 +168,7 @@ Während die Simulation läuft:
 
 **Forcen** hält einen Eingang oder Ausgang auf einem Wert, egal was die Schaltung oder das Programm tut.
 
-- Rechtsklick auf einen Kontakt, eine Spule oder eine Variable: **A1.%I0.0 auf 0 forcen** (oder auf 1), **Forcen von A1.%I0.0 aufheben**.
+- Rechtsklick auf einen Kontakt, eine Spule oder eine Variable: **Stop (%I0.0) auf 0 forcen** (oder auf 1), **Forcen von Stop (%I0.0) aufheben**. Eine Adresse ohne Symbol steht allein (**%Q0.1 auf 1 forcen**).
 - Oder geben Sie in der Spalte **Forcen** der Symboltabelle einen Wert ein, oder verwenden Sie ihre Schaltflächen **Forcen** und **Forcen aufheben**.
 - **Alles Forcen aufheben** hebt jedes Forcen der CPU auf. Es steht im Kontextmenü, unter **Simulation → SPS**, unter **Extras → SPS** und unter der Symboltabelle.
 
@@ -179,7 +184,7 @@ Ein geforcter Eingang wird vor dem Programm gesetzt, ein geforcter Ausgang danac
 
 ## Oszilloskop
 
-**A1.%Q0.1 zum Oszilloskop hinzufügen** im Kontextmenü oder **Zum Oszilloskop hinzufügen** in der Symboltabelle zeichnet einen Operanden auf. Ein Bit ist eine Logikspur, ein Wort eine Zahlenspur. Seit Version 0.19 werden diese Spuren mit dem Projekt gespeichert. GRAFCET-Schritte kommen als `A1.X3` und `A1.X3.T` ins Oszilloskop.
+**A1.%Q0.1 zum Oszilloskop hinzufügen** im Kontextmenü oder **Zum Oszilloskop hinzufügen** in der Symboltabelle zeichnet einen Operanden auf, auch bei gestoppter Simulation (die Spur füllt sich ab dem nächsten Start). Ein Bit ist eine Logikspur, ein Wort eine Zahlenspur. Seit Version 0.19 werden diese Spuren mit dem Projekt gespeichert. GRAFCET-Schritte kommen als `A1.X3` und `A1.X3.T` ins Oszilloskop.
 
 <figure markdown="span">
   ![Das Oszilloskop mit den Spuren A1.%Q0.1 und A1.%Q0.2: 5 s Stern, dann Dreieck](../assets/media/light/plc-scope.png){ width="800" }
@@ -187,7 +192,7 @@ Ein geforcter Eingang wird vor dem Programm gesetzt, ein geforcter Ausgang danac
 
 ## Prüfungen
 
-Diese Fehler verhindern den Start der Simulation: ein KOP-Netzwerk, das nicht aus Reihen- und Parallelschaltungen besteht, eine Schleife in einem KOP-Netzwerk, ein Element ohne Operand, ein unbekannter Operand, eine FUP-Verbindung, die von zwei Ausgängen getrieben wird, und (seit 0.21) ein Operand, der **an mehr als einer Stelle geschrieben** wird: zwei Spulen, eine Spule und eine Variable schreiben, eine Spule und eine GRAFCET-Aktion, eine Spule und ein ST-Baustein, zwei ST-Bausteine oder zwei Ablaufketten. Schreiben Sie den Operanden an einer Stelle und verknüpfen Sie die Bedingungen dort (parallele Kontakte für ODER). Setzspulen und Rücksetzspulen dürfen einen Operanden untereinander und mit einer Spule teilen. Die Aktionen N, D und L der Schritte einer Ablaufkette werden ODER-verknüpft und gelten als eine Stelle.
+Diese Fehler verhindern den Start der Simulation: ein KOP-Netzwerk, das nicht aus Reihen- und Parallelschaltungen besteht, eine Schleife in einem KOP-Netzwerk, ein Element ohne Operand, ein unbekannter Operand, eine FUP-Verbindung, die von zwei Ausgängen getrieben wird, und (seit 0.21) ein Operand, der **an mehr als einer Stelle geschrieben** wird: zwei Spulen, eine Spule und eine Variable schreiben, eine Spule und eine GRAFCET-Aktion, eine Spule und ein ST-Baustein, zwei ST-Bausteine oder zwei Ablaufketten. Schreiben Sie den Operanden an einer Stelle und verknüpfen Sie die Bedingungen dort (parallele Kontakte für ODER); die Meldung nennt das Symbol mit seiner Adresse, zum Beispiel *Motor (%Q0.0)*. Setzspulen und Rücksetzspulen dürfen einen Operanden untereinander und mit einer Spule teilen. Die Aktionen N, D und L der Schritte einer Ablaufkette werden ODER-verknüpft und gelten als eine Stelle.
 
 Diese Warnungen stehen in **Projekteinstellungen**, Registerkarte **ERC**, wo Sie jede auf Aus, Info, Warnung oder Fehler stellen: *SPS-Programmblatt ohne CPU*, *SPS-Operand mit falschem Typ*, *SPS-Adresse ohne I/O-Baugruppe*, *SPS-I/O-Baugruppen auf denselben Adressen*, und seit 0.19 die Warnungen zu GRAFCET und ST *GRAFCET-Ablaufkette ohne Anfangsschritt*, *GRAFCET-Schritt, zu dem keine Transition führt*, *GRAFCET-Transition ohne Weiterschaltbedingung*, *SPS-Symbol mit dem Namen eines GRAFCET-Schritts* und *ST-CASE-Marke doppelt abgedeckt*.
 
@@ -197,7 +202,7 @@ Die Prüfungen von Ablaufketten und ST-Bausteinen stehen auf den Seiten [GRAFCET
 
 ## I/O-Liste
 
-Die **I/O-Liste** hat eine Zeile je Kanal einer Baugruppe: Adresse, Symbol, Typ, Kommentar, Baugruppe, Anschluss, angeschlossenes Betriebsmittel und Ort. Ihre Seiten folgen im Druck und im PDF auf die Stückliste und die Verbindungsliste. **Datei → Berichte exportieren...** mit **Stückliste und Verbindungsliste** fügt sie der Excel-Arbeitsmappe hinzu. Auf der Kommandozeile: `CircuitSimCli --project mein.csim --export-report plcio io.xlsx`.
+Die **I/O-Liste** hat eine Zeile je Kanal einer Baugruppe: Adresse, Symbol, Typ, Kommentar, Baugruppe, Anschluss, angeschlossenes Betriebsmittel und Ort. Ihre Seiten folgen im Druck und im PDF auf die Stückliste und die Verbindungsliste. **Extras → SPS → I/O-Liste...** öffnet **Datei → Berichte exportieren...** mit dem Bericht **I/O-Liste** (CSV oder Excel); **Stückliste, Verbindungsliste und I/O-Liste** schreibt alle drei in eine Excel-Arbeitsmappe. Auf der Kommandozeile: `CircuitSimCli --project mein.csim --export-report plcio io.xlsx`.
 
 <figure markdown="span">
   ![Die I/O-Liste des Beispiels mit 12 Zeilen](../assets/media/light/plc-io-list.png){ width="800" }
@@ -215,7 +220,7 @@ Auf einem Programmblatt liest der KI-Assistent das Programm als Text (zum Beispi
 
 ## Lizenz
 
-Öffnen, Ansehen, Simulieren, Beobachten, Forcen, RUN/STOP, Tests, Bewertungen und das Prüfen von ST-Code sind frei. Zum Bearbeiten von Programmblättern (auch GRAFCET-Ablaufketten und ST-Bausteinen) und der Symboltabelle und zum Setzen von SPS-Hardware brauchen Sie eine Lizenz mit der Funktion **SPS**. Die Funktion kostet zurzeit nichts (Preis *Kostenlos*), braucht aber eine Lizenzdatei: **Hilfe › Lizenz...** in der App. Ohne sie bleibt die elektrische Schaltung bearbeitbar, ein Projekt mit SPS ist also nie nur zur Ansicht.
+Öffnen, Ansehen, Simulieren, Beobachten, Forcen, RUN/STOP, Tests, Bewertungen und das Prüfen von ST-Code sind frei. Zum Bearbeiten von Programmblättern (auch GRAFCET-Ablaufketten und ST-Bausteinen) und der Symboltabelle und zum Setzen von SPS-Hardware brauchen Sie eine Lizenz mit der Funktion **SPS**. Die Funktion kostet zurzeit nichts (Preis *Kostenlos*), braucht aber eine Lizenzdatei: **Hilfe › Lizenz...** in der App. Ohne sie sind **Neues SPS-Projekt** und die Schaltflächen der SPS-Elemente grau, mit dem Grund als Tooltip, und die elektrische Schaltung bleibt bearbeitbar, ein Projekt mit SPS ist also nie nur zur Ansicht. Ausnahme ist die Fassung für Lernende einer Übung: Ihre nicht gesperrten Programmblätter und ihre Symboltabelle lassen sich ohne Lizenz bearbeiten (siehe [Übungen](../app/exercises.md#ubungen-zu-einem-sps-programm)).
 
 ## Verwandte Seiten
 
