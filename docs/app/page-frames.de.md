@@ -44,7 +44,7 @@ Die eingebauten Variablen nehmen ihre Werte aus **Datei → Projekteigenschaften
 
 ## 4. Den Rahmen auf die Blätter setzen
 
-1. Klicken Sie im Reiter **Rahmen**, Gruppe **Datei**, auf **Auf Blättern verwenden...**. Der Rahmen wird zuerst in **Meine Rahmen** gespeichert, damit jedes Projekt ihn verwenden kann.
+1. Klicken Sie im Reiter **Rahmen**, Gruppe **Datei**, auf **Auf Blätter setzen...**. Der Rahmen wird zuerst in **Meine Rahmen** gespeichert, damit jedes Projekt ihn verwenden kann.
 2. Der Dialog zum Verwenden des Rahmens öffnet sich. Lassen Sie **Alle Blätter A3 quer** gewählt, um ihn zum Rahmen des Projekts zu machen, oder wählen Sie, dass nur die angekreuzten Blätter ihn bekommen, und kreuzen Sie diese an.
 3. Klicken Sie auf **OK**.
 
@@ -61,7 +61,7 @@ Wählen Sie **Datei → Druckvorschau...**, um die Seiten so zu sehen, wie sie g
 - Öffnen Sie ihn wieder über **Werkzeuge → Einstellungen**, Seite **Rahmen**: Wählen Sie ihn aus und klicken Sie auf **Bearbeiten...**. Wenn Sie ihn **speichern**, fragt CircuitSim, ob die Blätter des offenen Projekts den geänderten Rahmen bekommen sollen.
 - Ein einzelnes Blatt kann einen anderen Rahmen bekommen: Klicken Sie auf eine leere Stelle des Blatts und wählen Sie einen im Feld **Rahmen** in den Eigenschaften. Die Liste zeigt die mitgelieferten Rahmen, Ihre Rahmen und die Rahmen Ihrer offenen Bibliotheken.
 - Um einen Rahmen weiterzugeben, schreibt **Speichern unter** ihn als Rahmendatei (`.csframe`), und **In Bibliothek speichern...** im Reiter **Bibliothek** legt ihn in eine Bibliothek.
-- Ein mitgelieferter Rahmen öffnet sich schreibgeschützt. **In Meine Rahmen kopieren** macht eine eigene Kopie, die Sie ändern können.
+- Ein mitgelieferter Rahmen öffnet sich schreibgeschützt. **In Meine Rahmen** macht eine eigene Kopie, die Sie ändern können.
 
 Das Projekt behält eine eigene Kopie jedes Rahmens, den seine Blätter verwenden. Wenn Sie das Projekt weitergeben, sehen die Blätter auf dem anderen Computer gleich aus.
 
