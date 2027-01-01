@@ -50,10 +50,8 @@ The window always holds one project. Libraries, parts, frames and the other file
 - **Visualisation**: **Scene in This Project**, **Assembly in This Project**, **Assembly** (a file of its own) and **Scene File (.csscene)...**;
 - **Library...** and **Frame...**.
 
-<!-- shot: file-new-menu -->
-
 <figure markdown="span">
-  ![The File menu with File → New open](../assets/media/light/file-new-menu.png){ width="600" }
+  ![The File menu with File → New open (Project, PLC Project, Part, Visualisation, Library... and Frame...) and its submenu Visualisation](../assets/media/light/file-new-menu.png){ width="600" }
 </figure>
 
 You can also drag files from the Windows Explorer onto the window: libraries, parts and frames open in new tabs. **File → Open...** with another project replaces the open project; Circuit Simulator asks first if it has unsaved changes.

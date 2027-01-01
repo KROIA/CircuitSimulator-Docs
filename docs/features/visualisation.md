@@ -58,7 +58,6 @@ With the keyboard, select a slot and press ++enter++. Then pick its partner from
 
 **Open in Window** shows the columns in a larger window that follows the selection. While the simulation runs, the columns show live values and are read-only.
 
-<!-- shot: scene-signal-interface -->
 <figure markdown="span">
   ![The Signal interface panel, tab Part: the columns A · Signals in, B · This part and C · Receivers for Barrier1, joined by curved lines](../assets/media/light/scene-signal-interface.png){ width="800" }
 </figure>

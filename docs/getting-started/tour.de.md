@@ -20,7 +20,7 @@ In der Menüleiste stehen die Befehle, die nicht vom Editor abhängen:
 | **Hilfe** | **Hilfe** (++f1++), **Erste Schritte**, **Tastenkürzel**, **Fehlerbericht erstellen...**, **Rückmeldung senden...**, **Nach Aktualisierungen suchen**, **Lizenz...**, **Über** |
 
 <figure markdown="span">
-  ![Das Menü Datei mit dem Untermenü Neu: Projekt, Bauteil, Visualisierung, Bibliothek und Rahmen](../assets/media/light/file-new-menu.png){ width="600" }
+  ![Das Menü Datei mit dem Untermenü Neu: Projekt, SPS-Projekt, Bauteil, Visualisierung, Bibliothek und Rahmen](../assets/media/light/file-new-menu.png){ width="600" }
 </figure>
 
 ## Menüband

@@ -18,7 +18,9 @@ Circuit Simulator stellt den Bericht zuerst auf Ihrem Computer zusammen und zeig
 5. **E-Mail** ist freiwillig. Tragen Sie sie nur ein, wenn Sie Rückfragen zum Bericht möchten.
 6. Klicken Sie auf **Senden**.
 
-<!-- shot: bug-report-dialog -->
+<figure markdown="span">
+  ![Das Fenster Fehlerbericht erstellen mit dem geöffneten Beispiel Stern-Dreieck-Anlauf: die Teile Berichtsangaben, Geöffnetes Projekt (Schaltplan) und seine Bibliotheken, Protokolldateien und Zusammenfassung der Einstellungen mit ihren Dateien und Größen, die Schaltflächen Dateien hinzufügen..., Bildschirmfoto und Entfernen, eine Beschreibung, das leere Feld E-Mail sowie Senden, Nur Zip speichern und Abbrechen](../assets/media/light/bug-report-dialog.png){ width="700" }
+</figure>
 
 ## Was im Bericht steht
 

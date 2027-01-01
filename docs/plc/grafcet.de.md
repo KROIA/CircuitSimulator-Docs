@@ -23,7 +23,6 @@ Neu bei GRAFCET? Beginnen Sie mit dem Tutorial [Eine Fußgängerampel in GRAFCET
 
 Auf einem Programmblatt hat das Menüband den Tab **GRAFCET / ST**, nach **FUP**. Während die Simulation läuft, ist er ausgeblendet, denn dann lässt sich das Programm nicht ändern.
 
-<!-- shot: grafcet-ribbon -->
 <figure markdown="span">
   ![Der Tab GRAFCET / ST: die Gruppe GRAFCET mit Neue GRAFCET-Ablaufkette, Schritt anhängen, Rücksprung, Alternativverzweigung, Anfangsschritt, Schritt, Transition, Aktion, Parallelbalken und Sprung, und die Gruppe ST mit Neuer ST-Baustein und ST prüfen](../assets/media/light/grafcet-ribbon.png){ width="800" }
 </figure>

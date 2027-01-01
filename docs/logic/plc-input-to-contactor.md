@@ -8,9 +8,8 @@ description: "Read a pushbutton through a digital input, run a pulse timer on a 
 Electrical parts and logic parts live on separate sheets. An **interface pair** connects them: one device with an electrical side on an Electrical sheet and a logic side on a Logic sheet. In this tutorial a pushbutton S1 reads into the digital input K1, a pulse timer K3 holds the signal for 5 seconds, and the digital output K2 switches the contactor coil Q1. It takes about fifteen minutes.
 
 <figure markdown="span">
-  ![The Logic sheet "Main – Logic" with the logic sides of K1 and K2, the pulse timer K3 and the numeric display P1; the domain chip reads Logic](../assets/media/light/logic-sheet.png){ width="800" }
+  ![The Logic sheet "Main – Logic" with the logic sides of K1 and K2, the pulse timer K3 and the numeric display P1; the Pages panel lists Main and Main – Logic, both open as tabs; the domain chip reads Logic](../assets/media/light/logic-sheet.png){ width="800" }
 </figure>
-<!-- shot: logic-sheet (retake with the Pages panel listing Main and Main – Logic) -->
 
 ## Before you start
 

@@ -96,7 +96,9 @@ Das Intervall ändern Sie unter **Extras → Einstellungen → Allgemein → Bea
 
 Wurde die App unerwartet beendet, öffnet der nächste Start das Fenster **Projekte wiederherstellen**. Es listet jedes Projekt mit Änderungen, die nicht gespeichert wurden.
 
-<!-- shot: recover-projects -->
+<figure markdown="span">
+  ![Das Fenster Projekte wiederherstellen mit zwei Projekten mit ungespeicherten Änderungen, eines als Datei gespeichert und eines noch nicht gespeichert, den Spalten Projekt, Zustand, Datei und Gespeichert und den Schaltflächen Wiederherstellen, Verwerfen und Später](../assets/media/light/recover-projects.png){ width="640" }
+</figure>
 
 Die Spalte **Zustand** sagt, welche Fassung Sie bekommen:
 

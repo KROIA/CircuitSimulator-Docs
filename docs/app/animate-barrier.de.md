@@ -73,7 +73,6 @@ Ein Signal, das Eingänge speist, trägt ein Zeichen wie **→1**: die Zahl der 
 <figure markdown="span">
   ![Das Panel Signalschnittstelle im Tab Bauteil mit Barrier1 ausgewählt: Spalte A mit K1.on und R1.position, Spalte B mit den Ein- und Ausgängen von Barrier1, Spalte C mit B1 und Linien dazwischen](../assets/media/light/scene-signal-interface.png){ width="800" }
 </figure>
-<!-- shot: scene-signal-interface -->
 
 ### Selbst eine Signalverknüpfung anlegen
 

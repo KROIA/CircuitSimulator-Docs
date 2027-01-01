@@ -96,7 +96,9 @@ To change the interval, open **Tools → Settings → General → Editing** and 
 
 If the app closed unexpectedly, the next start opens the **Recover Projects** window. It lists every project with changes that were not saved.
 
-<!-- shot: recover-projects -->
+<figure markdown="span">
+  ![The Recover Projects window with two projects with unsaved changes, one saved as a file and one not saved yet, the columns Project, State, File and Saved, and the buttons Restore, Discard and Later](../assets/media/light/recover-projects.png){ width="640" }
+</figure>
 
 The **State** column says which copy you get:
 

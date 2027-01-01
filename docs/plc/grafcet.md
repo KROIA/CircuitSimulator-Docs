@@ -23,7 +23,6 @@ New to GRAFCET? Start with the tutorial [A pedestrian crossing in GRAFCET](pedes
 
 On a program sheet, the ribbon has the tab **GRAFCET / ST**, after **FBD**. It is hidden while the simulation runs, because you cannot change the program then.
 
-<!-- shot: grafcet-ribbon -->
 <figure markdown="span">
   ![The GRAFCET / ST tab: the group GRAFCET with New GRAFCET Chart, Append Step, Loop Back, Alternative Branch, Initial Step, Step, Transition, Action, AND Bar and Jump, and the group ST with New ST Block and Check ST](../assets/media/light/grafcet-ribbon.png){ width="800" }
 </figure>

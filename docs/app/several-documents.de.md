@@ -50,10 +50,8 @@ Das Fenster enthält immer genau ein Projekt. Bibliotheken, Bauteile, Rahmen und
 - **Visualisierung**: **Szene in diesem Projekt**, **Baugruppe in diesem Projekt**, **Baugruppe** (als eigene Datei) und **Szenendatei (.csscene)...**;
 - **Bibliothek...** und **Rahmen...**.
 
-<!-- shot: file-new-menu -->
-
 <figure markdown="span">
-  ![Das Menü Datei mit geöffnetem Datei → Neu](../assets/media/light/file-new-menu.png){ width="600" }
+  ![Das Menü Datei mit geöffnetem Datei → Neu (Projekt, SPS-Projekt, Bauteil, Visualisierung, Bibliothek... und Rahmen...) und seinem Untermenü Visualisierung](../assets/media/light/file-new-menu.png){ width="600" }
 </figure>
 
 Dateien lassen sich auch per Drag & Drop aus dem Windows-Explorer auf das Fenster ziehen: Bibliotheken, Bauteile und Rahmen öffnen sich in neuen Tabs. Öffnen Sie mit **Datei → Öffnen...** ein anderes Projekt, ersetzt es das geöffnete; bei nicht gespeicherten Änderungen fragt Circuit Simulator vorher nach.

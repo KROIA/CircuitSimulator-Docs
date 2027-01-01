@@ -73,7 +73,6 @@ A signal that drives inputs carries a badge such as **→1**: the number of inpu
 <figure markdown="span">
   ![The Signal interface panel on the Part tab with Barrier1 selected: column A with K1.on and R1.position, column B with the inputs and outputs of Barrier1, column C with B1, and lines between them](../assets/media/light/scene-signal-interface.png){ width="800" }
 </figure>
-<!-- shot: scene-signal-interface -->
 
 ### Make a link yourself
 

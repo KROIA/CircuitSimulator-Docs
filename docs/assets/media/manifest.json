@@ -280,7 +280,7 @@
             "width": 1280
         },
         {
-            "durationMs": 12833,
+            "durationMs": 12583,
             "frames": 91,
             "height": 800,
             "kind": "gif",
@@ -350,6 +350,33 @@
             "scene": "file-new-menu",
             "theme": "light",
             "width": 654
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 258,
+            "kind": "png",
+            "scene": "symbol-editor-new-part",
+            "theme": "light",
+            "width": 420
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 1351,
+            "kind": "png",
+            "scene": "symbol-editor",
+            "theme": "light",
+            "width": 1280
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 1351,
+            "kind": "png",
+            "scene": "symbol-editor-rules",
+            "theme": "light",
+            "width": 1280
         },
         {
             "durationMs": 0,
@@ -552,6 +579,15 @@
         {
             "durationMs": 0,
             "frames": 1,
+            "height": 900,
+            "kind": "png",
+            "scene": "ai-sim-strip",
+            "theme": "light",
+            "width": 1600
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
             "height": 551,
             "kind": "png",
             "scene": "settings-ai",
@@ -723,6 +759,15 @@
         {
             "durationMs": 0,
             "frames": 1,
+            "height": 470,
+            "kind": "png",
+            "scene": "scene-signal-interface",
+            "theme": "light",
+            "width": 1600
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
             "height": 900,
             "kind": "png",
             "scene": "scene-link-lines",
@@ -732,11 +777,11 @@
         {
             "durationMs": 0,
             "frames": 1,
-            "height": 300,
+            "height": 520,
             "kind": "png",
-            "scene": "scene-signal-interface",
+            "scene": "scene-signal-window",
             "theme": "light",
-            "width": 1600
+            "width": 960
         },
         {
             "durationMs": 0,
@@ -867,6 +912,24 @@
         {
             "durationMs": 0,
             "frames": 1,
+            "height": 640,
+            "kind": "png",
+            "scene": "bug-report-dialog",
+            "theme": "light",
+            "width": 700
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 240,
+            "kind": "png",
+            "scene": "recover-projects",
+            "theme": "light",
+            "width": 640
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
             "height": 800,
             "kind": "png",
             "scene": "start-page",
@@ -912,7 +975,7 @@
         {
             "durationMs": 0,
             "frames": 1,
-            "height": 366,
+            "height": 300,
             "kind": "png",
             "scene": "shaft-list",
             "theme": "light",
@@ -1218,6 +1281,15 @@
         {
             "durationMs": 0,
             "frames": 1,
+            "height": 900,
+            "kind": "png",
+            "scene": "blocks-split-view",
+            "theme": "light",
+            "width": 1600
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
             "height": 800,
             "kind": "png",
             "scene": "parts-pushbutton-contacts",
@@ -1290,11 +1362,11 @@
         {
             "durationMs": 11333,
             "frames": 119,
-            "height": 264,
+            "height": 340,
             "kind": "gif",
             "scene": "stardelta",
             "theme": "light",
-            "width": 446
+            "width": 574
         },
         {
             "durationMs": 15666,
@@ -1720,7 +1792,7 @@
             "width": 1280
         },
         {
-            "durationMs": 13166,
+            "durationMs": 12583,
             "frames": 91,
             "height": 800,
             "kind": "gif",
@@ -1790,6 +1862,33 @@
             "scene": "file-new-menu",
             "theme": "dark",
             "width": 654
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 258,
+            "kind": "png",
+            "scene": "symbol-editor-new-part",
+            "theme": "dark",
+            "width": 420
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 1351,
+            "kind": "png",
+            "scene": "symbol-editor",
+            "theme": "dark",
+            "width": 1280
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 1351,
+            "kind": "png",
+            "scene": "symbol-editor-rules",
+            "theme": "dark",
+            "width": 1280
         },
         {
             "durationMs": 0,
@@ -1992,6 +2091,15 @@
         {
             "durationMs": 0,
             "frames": 1,
+            "height": 900,
+            "kind": "png",
+            "scene": "ai-sim-strip",
+            "theme": "dark",
+            "width": 1600
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
             "height": 551,
             "kind": "png",
             "scene": "settings-ai",
@@ -2163,6 +2271,15 @@
         {
             "durationMs": 0,
             "frames": 1,
+            "height": 470,
+            "kind": "png",
+            "scene": "scene-signal-interface",
+            "theme": "dark",
+            "width": 1600
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
             "height": 900,
             "kind": "png",
             "scene": "scene-link-lines",
@@ -2172,11 +2289,11 @@
         {
             "durationMs": 0,
             "frames": 1,
-            "height": 300,
+            "height": 520,
             "kind": "png",
-            "scene": "scene-signal-interface",
+            "scene": "scene-signal-window",
             "theme": "dark",
-            "width": 1600
+            "width": 960
         },
         {
             "durationMs": 0,
@@ -2307,6 +2424,24 @@
         {
             "durationMs": 0,
             "frames": 1,
+            "height": 640,
+            "kind": "png",
+            "scene": "bug-report-dialog",
+            "theme": "dark",
+            "width": 700
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
+            "height": 240,
+            "kind": "png",
+            "scene": "recover-projects",
+            "theme": "dark",
+            "width": 640
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
             "height": 800,
             "kind": "png",
             "scene": "start-page",
@@ -2352,7 +2487,7 @@
         {
             "durationMs": 0,
             "frames": 1,
-            "height": 366,
+            "height": 300,
             "kind": "png",
             "scene": "shaft-list",
             "theme": "dark",
@@ -2658,6 +2793,15 @@
         {
             "durationMs": 0,
             "frames": 1,
+            "height": 900,
+            "kind": "png",
+            "scene": "blocks-split-view",
+            "theme": "dark",
+            "width": 1600
+        },
+        {
+            "durationMs": 0,
+            "frames": 1,
             "height": 800,
             "kind": "png",
             "scene": "parts-pushbutton-contacts",
@@ -2730,11 +2874,11 @@
         {
             "durationMs": 11333,
             "frames": 119,
-            "height": 264,
+            "height": 340,
             "kind": "gif",
             "scene": "stardelta",
             "theme": "dark",
-            "width": 446
+            "width": 574
         },
         {
             "durationMs": 15666,
@@ -2879,100 +3023,11 @@
             "scene": "logic",
             "theme": "dark",
             "width": 1180
-        },
-        {
-            "durationMs": 0,
-            "frames": 1,
-            "height": 900,
-            "kind": "png",
-            "scene": "blocks-split-view",
-            "theme": "light",
-            "width": 1600
-        },
-        {
-            "durationMs": 0,
-            "frames": 1,
-            "height": 900,
-            "kind": "png",
-            "scene": "blocks-split-view",
-            "theme": "dark",
-            "width": 1600
-        },
-        {
-            "durationMs": 0,
-            "frames": 1,
-            "height": 900,
-            "kind": "png",
-            "scene": "ai-sim-strip",
-            "theme": "light",
-            "width": 1600
-        },
-        {
-            "durationMs": 0,
-            "frames": 1,
-            "height": 1351,
-            "kind": "png",
-            "scene": "symbol-editor",
-            "theme": "light",
-            "width": 1280
-        },
-        {
-            "durationMs": 0,
-            "frames": 1,
-            "height": 258,
-            "kind": "png",
-            "scene": "symbol-editor-new-part",
-            "theme": "light",
-            "width": 420
-        },
-        {
-            "durationMs": 0,
-            "frames": 1,
-            "height": 1351,
-            "kind": "png",
-            "scene": "symbol-editor-rules",
-            "theme": "light",
-            "width": 1280
-        },
-        {
-            "durationMs": 0,
-            "frames": 1,
-            "height": 900,
-            "kind": "png",
-            "scene": "ai-sim-strip",
-            "theme": "dark",
-            "width": 1600
-        },
-        {
-            "durationMs": 0,
-            "frames": 1,
-            "height": 1351,
-            "kind": "png",
-            "scene": "symbol-editor",
-            "theme": "dark",
-            "width": 1280
-        },
-        {
-            "durationMs": 0,
-            "frames": 1,
-            "height": 258,
-            "kind": "png",
-            "scene": "symbol-editor-new-part",
-            "theme": "dark",
-            "width": 420
-        },
-        {
-            "durationMs": 0,
-            "frames": 1,
-            "height": 1351,
-            "kind": "png",
-            "scene": "symbol-editor-rules",
-            "theme": "dark",
-            "width": 1280
         }
     ],
     "generator": "DocMediaGenerator",
     "language": "en",
-    "skipped": [],
-    "version": "0.21.0"
+    "skipped": [
+    ],
+    "version": "0.22.0"
 }

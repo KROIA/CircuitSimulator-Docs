@@ -8,9 +8,8 @@ description: "Einen Taster über einen Digitaleingang einlesen, auf einem Logik-
 Elektrische Bauteile und Logikbauteile stehen auf getrennten Blättern. Ein **Schnittstellenpaar** verbindet sie: ein Betriebsmittel mit einer elektrischen Seite auf einem Elektrik-Blatt und einer Logikseite auf einem Logik-Blatt. In diesem Tutorial liest ein Taster S1 in den Digitaleingang K1 ein, ein Impulszeitglied K3 hält das Signal 5 Sekunden lang, und der Digitalausgang K2 schaltet die Schützspule Q1. Es dauert etwa fünfzehn Minuten.
 
 <figure markdown="span">
-  ![Das Logik-Blatt „Main – Logik“ mit den Logikseiten von K1 und K2, dem Impulszeitglied K3 und der Zahlenanzeige P1; der Domänen-Chip zeigt Logik](../assets/media/light/logic-sheet.png){ width="800" }
+  ![Das Logik-Blatt „Main – Logik“ mit den Logikseiten von K1 und K2, dem Impulszeitglied K3 und der Zahlenanzeige P1; das Panel Seiten listet Main und Main – Logik, beide als Tabs geöffnet; der Domänen-Chip zeigt Logik](../assets/media/light/logic-sheet.png){ width="800" }
 </figure>
-<!-- shot: logic-sheet (Aufnahme mit dem Panel Seiten, das Main und Main – Logik listet) -->
 
 ## Bevor Sie beginnen
 

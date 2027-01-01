@@ -20,7 +20,7 @@ The menu bar holds the commands that don't depend on the editor:
 | **Help** | **Help** (++f1++), **Getting Started**, **Keyboard Shortcuts**, **Create Bug Report...**, **Send Feedback...**, **Check for Updates**, **License...**, **About** |
 
 <figure markdown="span">
-  ![The File menu open with its submenu New: Project, Part, Visualisation, Library and Frame](../assets/media/light/file-new-menu.png){ width="600" }
+  ![The File menu open with its submenu New: Project, PLC Project, Part, Visualisation, Library and Frame](../assets/media/light/file-new-menu.png){ width="600" }
 </figure>
 
 ## Ribbon

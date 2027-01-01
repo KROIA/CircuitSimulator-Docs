@@ -58,7 +58,6 @@ Mit der Tastatur wählen Sie einen Anschluss aus und drücken ++enter++. Dann w�
 
 **Im Pop-out öffnen** zeigt die Spalten in einem größeren Fenster, das der Auswahl folgt. Während die Simulation läuft, zeigen die Spalten Live-Werte und lassen sich nicht ändern.
 
-<!-- shot: scene-signal-interface -->
 <figure markdown="span">
   ![Das Panel Signalschnittstelle, Tab Bauteil: die Spalten A · Eingehende Signale, B · Dieses Bauteil und C · Empfänger für Barrier1, verbunden durch Kurven](../assets/media/light/scene-signal-interface.png){ width="800" }
 </figure>

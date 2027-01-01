@@ -18,7 +18,9 @@ Circuit Simulator first builds the report on your computer and shows you every p
 5. **E-mail** is optional. Enter it only if you want to be asked about the report.
 6. Click **Send**.
 
-<!-- shot: bug-report-dialog -->
+<figure markdown="span">
+  ![The Create Bug Report window with the Star-delta starter example open: the parts Report information, Open project (schematic) and its libraries, Log files and Settings summary with their files and sizes, the buttons Add Files..., Screenshot and Remove, a description, the empty E-mail field, and Send, Save Zip Only and Cancel](../assets/media/light/bug-report-dialog.png){ width="700" }
+</figure>
 
 ## What is in the report
 
