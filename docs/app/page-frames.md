@@ -5,7 +5,7 @@ description: "Design your own page frame and title block, fill its fields from t
 
 # Custom page frames
 
-Every sheet sits in a **frame**: the border with the zones (columns 1, 2, 3 ... and rows A, B, C ...), the **title block** and, if you like, a header strip. CircuitSim ships ready-made frames for every paper format. In this tutorial you draw a frame of your own, with your company name in the title block, and put it on all sheets of a project. It takes about fifteen minutes.
+Every sheet sits in a **frame**: the border with the zones (columns 1, 2, 3 ... and rows A, B, C ...), the **title block** and, if you like, a header strip. Circuit Simulator ships ready-made frames for every paper format. In this tutorial you draw a frame of your own, with your company name in the title block, and put it on all sheets of a project. It takes about fifteen minutes.
 
 ## Before you start
 
@@ -58,7 +58,7 @@ Choose **File → Print Preview...** to see the pages as they will be printed, w
 
 ## Change the frame later
 
-- Open it again with **Tools → Settings**, page **Frames**: select it and click **Edit...**. When you **Save** it, CircuitSim asks whether the sheets of the open project should get the changed frame.
+- Open it again with **Tools → Settings**, page **Frames**: select it and click **Edit...**. When you **Save** it, Circuit Simulator asks whether the sheets of the open project should get the changed frame.
 - One sheet can take another frame: click an empty spot of the sheet and choose one in its **Frame** box in the Properties. The box lists the built-in frames, your frames and the frames of your open libraries.
 - To share a frame, **Save As** writes it as a frame file (`.csframe`), and **Save to Library...** on the **Library** tab puts it into a library.
 - A built-in frame opens read-only. **Copy to My Frames** makes your own copy that you can change.

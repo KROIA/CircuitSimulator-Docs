@@ -13,12 +13,16 @@ Circuit Simulator was built for electrical control circuits, the kind you find i
 
 ## What the electrical domain covers
 
-- **AC and DC supplies**: single and three phase (L1, L2, L3, N, PE), and DC (DC+ and M).
-- **Control devices**: push buttons, switches, selector and key switches, sensors, contactors and relays with bound contacts, timers.
-- **Loads**: lamps in several colours, motors (one phase, three phase and DC) with speed, resistors, coils and capacitors.
+- **Sources**: single and three phase mains (L1, L2, L3, N, PE), a DC supply (L+ and M) and a 230 V AC / 24 V DC power supply.
+- **Transformers**: single phase and three phase.
+- **Control devices**: push buttons, switches, selector and key switches, position switches and sensors, contactors and relays with bound contacts, timer relays.
+- **Loads**: lamps in several colours, horns, motors (single phase, three phase and DC) with speed, and a servo drive.
+- **Passive components**: resistors, inductors, capacitors, rheostats and potentiometers.
+- **Terminals and sockets**: numbered terminals and a socket outlet.
 - **Protection**: fuses, circuit breakers, RCDs, overload relays and motor protection switches, with their aux contacts as [subparts](subparts.md).
-- **Measurement**: voltmeter, ammeter, P/Q/S power, phasors, the scope and the timing diagram.
-- **Damage**: parts can [burn out](damage.md) from overvoltage, overheating or switching too fast.
+- **Measurement**: voltmeter, ammeter, multimeter, wattmeter, P/Q/S power, phasors, the scope and the timing diagram.
+- **PLC**: a CPU and its I/O modules, see [PLC](../plc/index.md).
+- **Damage**: parts can [burn out](damage.md) from overvoltage, overload or switching too fast.
 
 ## Start here
 
@@ -52,6 +56,8 @@ Circuit Simulator was built for electrical control circuits, the kind you find i
 
 ## Related pages
 
-- [Electrical parts](parts.md): every part of the library with its parameters.
+- [Electrical parts](parts.md): every part of the library, by group.
+- [Overload and damage](damage.md): which parts break, and why.
+- [Your first circuit](../getting-started/first-circuit.md): draw and run a circuit in a few minutes.
 - [Running a simulation](../app/running-a-simulation.md): start, pause and step.
 - [Connecting logic to the control circuit](../logic/connecting-logic.md): mix electrical and digital logic.

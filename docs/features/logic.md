@@ -5,20 +5,20 @@ description: "The free Logic feature: gates, flip-flops, counters, timers and IE
 
 # Logic
 
-Put gates, timers and counters on the sheet and watch every value change while it runs. Logic parts sit right next to your control circuit, so a logic circuit can read a push button and switch a contactor. Logic is free, with no licence needed.
+Put gates, timers and counters on a Logic sheet and watch every value change while it runs. Logic parts run on their own sheets. Interface parts (digital inputs, relay outputs) join them to your control circuit, so a logic circuit can read a push button and switch a contactor. Logic is free, with no license needed.
 
 <figure markdown="span">
   ![The traffic-light logic example running, with its three outputs drawn in the scope](../assets/media/light/home-logic.gif){ width="800" }
 </figure>
 
-## Highlights
+## At a glance
 
 - **Event-driven simulation** of digital circuits.
 - **Three signal types**: a bit, an integer or a real number. A bit can also be X (undefined) or Z (open).
 - **Gates**: AND, OR, NAND, NOR with 2 to 8 inputs, XOR and NOT.
 - **32 IEC 61131-3 function blocks**: TON, TOF, TP, CTU, CTD, SR, RS, R_TRIG, F_TRIG, compare, arithmetic and type conversions.
 - **Operate and display**: logic switches and buttons, constants, clock generators, indicators and numeric displays.
-- **Bridges to the electrical world**: an electrical signal into logic, and a logic output that drives a coil.
+- **Interface parts to the electrical world**: a digital input reads an electrical signal into the logic, and a relay output lets a logic signal switch the electrical circuit.
 - **Scope and timing diagram**: record logic signals over time.
 
 ## What you can build

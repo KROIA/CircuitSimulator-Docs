@@ -26,25 +26,25 @@ Beide Seiten zusammen sind ein **Schnittstellenpaar**. Sie haben ein gemeinsames
 
 1. Platzieren Sie das Schnittstellenbauteil auf einem Blatt. Sie erhalten die Seite für die Domäne dieses Blatts.
 2. Klicken Sie mit der rechten Maustaste auf das Bauteil und wählen Sie **Andere Seite platzieren**. Circuit Simulator platziert die andere Seite, an dasselbe Betriebsmittel gebunden:
-    - in der anderen Hälfte eines geteilten Reiters, wenn diese ein Blatt der anderen Domäne zeigt;
+    - in der anderen Hälfte eines geteilten Tabs, wenn diese ein Blatt der anderen Domäne zeigt;
     - sonst auf dem ersten Blatt der anderen Domäne im Block;
     - sonst auf einem neuen Blatt *<Blatt> – Logik*, das Circuit Simulator anlegt.
 
 Der ganze Schritt ist ein Rückgängig-Schritt. **Andere Seite platzieren** ist aus, wenn beide Seiten schon platziert sind.
 
-## Schnittstelle bearbeiten (geteilter Reiter)
+## Schnittstelle bearbeiten (geteilter Tab)
 
-Um beide Seiten zugleich zu sehen, wählen Sie eine Seite aus und wählen Sie **Werkzeuge → Schnittstelle → Schnittstelle bearbeiten**, oder klicken Sie mit der rechten Maustaste darauf und wählen Sie **Schnittstelle bearbeiten**, oder öffnen Sie sie mit **Strg+Doppelklick**.
+Um beide Seiten zugleich zu sehen, wählen Sie eine Seite aus und wählen Sie **Werkzeuge › Schnittstelle › Schnittstelle bearbeiten**. Sie können auch mit der rechten Maustaste darauf klicken und **Schnittstelle bearbeiten** wählen oder die Seite mit **Strg+Doppelklick** öffnen.
 
-Ein geteilter Reiter öffnet sich: links das Elektrik-Blatt, rechts das Logik-Blatt. Jede Hälfte ist ein normales Blatt. Das Menüband folgt der Hälfte, in der Sie arbeiten. Die Partnerseite der ausgewählten Seite ist in der anderen Hälfte gestrichelt umrandet. Mit **Esc** oder dem Schließen des Reiters kommen Sie zurück.
+Ein geteilter Tab öffnet sich als eigener Tab neben den Tabs der beiden Blätter: links das Elektrik-Blatt, rechts das Logik-Blatt. Jede Hälfte ist ein normales Blatt. Das Menüband folgt der Hälfte, in der Sie arbeiten. Die Partnerseite der ausgewählten Seite ist in der anderen Hälfte gestrichelt umrandet. Mit ++esc++ oder dem Schließen des Tabs kommen Sie zurück. Dabei schließt sich nur der geteilte Tab; die Tabs der Blätter bleiben offen.
 
 ## Querverweise
 
-Unter jeder Seite schreibt Circuit Simulator, wo die andere Seite steht, zum Beispiel */2.3* (Blatt 2, Spalte 3). Ein Doppelklick springt zur anderen Seite; **Zurück** bringt Sie zurück.
+Unter jeder Seite schreibt Circuit Simulator, wo die andere Seite steht, zum Beispiel */2.3* (Blatt 2, Spalte 3). Ein Doppelklick springt zur anderen Seite; **Zurück** (++alt+left++) bringt Sie zurück.
 
 ## Seiten ohne Partner
 
-Eine Seite ohne Partner funktioniert im Editor, aber die Prüfung meldet sie: eine Warnung, wenn die andere Seite fehlt, ein Fehler, wenn eine Seite doppelt platziert ist.
+Eine Seite ohne Partner funktioniert im Editor, aber **Simulation › Prüfen › Schaltung** meldet sie im Panel **Meldungen**: eine Warnung, wenn die andere Seite fehlt, ein Fehler, wenn eine Seite doppelt platziert ist.
 
 ## Ältere Projekte
 

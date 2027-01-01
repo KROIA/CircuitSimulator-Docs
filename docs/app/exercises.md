@@ -9,12 +9,12 @@ An **exercise** is a project that a teacher prepares for students. In a **troubl
 
 The teacher works in the **master** file. It holds the task, the faults, the hints, the checks and the sample solution. The teacher exports a **student copy** and hands it out. The students solve it, save it and hand it back. The teacher grades all copies at once against the master.
 
-Making and changing an exercise needs the **Education** feature of the license. The feature costs nothing at the moment (price *No charge*), but it needs a licence file: **Help › License...** in the app. Opening and solving an exercise, measuring, the practice points and grading on the command line need no license. **Grade Submissions...** and **Test Checks** belong to the master and need the Education feature too.
+Making and changing an exercise needs the **Education** feature of the license. The feature costs nothing at the moment (price *No charge*), but it needs a license file: **Help › License...** in the app. Opening and solving an exercise, measuring, the practice points and grading on the command line need no license. **Grade Submissions...** and **Test Checks** belong to the master and need the Education feature too.
 
 ## Make an exercise
 
 1. Open or draw the circuit, for example a latch with a self-hold.
-2. On the **Exercise** ribbon tab, click **New Exercise**. A click makes a troubleshooting exercise; the arrow of the button also offers **Build Exercise**. The same entries are in **Tools** → **Exercise**.
+2. On the **Exercise** ribbon tab, click **New Exercise**. A click makes a troubleshooting exercise; the arrow of the button also offers **Build Exercise**. The same entries are in **Tools › Exercise**.
 3. The **Exercise** panel opens on the right, beside **Properties**. Fill in the **Title**, the **Task** (markdown) and the settings under **Student mode**.
 4. Add the faults, the hints, the checks and the **Sample solution**.
 5. Lock what the students may not change, and choose the **Allowed Parts...**.
@@ -47,7 +47,7 @@ There is no **Add Fault** on a PLC program sheet: the program runs apart from th
 ### Hints, checks and solution
 
 - **Hints:** type the text, set the cost in points and click **Add Hint**. The students open them one at a time; each one costs its points.
-- **Checks:** a test script (see [Test scripts](test-scripts.md)) that grades the answer. `test.faultFound('F1', { points: 3 })` gives points when the student marked fault `F1`; the right place with the wrong kind gets half the points. `test.measured('K1.13', 'K1.14', { points: 1 })` gives points for a measurement between two points. `test.measurements()` and `test.hintsUsed()` count the measurements and the hints. For a build exercise, press the buttons, wait and check the outputs: **Insert Check** → **Press, Wait, Expect** adds such lines. A misspelt check is shown with a suggestion, for example *test.signal is no check. Did you mean test.expect?*
+- **Checks:** a test script that grades the answer ([Test scripts](test-scripts.md) lists every check). `test.faultFound('F1', { points: 3 })` gives points when the student marked fault `F1`; the right place with the wrong kind gets half the points. `test.measured('K1.13', 'K1.14', { points: 1 })` gives points for a measurement between two points. `test.measurements()` and `test.hintsUsed()` count the measurements and the hints. For a build exercise, press the buttons, wait and check the outputs: **Insert Check › Press, Wait, Expect** adds such lines. A misspelt check is shown with a suggestion, for example *test.signal is no check. Did you mean test.expect?*
 - **Sample solution:** the explanation that a practice copy shows after **Submit**.
 
 ### Settings
@@ -66,7 +66,7 @@ There is no **Add Fault** on a PLC program sheet: the program runs apart from th
 - **Allowed Parts...** sets the parts a student may place: **All parts** or a list.
 - **Simulate with Faults** switches the faults on or off for your own simulation, from the next start.
 - **Preview as Student** shows the project as the students see it, read-only and without the markers. Click it again to edit.
-- **Export for Students...** writes the student copy, by default `<master>-student.csim`. The checks and the solution stay in the master, except in a practice copy. First it lists what may be wrong, for example an empty task, no checks, or in a build exercise all sheets locked, so the students have nowhere to build (**Lock for Students** → **Unlock Everything**) or no allowed parts; click **Export Anyway** or **Cancel**.
+- **Export for Students...** writes the student copy, by default `<master>-student.csim`. The checks and the solution stay in the master, except in a practice copy. First it lists what may be wrong, for example an empty task, no checks, or in a build exercise all sheets locked, so the students have nowhere to build (**Lock for Students › Unlock Everything**) or no allowed parts; click **Export Anyway** or **Cancel**.
 - **Test Checks** runs the checks twice, without changing the exercise: on the **master circuit without an answer** (a troubleshooting exercise should get few or no points here) and on a **sample answer** that marks every fault and logs each measurement the checks ask for (it should get every point). The panel shows one row per check, read as a sentence, for example *Fault F1 found*, *Measured between S1:2 and S2:2* or *K1.output is true at 0.20 s*, with *pass* or *FAIL* and the reason.
 - In a **build exercise** the master is the students' start, not the solution. **Test Checks** runs the checks on it (*The students' start (this master), no answer*: it should get few points) and on your solution. Build the solution in a copy of the master and save it, then choose it with **Test Against a Solution File...** (it should get every point).
 
@@ -79,7 +79,7 @@ There is no **Add Fault** on a PLC program sheet: the program runs apart from th
 
 ## Solve an exercise
 
-Open the teacher's file with **File** → **Open...**, or with **Open Exercise...** on the start page. A student copy opens in student mode, on its first sheet that is not locked. The **Exercise** panel shows the task (if it is hidden: **View** → **Exercise**). The **Simulation** ribbon tab has **Measure** (key ++p++) in the group **Measuring**, and **Mark Fault**, **Hint** and **Submit** in the group **Exercise**. A build exercise has no faults to find: its panel shows **Tools** with only **Measure** and the note *Build the circuit the task asks for, test it with Run, then Submit.*
+Open the teacher's file with **File › Open...**, or with **Open Exercise...** on the start page. A student copy opens in student mode, on its first sheet that is not locked. The **Exercise** panel shows the task (if it is hidden: **View › Exercise**). The **Simulation** ribbon tab has **Measure** (key ++p++) in the group **Measuring**, and **Mark Fault**, **Hint** and **Submit** in the group **Exercise**. A build exercise has no faults to find: its panel shows **Tools** with only **Measure** and the note *Build the circuit the task asks for, test it with Run, then Submit.*
 
 <figure markdown="span">
   ![The student copy of the latch exercise while simulating: a Measure reading at the black lead, an orange mark on a wire, and the Exercise panel with the task, the marks, one hint shown and the measurement list](../assets/media/light/exercise-student.png){ width="600" }
@@ -88,7 +88,7 @@ Open the teacher's file with **File** → **Open...**, or with **Open Exercise..
 The student copy hides the faults, and (unless it is a practice copy) the checks and the solution. In a troubleshooting exercise the hover probe and the net colours are usually off, the **Scope** takes no potentials or currents, and **Properties** shows no voltages or currents. The parts still show their state: a lamp lights, a coil pulls in.
 
 1. Start the simulation.
-2. **Measure**: click the red lead, then the black lead (a pin or a wire). The reading in V DC and V AC shows at the black lead and goes into the **Measurements** list. Esc drops the red lead.
+2. **Measure**: click the red lead, then the black lead (a pin or a wire). The reading in V DC and V AC shows at the black lead and goes into the **Measurements** list. ++esc++ drops the red lead.
 3. **Mark Fault**: click the part, wire or pin you think is faulty and choose the kind. The mark shows as an orange flag. Mark it again to change the kind, or choose **Remove Mark**.
 4. **Show Next Hint** opens the next hint. Its cost is taken off your points.
 5. **Submit** hands in your marks, measurements and hints. You may submit again.
@@ -100,7 +100,7 @@ In a practice copy, **Submit** runs the checks at once and shows *Points: x of y
 
 ### In the app
 
-Open the master and click **Grade Submissions...** (on the **Exercise** tab, in the Exercise panel or in **Tools → Exercise**). Click **Files...** to pick the students' copies, or **Folder...** to grade every `.csim` file of a folder. The grading runs in the background; **Cancel** stops it. The table has one row per file with **Points**, **Max**, **Result**, **Tampered** and a **Note**; expand a row to see its checks. **Export...** writes the grading report as an Excel workbook or a CSV file. Grading changes nothing in the master.
+Open the master and click **Grade Submissions...** (on the **Exercise** tab, in the Exercise panel or in **Tools › Exercise**). Click **Files...** to pick the students' copies, or **Folder...** to grade every `.csim` file of a folder. The grading runs in the background; **Cancel** stops it. The table has one row per file with **Points**, **Max**, **Result**, **Tampered** and a **Note**; expand a row to see its checks. **Export...** writes the grading report as an Excel workbook or a CSV file. Grading changes nothing in the master.
 
 <figure markdown="span">
   ![The Grade Submissions dialog with three graded copies: points, max, result and tampered per file, and the check rows of the expanded copies](../assets/media/light/exercise-grading-dialog.png){ width="600" }
@@ -127,7 +127,7 @@ The master's checks run on each copy, with the copy's faults on. The points are 
 | `tampered` | The faults or the locked content differ from the master. 0 points. |
 | `error` | The file does not open, it belongs to another exercise, or the script failed. 0 points. |
 
-For an exercise, the **Summary** has three more columns: **Measurements**, **Hints** and **Time (s)** (the working time). `CircuitSimCli --project <copy.csim> --test exercise` runs the checks of a practice copy against its own answer.
+For an exercise, the **Summary** has three more columns: **Measurements**, **Hints** and **Time (s)** (the working time). `CircuitSimCli --project <copy.csim> --test exercise` runs the checks of a practice copy against its own answer. [Grading student solutions](grading-student-solutions.md) has all the options of `--grade`.
 
 ## The AI assistant in exercises
 
@@ -146,7 +146,7 @@ The assistant never sees the hidden faults; its own simulation runs without them
 
 ## Example: Find the fault: latch
 
-**File** → **Open Example** → **Exercises** → **Find the fault: latch** opens a practice troubleshooting exercise; the start page lists it under **Exercises** too. K1 should stay on after S2 is released, held by its contact K1 13-14. In this copy it drops out.
+**File › Open Example › Exercises › Find the fault: latch** opens a practice troubleshooting exercise; the start page lists it under **Exercises** too. K1 should stay on after S2 is released, held by its contact K1 13-14. In this copy it drops out.
 
 - The fault: `F1`, a wire break on the self-hold wire from S1 to K1 13.
 - Two hints, costing 0.5 and 1 point.
@@ -175,6 +175,6 @@ Write the checks on the PLC's operands or the plant's signals, for example `test
 ## Related pages
 
 - [Test scripts](test-scripts.md): how the checks are written.
-- [Grading student solutions](grading-student-solutions.md): the grading command line in general.
+- [Grading student solutions](grading-student-solutions.md): grading in the app and on the command line, step by step.
 - [AI assistant](ai-assistant.md): modes and settings of the assistant.
 - [Sharing a library with a class](library-sharing.md): handing out parts and frames to students.

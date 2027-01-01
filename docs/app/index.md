@@ -5,7 +5,7 @@ description: "How to work with Circuit Simulator in every domain: navigation, dr
 
 # Using the app
 
-These pages cover what works the same in every domain: electrical circuits, digital logic, PLC and, later, pneumatics, hydraulics and electronics. Learn it once and use it everywhere. The domain sections ([Electrical circuits](../electrical/index.md), [Digital logic](../logic/index.md), [PLC](../plc/index.md)) then explain the parts and the behaviour of each domain.
+These pages cover what works the same in every domain: electrical circuits, digital logic, PLC, scenes and assemblies. Learn it once and use it everywhere. The domain sections ([Electrical circuits](../electrical/index.md), [Digital logic](../logic/index.md), [PLC](../plc/index.md)) then explain the parts and the behaviour of each domain.
 
 <figure markdown="span">
   ![The main window with an example open: the ribbon at the top, the sheet in the middle, the component browser on the left and the properties on the right](../assets/media/light/main-window.png){ width="600" }
@@ -17,8 +17,10 @@ These pages cover what works the same in every domain: electrical circuits, digi
 
     ---
 
-    - [Navigation](navigation.md): zoom, pan, sheets, jump to a device.
+    - [Navigation](navigation.md): zoom, pan, pages, tabs, jump to a device.
+    - [Working with several documents](several-documents.md): tabs, tab groups, own windows.
     - [Settings and appearance](settings.md): theme, grid, language, shortcuts.
+    - [Reporting a problem](bug-reports.md): bug reports, feedback and crash reports.
 
 -   :material-pencil-ruler:{ .lg .middle } **Draw**
 
@@ -32,7 +34,7 @@ These pages cover what works the same in every domain: electrical circuits, digi
 
     ---
 
-    - [Projects, sheets and pages](projects.md).
+    - [Projects, sheets and pages](projects.md): create, open, save and recover projects.
     - [Documenting a project](documenting-a-project.md): cross-references, BOM, PDF.
     - [Custom page frames](page-frames.md): your own frame and title block.
 
@@ -42,7 +44,12 @@ These pages cover what works the same in every domain: electrical circuits, digi
 
     - [Libraries](libraries.md): find, organise and share parts.
     - [Sharing a library with a class](library-sharing.md): hand out a library and its updates.
-    - [Creating custom components](custom-parts.md) in the symbol editor.
+    - [Creating custom parts](custom-parts.md) in the symbol editor.
+
+-   :material-cogs:{ .lg .middle } **Scenes and machines**
+
+    ---
+
     - [Building a barrier](assembly-barrier.md): draw a moving assembly, give it inputs and test it.
     - [Animate a barrier from the schematic](animate-barrier.md): put the barrier on a scene and link it to the circuit.
 

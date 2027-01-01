@@ -9,6 +9,8 @@ description: "How Circuit Simulator checks for updates, installs a new version a
 
 A few seconds after the window opens, Circuit Simulator checks whether a newer version is published. The check runs in the background and never holds up your work. Without a network connection nothing happens: no message and no dialog. Pre-releases are never offered.
 
+To check by hand, choose **Help › Check for Updates**. The status bar tells you the result.
+
 ## The update button
 
 When a newer version exists, a small green download button appears at the top right of the window, right of the ribbon tabs. Its tooltip names the new version and the installed one. A click only opens its menu; nothing is downloaded until you choose an entry:
@@ -25,7 +27,7 @@ With a portable folder, Circuit Simulator opens the release page instead. Downlo
 
 ## Settings
 
-**Tools → Settings → General → Updates**:
+**Tools › Settings › General › Updates**:
 
 - **Check for updates at every start**: on by default.
 - **Check now**: checks at once, also when the check at start is off.

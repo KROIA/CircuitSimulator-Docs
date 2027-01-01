@@ -25,30 +25,30 @@ The two sides together are an **interface pair**. They share one tag (for exampl
 ## Place Other Side
 
 1. Place the interface part on a sheet. You get the side for that sheet's domain.
-2. Right-click the part and choose **Place Other Side**. CircuitSim places the other side, bound to the same device:
+2. Right-click the part and choose **Place Other Side**. Circuit Simulator places the other side, bound to the same device:
     - on the other half of a split tab, when that half shows a sheet of the other domain;
     - else on the first sheet of the other domain in the block;
-    - else on a new sheet *<sheet> – Logic*, which CircuitSim makes for you.
+    - else on a new sheet *<sheet> – Logic*, which Circuit Simulator makes for you.
 
 The whole step is one undo step. **Place Other Side** is off when both sides are placed already.
 
 ## Edit Interface (split tab)
 
-To see both sides at once, select a side and choose **Tools → Interface → Edit Interface**, or right-click it and choose **Edit Interface**, or **Ctrl+double-click** it.
+To see both sides at once, select a side and choose **Tools › Interface › Edit Interface**, or right-click it and choose **Edit Interface**, or **Ctrl+double-click** it.
 
-A split tab opens: the Electrical sheet on the left, the Logic sheet on the right. Each half is a normal sheet. The ribbon follows the half you work in. The partner of the selected side is marked with a dashed outline in the other half. Press **Esc** or close the tab to go back.
+A split tab opens as a tab of its own, beside the tabs of the two sheets: the Electrical sheet on the left, the Logic sheet on the right. Each half is a normal sheet. The ribbon follows the half you work in. The partner of the selected side is marked with a dashed outline in the other half. Press ++esc++ or close the tab to go back. This closes only the split tab; the sheet tabs stay open.
 
 ## Cross-references
 
-Under each side, CircuitSim writes where the other side is, for example */2.3* (sheet 2, column 3). Double-click it to jump to the other side; **Back** brings you back.
+Under each side, Circuit Simulator writes where the other side is, for example */2.3* (sheet 2, column 3). Double-click it to jump to the other side; **Back** (++alt+left++) brings you back.
 
 ## Unpaired sides
 
-A side without its partner still works in the editor, but the check reports it: a warning when the other side is not placed, an error when a side is placed twice.
+A side without its partner still works in the editor, but **Simulation › Check › Circuit** reports it in the **Messages** panel: a warning when the other side is not placed, an error when a side is placed twice.
 
 ## Older projects
 
-Projects from CircuitSim 0.11.0 or older can have logic and electrical parts on one sheet, joined by bridges. Such a sheet is split when the project opens: the sheet keeps its electrical content, a new sheet *<sheet> – Logic* gets the logic content, and each bridge becomes an interface pair with the same tag. The circuit simulates as before. Old content that you paste is split the same way.
+Projects from Circuit Simulator 0.11.0 or older can have logic and electrical parts on one sheet, joined by bridge parts. Such a sheet is split when the project opens: the sheet keeps its electrical content, a new sheet *<sheet> – Logic* gets the logic content, and each bridge becomes an interface pair with the same tag. The circuit simulates as before. Old content that you paste is split the same way.
 
 ## German terms
 

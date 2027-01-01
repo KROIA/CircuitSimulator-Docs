@@ -1,6 +1,6 @@
 ---
 title: "Circuit Simulator"
-description: "Draw an electrical control circuit or a logic circuit, then switch it on and operate it live: what Circuit Simulator does and where to start."
+description: "Draw an electrical control circuit, a logic circuit or a PLC program, then switch it on and operate it live: what Circuit Simulator does, who it is for and where to start."
 hide:
   - navigation
   - toc
@@ -14,13 +14,15 @@ hide:
 
 Draw a schematic, press ++space++ and your circuit comes alive. Push the start button and the contactor pulls in, the motor runs and the lamp lights up. Wire it wrong and the fuse tells you. No sparks, no smoke, no ruined components.
 
+For apprentices and students who learn control circuits, teachers who show and grade them, and technicians who try an idea before they wire the cabinet.
+
 <div class="domain-chips" markdown>
 [:material-flash: Electrical circuits](electrical/index.md){ .domain-chip }
 [:material-gate-and: Digital logic](logic/index.md){ .domain-chip }
 [:material-cog-transfer-outline: PLC](plc/index.md){ .domain-chip }
-[:material-weather-windy: Pneumatics](roadmap.md){ .domain-chip .is-planned title="Planned for 0.10" }
-[:material-water-pump: Hydraulics](roadmap.md){ .domain-chip .is-planned title="Planned for 0.11" }
-[:material-chip: Electronics](roadmap.md){ .domain-chip .is-planned title="Planned for 0.13" }
+[:material-weather-windy: Pneumatics](roadmap.md){ .domain-chip .is-planned title="Paused – no version planned yet" }
+[:material-water-pump: Hydraulics](roadmap.md){ .domain-chip .is-planned title="Paused – no version planned yet" }
+[:material-chip: Electronics](roadmap.md){ .domain-chip .is-planned title="Paused – no version planned yet" }
 </div>
 
 <div class="download-buttons" markdown>
@@ -32,6 +34,9 @@ Draw a schematic, press ++space++ and your circuit comes alive. Push the start b
 </div>
 
 </div>
+
+!!! note "About this version"
+    These pages describe Circuit Simulator 0.23. The download may still be an older version. Some functions described here then arrive with the next release.
 
 <figure markdown="span">
   ![A star-delta starter in Circuit Simulator while it runs: the wires coloured by potential, current flowing, the motor turning](assets/media/light/home-hero.png){ .hero width="800" }
@@ -61,7 +66,31 @@ Draw a schematic, press ++space++ and your circuit comes alive. Push the start b
       ![The traffic-light logic example running, with its three outputs drawn in the scope](assets/media/light/home-logic.gif){ width="800" }
     </figure>
 
-    Gates, timers, counters and IEC function blocks on the same sheet as your control circuit. [Explore digital logic :octicons-arrow-right-24:](logic/index.md)
+    Gates, timers, counters and IEC function blocks on their own sheets, joined to your control circuit by interface parts. [Explore digital logic :octicons-arrow-right-24:](logic/index.md)
+
+=== ":material-cog-transfer-outline: PLC"
+
+    <figure markdown="span">
+      ![The program sheet of the example Star-delta on a PLC while the motor runs in star: the conducting contacts and coils are green, the timer shows its elapsed time](assets/media/light/plc-monitor.png){ width="800" }
+    </figure>
+
+    Place a PLC with its I/O modules, write the program in Ladder, FBD, GRAFCET or Structured Text, and watch it run. Force inputs and outputs while it runs. [Meet the PLC :octicons-arrow-right-24:](features/plc.md)
+
+=== ":material-movie-open-outline: Scenes"
+
+    <figure markdown="span">
+      ![The barrier scene in presentation: the barrier arm half open, moved by the circuit](assets/media/light/scene-presentation.png){ width="800" }
+    </figure>
+
+    Draw the machine that your circuit controls, link its moving parts to the circuit's signals, and the barrier opens when the contactor pulls in. Show it full screen in class. [See the visualisation :octicons-arrow-right-24:](features/visualisation.md)
+
+=== ":material-school-outline: Exercises"
+
+    <figure markdown="span">
+      ![A student copy of the latch exercise while it runs: a measurement at the lead, a marked wire and the Exercise panel with the task, one hint and the measurements](assets/media/light/exercise-student.png){ width="800" }
+    </figure>
+
+    Hide faults in a circuit and let the students find them with the meter, or let them build a circuit to a task. Grade the whole class in one go. [Make an exercise :octicons-arrow-right-24:](app/exercises.md)
 
 === ":material-robot-outline: AI assistant"
 
@@ -69,15 +98,15 @@ Draw a schematic, press ++space++ and your circuit comes alive. Push the start b
       ![The AI assistant builds a self-holding contactor circuit from a prompt; the change is previewed, accepted and the circuit runs](assets/media/light/home-ai.gif){ width="800" }
     </figure>
 
-    Ask about your project or let the assistant build a circuit. You see every change first and decide whether it stays. It is off by default, needs a licence, and works with local models too. [Meet the assistant :octicons-arrow-right-24:](app/ai-assistant.md)
+    Ask about your project or let the assistant build a circuit. You see every change first and decide whether it stays. It is off by default, needs a free license file, and works with local models too. [Meet the assistant :octicons-arrow-right-24:](app/ai-assistant.md)
 
 === ":material-file-document-multiple-outline: Document"
 
     <figure markdown="span">
-      ![A project page on A3 with the page frame, the title block, a contact mirror and cross-references](assets/media/light/home-documentation.png){ width="800" }
+      ![A project page on A3 with the frame, the title block, a contact mirror and cross-references](assets/media/light/home-documentation.png){ width="800" }
     </figure>
 
-    Page frames, title blocks, device tags, cross-references, a parts list and a wire list, printed to PDF. [Document a project :octicons-arrow-right-24:](app/documenting-a-project.md)
+    Frames, title blocks, device tags, cross-references, a parts list and a wire list, as a PDF. [Document a project :octicons-arrow-right-24:](app/documenting-a-project.md)
 
 ## Built for learning and for real work
 
@@ -86,7 +115,7 @@ Draw a schematic, press ++space++ and your circuit comes alive. Push the start b
 
 ### Operate it live
 
-Click a push button and hold it. Watch the contactor pull in and its contacts change. Wire colours show each potential, moving dots show the current. Probe any wire for its voltage and current.
+Click a push button and hold it. Watch the contactor pull in and its contacts change. Wire colours show each potential, moving dots show the current. Measure any wire for its voltage and current.
 
 [Running a simulation :octicons-arrow-right-24:](app/running-a-simulation.md)
 
@@ -114,30 +143,45 @@ Fuses blow, breakers and overload relays trip, an RCD sees the fault current. Pu
 <div class="feature-row" markdown>
 <div class="feature-text" markdown>
 
-### Make it your own
+### Watch the machine move
 
-Draw new parts in the symbol editor, with pins and animation rules, and simulate them right away. Design your own page frame and title block. Save a piece of a schematic as a blueprint and reuse it.
+Put a barrier, a door or a conveyor on a scene and link it to the circuit. While the circuit runs, the machine moves, and its end switches act back on the circuit. Lines show which signal drives which part.
 
-[Creating custom components :octicons-arrow-right-24:](app/custom-parts.md) · [Custom page frames :octicons-arrow-right-24:](app/page-frames.md)
+[Visualisation :octicons-arrow-right-24:](features/visualisation.md) · [Animate a barrier :octicons-arrow-right-24:](app/animate-barrier.md)
 
 </div>
 <figure class="feature-media" markdown="span">
-  ![The symbol editor with a part being drawn: its shapes, pins and animation rules](assets/media/light/symbol-editor.png){ width="600" }
+  ![Show Links for the barrier: lines from K1 and R1 to the barrier and from the barrier to the position switch B1](assets/media/light/scene-link-lines.png){ width="600" }
 </figure>
 </div>
 
 <div class="feature-row feature-row--flip" markdown>
 <div class="feature-text" markdown>
 
-### Test and grade automatically
+### Exercises and grading
 
-Write a test script that presses the buttons and checks the lamps. Run it in the app or on the command line, and grade a whole class of student solutions in one go.
+As a teacher, you build an exercise from a circuit: hide faults, add hints, checks and a sample solution. Export a copy for the students. They find the faults or build the circuit, and submit. **Grade Submissions...** grades all copies at once. Test scripts check a circuit automatically, in the app or on the command line.
 
-[Test scripts :octicons-arrow-right-24:](app/test-scripts.md) · [Grading :octicons-arrow-right-24:](app/grading-student-solutions.md)
+[Exercises :octicons-arrow-right-24:](app/exercises.md) · [Test scripts :octicons-arrow-right-24:](app/test-scripts.md) · [Grading :octicons-arrow-right-24:](app/grading-student-solutions.md)
 
 </div>
 <figure class="feature-media" markdown="span">
-  ![The Tests panel with the results of a test script](assets/media/light/tests-panel.png){ width="600" }
+  ![The teacher's master of the latch exercise: the Exercise tab, a fault marker on a wire, and the Exercise panel with the task, the faults and two hints](assets/media/light/exercise-teacher.png){ width="600" }
+</figure>
+</div>
+
+<div class="feature-row" markdown>
+<div class="feature-text" markdown>
+
+### Make it your own
+
+Draw new parts in the symbol editor, with pins and animation rules, and simulate them right away. Design your own frame and title block. Save a piece of a schematic as a blueprint and reuse it.
+
+[Creating custom parts :octicons-arrow-right-24:](app/custom-parts.md) · [Custom page frames :octicons-arrow-right-24:](app/page-frames.md)
+
+</div>
+<figure class="feature-media" markdown="span">
+  ![The symbol editor with a part being drawn: its shapes, pins and animation rules](assets/media/light/symbol-editor.png){ width="600" }
 </figure>
 </div>
 
@@ -166,21 +210,21 @@ A PLC CPU with I/O modules, programmed in Ladder, FBD, GRAFCET or Structured Tex
 </div>
 
 <div class="card domain-card is-planned" markdown>
-:material-weather-windy:{ .lg } **[Pneumatics](roadmap.md)** <span class="status-badge">Planned · 0.10</span>
+:material-weather-windy:{ .lg } **[Pneumatics](roadmap.md)** <span class="status-badge">Paused</span>
 
-ISO 1219 valves and cylinders, displacement-step diagrams, electro-pneumatics.
+ISO 1219 valves and cylinders, displacement-step diagrams, electro-pneumatics. No version planned yet.
 </div>
 
 <div class="card domain-card is-planned" markdown>
-:material-water-pump:{ .lg } **[Hydraulics](roadmap.md)** <span class="status-badge">Planned · 0.11</span>
+:material-water-pump:{ .lg } **[Hydraulics](roadmap.md)** <span class="status-badge">Paused</span>
 
-Pumps, valves, cylinders and motors on the same engine as pneumatics.
+Pumps, valves, cylinders and motors on the same engine as pneumatics. No version planned yet.
 </div>
 
 <div class="card domain-card is-planned" markdown>
-:material-chip:{ .lg } **[Electronics](roadmap.md)** <span class="status-badge">Planned · 0.13</span>
+:material-chip:{ .lg } **[Electronics](roadmap.md)** <span class="status-badge">Paused</span>
 
-Semiconductors and analogue circuits with transient analysis.
+Semiconductors and analogue circuits with transient analysis. No version planned yet.
 </div>
 
 </div>
@@ -201,7 +245,7 @@ Semiconductors and analogue circuits with transient analysis.
 
     ---
 
-    Navigation, projects, libraries, custom parts, simulation, AI and scripts.
+    Navigation, projects, libraries, your own parts, simulation, scenes, exercises, AI and scripts.
 
     [:octicons-arrow-right-24: Using the app](app/index.md)
 
@@ -215,4 +259,4 @@ Semiconductors and analogue circuits with transient analysis.
 
 </div>
 
-<p class="hero-meta">Windows 10 or 11, 64-bit · Electrical circuits and digital logic are free · The AI assistant needs a licence · English and German</p>
+<p class="hero-meta">Windows 10 or 11, 64-bit · Electrical circuits and digital logic need no license · The AI assistant, PLC programs, scenes and assemblies, and building exercises need a free license file · English and German</p>

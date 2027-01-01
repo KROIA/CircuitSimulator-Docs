@@ -1,9 +1,9 @@
 ---
-title: "Creating custom components"
+title: "Creating custom parts"
 description: "Create a new part in the symbol editor, give it pins and animation rules, then place and simulate it."
 ---
 
-# Creating custom components
+# Creating custom parts
 
 In this tutorial you make a part of your own: a buzzer. You choose what it is, draw its symbol, check its pins, make it light up while it sounds, place it on a sheet and simulate it. It takes about ten minutes.
 
@@ -11,7 +11,7 @@ A part you make yourself simulates like a built-in part. You do not write a mode
 
 ## Before you start
 
-- A project with a sheet. **File → Open Example → 24 V DC self-holding circuit** is fine, or **File → New → Project**.
+- A project with a sheet. **File → Open Example → Getting started → Latch (start here)** is fine, or **File → New → Project**.
 - Nothing else. The part stays in the project; you can put it into a library later.
 
 ## 1. Create the part
@@ -24,7 +24,7 @@ A part you make yourself simulates like a built-in part. You do not write a mode
 
 **OK** stays disabled until you have chosen something under **Based on**. That is on purpose: a part without a behaviour cannot simulate.
 
-The symbol editor opens as a tab, **Symbol: Buzzer**. The part already has two pins, `X1` and `X2`, and a plain box as its symbol.
+The symbol editor opens as a tab, **Symbol: Buzzer**. The part already has two pins, `X1` and `X2`, and a plain box as its symbol. The ribbon of this tab has **Symbol**, **Rules**, **Part** and **Tools** (with the AI assistant, while it is on).
 
 !!! tip "Other ways to a new part"
     - **File → New → Part → Electrical Part** (or **→ Logic Part**) asks the same questions and makes a part file (`.cspart`) in a tab of its own. Its **Based on** list only shows what fits: electrical parts for an electrical part, logic parts for a logic part.
@@ -79,7 +79,7 @@ Your part is in two places now:
 
 ## Closing a new part
 
-When you close the tab of a new part that is not placed yet, CircuitSim asks **Keep the new part Buzzer?**. **Keep** leaves it in the project (Component Browser, **This project**); **Remove** takes it out again. Nothing is written to disk yet: the part is saved with the project.
+When you close the tab of a new part that is not placed yet, Circuit Simulator asks **Keep the new part Buzzer?**. **Keep** leaves it in the project (Component Browser, **This project**); **Remove** takes it out again. Nothing is written to disk yet: the part is saved with the project.
 
 ## Next steps
 

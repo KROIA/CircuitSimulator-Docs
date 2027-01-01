@@ -1,26 +1,31 @@
 ---
 title: "Features"
-description: "The feature packages of Circuit Simulator: what is free, what needs a licence, and what comes in later versions."
+description: "The feature packages of Circuit Simulator: what is free, what needs a free license file, and which domains are paused."
 ---
 
 # Features
 
-Circuit Simulator is built from feature packages. Electrical circuits and digital logic are free for everyone. The AI assistant is a licensed feature, and Visualisation and PLC need a licence to edit; for now these licences cost nothing. More domains follow in later versions.
+Circuit Simulator is built from feature packages. Electrical circuits and digital logic are free for everyone and need no license. The AI assistant, and editing in Visualisation, PLC and Education, need a **license file** with that feature. At the moment these features cost nothing (price *No charge*); you only request the file.
 
-| Feature | Status | Price |
+Without the license file nothing is locked away: scenes, PLC programs and exercises still open, run and can be solved. Only editing them needs the feature.
+
+| Feature | What needs the license | Price |
 |---|---|---|
-| [:material-flash: Electric](electric.md) (incl. mechanical parts) | Available, free | Free |
-| [:material-gate-and: Logic](logic.md) | Available, free | Free |
-| [:material-robot-outline: AI assistant](ai.md) | Available, needs a licence | Free for now |
-| [:material-movie-open-outline: Visualisation](visualisation.md) (assemblies, scenes) | Available, needs a licence to edit | Free for now |
-| [:material-memory: PLC](plc.md) (Ladder, FBD, GRAFCET, ST, I/O modules) | Available, needs a licence to edit | Free for now |
-| :material-weather-windy: Pneumatics | [Planned for 0.10](../roadmap.md) | – |
-| :material-water-pump: Hydraulics | [Planned for 0.11](../roadmap.md) | – |
-| :material-chip: Electronics | [Planned for 0.13](../roadmap.md) | – |
+| [:material-flash: Electrical](electric.md) (incl. mechanical parts) | nothing, always on | Free |
+| [:material-gate-and: Logic](logic.md) | nothing, always on | Free |
+| [:material-robot-outline: AI assistant](ai.md) | the assistant itself | No charge |
+| [:material-movie-open-outline: Visualisation](visualisation.md) (assemblies, scenes) | editing assemblies and scenes, signal links | No charge |
+| [:material-memory: PLC](plc.md) (Ladder, FBD, GRAFCET, ST, I/O modules) | editing PLC programs and symbol tables, placing PLC hardware | No charge |
+| :material-school-outline: Education ([exercises](../app/exercises.md)) | building and changing exercises, **Test Checks**, **Grade Submissions...** | No charge |
+| :material-weather-windy: Pneumatics | [paused, no version planned](../roadmap.md) | – |
+| :material-water-pump: Hydraulics | [paused, no version planned](../roadmap.md) | – |
+| :material-chip: Electronics | [paused, no version planned](../roadmap.md) | – |
+
+Opening and solving an exercise, measuring and grading on the command line need no license.
 
 <div class="grid cards" markdown>
 
--   :material-flash:{ .lg .middle } **[Electric](electric.md)**
+-   :material-flash:{ .lg .middle } **[Electrical](electric.md)**
 
     ---
 
@@ -50,17 +55,23 @@ Circuit Simulator is built from feature packages. Electrical circuits and digita
 
     A PLC with I/O modules, programmed in Ladder, FBD, GRAFCET or Structured Text, with monitoring and forcing.
 
+-   :material-school-outline:{ .lg .middle } **[Exercises](../app/exercises.md)**
+
+    ---
+
+    Troubleshooting and build exercises with faults, hints and checks; grade a whole class at once.
+
 </div>
 
-## How to get a licence
+## How to get a license
 
 Free features need nothing: install the app and start.
 
-For a licensed feature such as the AI assistant:
+For a feature that needs the license file, for example the AI assistant:
 
 1. In Circuit Simulator, open **Help › License...** (German UI: *Hilfe › Lizenz...*). It opens the License page of the settings.
-2. Click **Request a License...** (German UI: *Lizenz anfordern...*). A wizard asks for the licence type (online or offline), the features, your name and the number of PCs.
+2. Click **Request a License...** (German UI: *Lizenz anfordern...*). A wizard asks for the license type (online or offline), the features, your name and the number of PCs.
 3. The wizard writes an email text for you. Send it as it says. Circuit Simulator itself sends nothing.
-4. You get a product key or a licence file. Enter it on the same page (**Help › License...**) and click **Activate**. The features turn on at once.
+4. You get a product key or a license file. Enter it on the same page (**Help › License...**) and click **Activate**. The features turn on at once.
 
-Circuit Simulator asks nothing about a licence when it starts. You can add a licence at any time.
+Circuit Simulator asks nothing about a license when it starts. You can add a license at any time.

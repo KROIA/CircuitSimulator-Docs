@@ -9,9 +9,11 @@ description: "Wie Circuit Simulator nach Updates sucht, eine neue Version instal
 
 Einige Sekunden nachdem sich das Fenster geöffnet hat, prüft Circuit Simulator, ob eine neuere Version veröffentlicht ist. Die Suche läuft im Hintergrund und hält Ihre Arbeit nie auf. Ohne Netzwerkverbindung passiert nichts: keine Meldung und kein Dialog. Vorabversionen werden nie angeboten.
 
+Um selbst zu suchen, wählen Sie **Hilfe › Nach Aktualisierungen suchen**. Die Statusleiste zeigt das Ergebnis.
+
 ## Die Update-Schaltfläche
 
-Gibt es eine neuere Version, erscheint oben rechts im Fenster, rechts neben den Reitern des Menübands, eine kleine grüne Download-Schaltfläche. Ihr Tooltip nennt die neue und die installierte Version. Ein Klick öffnet nur ihr Menü; heruntergeladen wird erst, wenn Sie einen Eintrag wählen:
+Gibt es eine neuere Version, erscheint oben rechts im Fenster, rechts neben den Tabs des Menübands, eine kleine grüne Download-Schaltfläche. Ihr Tooltip nennt die neue und die installierte Version. Ein Klick öffnet nur ihr Menü; heruntergeladen wird erst, wenn Sie einen Eintrag wählen:
 
 - **Neuerungen in** *Version*...: die Änderungen aller Versionen zwischen Ihrer und der neuen, mit Filtern und einer Suche.
 - *Version* **herunterladen und installieren**: holt das Update (siehe unten).
@@ -25,7 +27,7 @@ Bei einem portablen Ordner öffnet Circuit Simulator stattdessen die Release-Sei
 
 ## Einstellungen
 
-**Extras → Einstellungen → Allgemein → Aktualisierungen**:
+**Extras › Einstellungen › Allgemein › Aktualisierungen**:
 
 - **Bei jedem Start nach Aktualisierungen suchen**: anfangs eingeschaltet.
 - **Jetzt prüfen**: sucht sofort, auch wenn die Suche beim Start ausgeschaltet ist.

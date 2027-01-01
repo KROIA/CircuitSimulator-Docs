@@ -14,12 +14,12 @@ In this tutorial a PLC runs the lights of a pedestrian crossing with one GRAFCET
 ## Before you start
 
 - Circuit Simulator 0.19 or newer.
-- Opening, simulating, monitoring and forcing are free. Changing the chart (step 9) needs a licence with the **PLC** feature. It costs nothing at the moment (price *No charge*), but it needs a licence file: **Help › License...** in the app.
+- Opening, simulating, monitoring and forcing are free. Changing the chart (step 9) needs a license with the **PLC** feature. It costs nothing at the moment (price *No charge*), but it needs a license file: **Help › License...** in the app.
 - It helps to know the PLC basics: see the tutorial [Star-delta on a PLC](star-delta-on-a-plc.md). The elements of a chart are explained on the page [GRAFCET](grafcet.md).
 
 ## 1. Open the example
 
-Choose **File → Open Example → PLC → Pedestrian crossing (GRAFCET)**. The project has two sheets:
+Choose **File › Open Example › PLC › Pedestrian crossing (GRAFCET)**. The project has two sheets:
 
 - **Main**: the PLC `A1`, the buttons and the six lamps;
 - **PLC A1**: the program of the CPU `A1`, one GRAFCET chart.
@@ -41,7 +41,7 @@ On the sheet **Main**, the PLC `A1` has a **CPU**, an **input module DI 8** and 
 
 ## 3. Read the chart
 
-Open the sheet **PLC A1** in the **Pages** panel. The chart has 9 steps, 10 transitions and 14 actions. Read it from the top:
+Open the sheet **PLC A1** in the **Pages** panel. It opens in its own tab. The chart has 9 steps, 10 transitions and 14 actions. Read it from the top:
 
 1. **Step 0** is the initial step (the double square): cars green, pedestrians red. Two transitions follow, side by side: an **OR divergence**.
 2. `Request AND NOT Night` leads to **step 1**: cars amber. The action **S Waiting** lights the request lamp and keeps it on.
@@ -51,11 +51,13 @@ Open the sheet **PLC A1** in the **Pages** panel. The chart has 9 steps, 10 tran
 4. A second AND bar joins the two branches: its transition waits until steps 2 and 5 are both active. After `2s/X5`, **step 6** shows red and amber to the cars for 1 s. A **jump** leads back to step 0.
 5. `Night` leads from step 0 to night mode: **step 7** (amber) and **step 8** (dark) take turns every 0.5 s. After step 8, a second OR divergence decides: `500ms/X8 AND Night` jumps back to step 7, `NOT Night` jumps back to step 0.
 
+In night mode the pedestrian lights are dark; the cars see flashing amber.
+
 <figure markdown="span">
   ![The chart in edit mode: the OR divergence after step 0, the AND bar into the car and the pedestrian branch, the AND bar that joins them, and the jumps back to step 0](../assets/media/light/grafcet-chart.png){ width="800" }
 </figure>
 
-The two transitions after step 0 exclude each other: `Request AND NOT Night` and `Night` are never true together. In GRAFCET, all transitions that can clear, clear at the same time, so both branches would start if both were true.
+The two transitions after step 0 exclude each other: `Request AND NOT Night` and `Night` are never true together. In GRAFCET, all transitions that can clear, clear at the same time. So both branches would start if both were true.
 
 ## 4. Make a request
 
@@ -95,34 +97,40 @@ Save the project: since version 0.19, PLC lanes, steps included, are saved with 
 
 ## 7. Switch on night mode
 
-Switch `S2` on: when the chart is in step 0, it goes to step 7, and the amber car light flashes. A request with `S1` is now ignored, because `Request AND NOT Night` is false. Switch `S2` off: within 0.5 s the chart goes back to step 0, because the transition `NOT Night` after step 8 clears.
+Switch `S2` on. When the chart is in step 0, it goes to step 7, and the amber car light flashes. A request with `S1` is now ignored, because `Request AND NOT Night` is false. Switch `S2` off. Within 0.5 s the chart goes back to step 0, because the transition `NOT Night` after step 8 clears.
 
-You can also force the input instead of using the switch. On the sheet **PLC A1**, right-click the transition `Request AND NOT Night` after step 0 and choose **Force Night (%I0.1) to 1**. The status bar shows **Forcing active**, and the chart goes to night mode, whatever `S2` says. Right-click the transition again and choose **Unforce Night (%I0.1)** to end the force. All forces end when you stop the simulation.
+You can also force the input instead of using the switch. The context menu of a transition offers every operand in its receptivity.
+
+1. On the sheet **PLC A1**, right-click the transition `Request AND NOT Night` after step 0.
+2. Choose **Force Night (%I0.1) to 1**. The status bar shows **Forcing active**, and the chart goes to night mode, whatever `S2` says.
+3. Right-click the transition again and choose **Unforce Night (%I0.1)** to end the force.
+
+All forces end when you stop the simulation.
 
 <figure markdown="span">
   ![The context menu of the transition Request AND NOT Night while the simulation runs: Force to 1, Force to 0 and Add to Scope for A1.%I0.0 (Request) and for A1.%I0.1 (Night)](../assets/media/light/grafcet-transition-menu.png){ width="500" }
 </figure>
 
-The Symbol table does the same: right-click the CPU of `A1` on the sheet **Main**, choose **Symbol Table**, and type 1 in the column **Force** of the row `Night`.
+The symbol table does the same: right-click the CPU of `A1` on the sheet **Main**, choose **Symbol Table**, and type 1 in the column **Force** of the row `Night`.
 
 Steps themselves cannot be forced: you force the inputs, and the chart follows.
 
 ## 8. Switch to STOP and back
 
-On the sheet **PLC A1**, click the switch **Simulation → PLC → PLC RUN/STOP**. The CPU goes to STOP: all outputs go to 0, and all lamps go out. Click the switch again: the CPU makes a **cold restart**, and only the initial step 0 is active.
+On the sheet **PLC A1**, click the switch **Simulation › PLC › PLC RUN/STOP**. The CPU goes to STOP: all outputs go to 0, and all lamps go out. Click the switch again. The CPU makes a **cold restart**, and only the initial step 0 is active.
 
 ## 9. Change the green time
 
-This step needs the **PLC** feature.
+This step needs the **PLC** feature. You can only change the chart while the simulation is stopped.
 
 1. Stop the simulation.
 2. On the sheet **PLC A1**, select the transition below step 4 (receptivity `5s/X4`).
 3. In **Properties**, set **Receptivity** to `8s/X4`. When you leave the field, it checks your text: a text the CPU cannot read is marked red and is not stored. You can also double-click the transition and type the receptivity in place.
-4. Start the simulation and press `S1`: the pedestrians now have green for 8 s.
+4. Start the simulation and press `S1`. The pedestrians now have green for 8 s.
 
-Press **Ctrl+Z** to undo the change.
+Press ++ctrl+z++ to undo the change.
 
-To add a step at the end of a sequence, select a step and press ++n++ (**Append Step**): CircuitSim places a transition and a new step below it, linked, with the next free step number.
+To add a step at the end of a sequence, select a step and press ++n++ (**Append Step**). Circuit Simulator places a transition and a new step below it, linked, with the next free step number.
 
 ## 10. Run the test
 
@@ -133,7 +141,7 @@ CircuitSimCli --project :/examples/plc-crossing.csim --stimuli :/examples/plc-cr
 CircuitSimCli --project :/examples/plc-crossing.csim --test :/examples/plc-crossing.test.js
 ```
 
-The first checks 46 expectations, the second gives 21 points. In a test, `test.plcStep('A1', 4)` returns 1 while step 4 is active.
+The first checks 46 expectations, the second gives 21 points. In a test, `test.plcStep('A1', 4)` returns 1 while step 4 is active. See [Command line](../reference/command-line.md) for all switches.
 
 ## If something goes wrong
 
@@ -142,7 +150,7 @@ The first checks 46 expectations, the second gives 21 points. In a test, `test.p
 | Nothing happens when you press `S1` | Night mode is on (`S2`, or `Night` is forced), or the chart is not in step 0. | Switch `S2` off; look for **Forcing active** in the status bar and unforce. |
 | All lamps are dark | The CPU is in STOP. | Click **PLC RUN/STOP** to switch it to RUN. |
 | The simulation does not start; **Messages** names a GRAFCET element | A check failed, for example a jump to a step that does not exist. | Fix the element that the message names; see [GRAFCET](grafcet.md#checks). |
-| You can't change a receptivity | The licence has no **PLC** feature, or the simulation runs. | Stop the simulation; see [Licence](../features/plc.md#licence). |
+| You can't change a receptivity | The license has no **PLC** feature, or the simulation runs. | Stop the simulation; see [License](../features/plc.md#licence). |
 | Version 0.18 does not open the project | The project is saved in file format 8. | Use 0.19 or newer. |
 
 ## Related pages

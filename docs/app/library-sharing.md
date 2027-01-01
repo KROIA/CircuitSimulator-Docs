@@ -13,7 +13,7 @@ In this tutorial a teacher makes a library with the parts and frames of a course
 
 ## Before you start
 
-- **Teacher:** Circuit Simulator and a few parts or a frame of your own (see [Creating custom components](custom-parts.md) and [Custom page frames](page-frames.md)).
+- **Teacher:** Circuit Simulator and a few parts or a frame of your own (see [Creating custom parts](custom-parts.md) and [Custom page frames](page-frames.md)).
 - **Students:** Circuit Simulator. They do not need the library file: each project carries a copy of every library item it uses.
 
 Every library item (a part, a block, a frame or an assembly) has a fixed **id**, a **revision** that counts its saved changes, and a **history** of its earlier states. With them, Circuit Simulator knows which copy of an item is newer, also when you rename it. It never compares items by name.
@@ -27,7 +27,7 @@ Every library item (a part, a block, a frame or an assembly) has a fixed **id**,
     No library yet? **New Library...** in the same dialog makes one and selects it. When none of your libraries can be written, the list offers **My library (new)**: **Save** then creates `My library.cslib` in your library folder.
 4. For a frame: open it in its **Frame** tab, then use **Save to Library...** on the frame editor's **Library** ribbon tab.
 
-The library panel shows your library with its items. In a **Part** tab it is the **Part Library**, in a **Frame** tab the **Frame Library**. Read-only libraries are greyed out in **Save to Library...**, and the row says why; the shipped libraries are always read-only.
+The library panel shows your library with its items. In a **Part** tab this panel is the **Part Library**, in a **Frame** tab the **Frame Library**. Read-only libraries are greyed out in **Save to Library...**, and the row says why; the shipped libraries are always read-only.
 
 ## 2. Teacher: make the project and hand it out
 
@@ -87,7 +87,7 @@ So the students can work with the teacher's projects even when the IT department
 
 ## 7. See the state in the library panel
 
-The library panel shows each item with its **Name**, **Revision** and **Status**:
+The **Part Library** and the **Frame Library** panels show each item with its **Name**, **Revision** and **Status**:
 
 | Status | Meaning |
 |---|---|
@@ -120,7 +120,7 @@ Right-click an item and choose **Show Revisions...** to open the **Revisions** d
 
 ## Related pages
 
-- [Libraries](libraries.md): the component browser and your own libraries.
-- [Creating custom components](custom-parts.md): drawing parts in the symbol editor.
+- [Libraries](libraries.md): the Component Browser, your own libraries and the item history.
+- [Creating custom parts](custom-parts.md): drawing parts in the symbol editor.
 - [Custom page frames](page-frames.md): frames, zones and the title block.
 - [Working with several documents](several-documents.md): projects, libraries, parts and frames in one window.

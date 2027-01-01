@@ -1,11 +1,11 @@
 ---
 title: "Leitungen zeichnen und bearbeiten"
-description: "Bauteile platzieren, Leitungen und Abzweige zeichnen, Bauteile und Leitungen auswählen, verschieben, drehen und löschen und ein Bauteil auf einem grossen Blatt finden."
+description: "Bauteile platzieren, Leitungen und Abzweige zeichnen, Bauteile und Leitungen auswählen, verschieben, drehen und löschen und ein Bauteil auf einem großen Blatt finden."
 ---
 
 # Leitungen zeichnen und bearbeiten
 
-Diese Seite zeigt, wie Sie einen Schaltplan zeichnen: Bauteile platzieren, Leitungen ziehen und das Gezeichnete ändern. Auf Elektro- und Logikblättern geht das gleich. Wenn das Programm neu für Sie ist, beginnen Sie mit [Ihre erste Schaltung](../getting-started/first-circuit.md).
+Diese Seite zeigt, wie Sie einen Schaltplan zeichnen: Bauteile platzieren, Leitungen ziehen und das Gezeichnete ändern. Auf Elektrik- und Logik-Blättern geht das gleich. Wenn das Programm neu für Sie ist, beginnen Sie mit [Ihre erste Schaltung](../getting-started/first-circuit.md).
 
 ## Bauteile platzieren
 
@@ -14,13 +14,13 @@ Diese Seite zeigt, wie Sie einen Schaltplan zeichnen: Bauteile platzieren, Leitu
 3. Klicken Sie auf das Blatt, um es abzulegen. ++r++ dreht es vor dem Klick um eine Vierteldrehung, ++"Umschalt"+m++ spiegelt es.
 4. ++"Esc"++ oder ein Rechtsklick beendet das Platzieren.
 
-Sie können ein Bauteil auch aus dem Bauteilbrowser auf das Blatt ziehen. Der Reiter **Einfügen** enthält **Bauteil suchen** und unter **Zuletzt verwendet** die letzten Bauteile. Ein Bauteil, das auf ein Blatt einer anderen Art gehört, etwa ein Logikgatter auf einem Elektrik-Blatt, bietet ein neues Blatt dieser Art an (zum Beispiel **Neues Logik-Blatt**).
+Sie können ein Bauteil auch aus dem Bauteilbrowser auf das Blatt ziehen. Der Tab **Einfügen** enthält **Bauteil suchen** und unter **Zuletzt verwendet** die letzten Bauteile. Ein Bauteil, das auf ein Blatt einer anderen Art gehört, etwa ein Logikgatter auf einem Elektrik-Blatt, bietet ein neues Blatt dieser Art an (zum Beispiel **Neues Logik-Blatt**).
 
 Ein Bauteil, das ein Betriebsmittel steuert (eine Spule, ein Taster, eine Leuchte), bekommt sofort sein BMK: `Q1`, `S1`, `P1`. Kontakte beginnen ohne BMK. [Ordnen Sie sie](#kontakte-einer-spule-zuordnen) der Spule oder dem Taster zu, zu dem sie gehören.
 
 ## Leitungen zeichnen
 
-1. Drücken Sie ++w++ oder klicken Sie im Reiter **Start** auf **Leitung**.
+1. Drücken Sie ++w++ oder klicken Sie im Tab **Start** auf **Leitung**.
 2. Klicken Sie auf einen Anschluss. Die Leitung beginnt dort und folgt der Maus im rechten Winkel.
 3. Klicken Sie, um eine Ecke zu setzen. ++"/"++ legt die Ecke auf die andere Seite, solange die Leitung offen ist.
 4. Klicken Sie auf einen Anschluss, eine Leitung oder einen Netznamen, um die Leitung dort zu beenden. Ein Doppelklick beendet sie an der Maus, ein Rechtsklick an der letzten Ecke.
@@ -61,7 +61,7 @@ Punkte rasten zuerst an Anschlüssen ein, dann an Leitungen, dann am Raster. Ein
 - **Löschen:** ++"Entf"++ löscht die Auswahl.
 - **Rückgängig:** ++"Strg"+z++ nimmt die letzte Änderung zurück, ++"Strg"+y++ stellt sie wieder her.
 
-Kopieren, Einfügen und **Duplizieren** (++"Strg"+d++) stehen im Reiter **Start** und im Menü **Bearbeiten**. Eine eingefügte Kopie folgt der Maus, bis Sie klicken.
+Kopieren, Einfügen und **Duplizieren** (++"Strg"+d++) stehen im Tab **Start** und im Menü **Bearbeiten**. Eine eingefügte Kopie folgt der Maus, bis Sie klicken.
 
 ## Kontakte einer Spule zuordnen
 
@@ -71,13 +71,13 @@ Ein Hilfskontakt oder ein weiterer Kontakt eines Tasters schaltet erst mit seine
 2. Drücken Sie ++b++ (**Zuordnen**).
 3. Klicken Sie den Kontakt an. Halten Sie ++"Umschalt"++, um mehrere Kontakte nacheinander zuzuordnen, und drücken Sie dann ++"Esc"++.
 
-Oder wählen Sie den Kontakt aus und wählen Sie im Bereich **Eigenschaften** unter **Zugeordnet zu** das Betriebsmittel.
+Oder wählen Sie den Kontakt aus und wählen Sie im Panel **Eigenschaften** unter **Zugeordnet zu** das Betriebsmittel.
 
 Um mehrere einzelne Kontakte einem Taster oder Schalter zuzuordnen, klicken Sie ihn mit der rechten Maustaste an und wählen **Kontakte zuordnen...**: Das Werkzeug bleibt aktiv, klicken Sie also einen Kontakt nach dem anderen an. **Zuordnung aufheben** (an einem Kontakt) und **Kontaktzuordnung aufheben** (am Taster oder Schalter) nehmen die Zuordnung wieder weg.
 
 ## Ein Bauteil finden
 
-Auf einem grossen Blatt findet **Bearbeiten** → **Suchen** (++"Strg"+f++) ein Bauteil nach BMK oder Namen und zeigt es. Ein Rechtsklick auf ein platziertes Bauteil bietet **Bauteil bearbeiten** (Ihr eigenes Bauteil, im Symboleditor) oder, für ein Bauteil aus einer Bibliothek, **In Bibliothek bearbeiten**. **Bearbeiten** → **Befehlspalette** (++"Strg"+"Umschalt"+p++) führt jeden Befehl über seinen Namen aus.
+Auf einem großen Blatt findet **Bearbeiten** → **Suchen** (++"Strg"+f++) ein Bauteil nach BMK oder Namen und zeigt es. Ein Rechtsklick auf ein platziertes Bauteil bietet **Bauteil bearbeiten** (Ihr eigenes Bauteil, im Symboleditor) oder, für ein Bauteil aus einer Bibliothek, **In Bibliothek bearbeiten**. **Bearbeiten** → **Befehlspalette** (++"Strg"+"Umschalt"+p++) führt jeden Befehl über seinen Namen aus.
 
 ## Wenn etwas nicht klappt
 
@@ -91,6 +91,7 @@ Auf einem grossen Blatt findet **Bearbeiten** → **Suchen** (++"Strg"+f++) ein 
 ## Verwandte Seiten
 
 - [Ihre erste Schaltung](../getting-started/first-circuit.md): diese Schritte an einem kleinen, vollständigen Beispiel.
-- [Ein Rundgang durch das Fenster](../getting-started/tour.md): wo Menüband, Bereiche und Statusleiste liegen.
+- [Ein Rundgang durch das Fenster](../getting-started/tour.md): wo Menüband, Panels und Statusleiste liegen.
+- [Navigation](navigation.md): zoomen, verschieben, blättern und zu einem Bauteil springen.
 - [Vorlagen](blueprints.md): einen Teil eines Schaltplans speichern und wieder platzieren.
-- [Mit mehreren Dokumenten arbeiten](several-documents.md): Blätter nebeneinander und Reitergruppen.
+- [Mit mehreren Dokumenten arbeiten](several-documents.md): Blätter nebeneinander und Tab-Gruppen.

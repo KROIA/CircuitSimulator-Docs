@@ -5,7 +5,7 @@ description: "Den optionalen KI-Assistenten einschalten, einen Anbieter wählen,
 
 # Mit dem KI-Assistenten arbeiten
 
-Circuit Simulator enthält einen optionalen KI-Assistenten. In einem Chat-Fenster stellen Sie ihm Fragen zu Ihrem Projekt. **Darf er ändern**, baut und ändert er auch Schaltungen. Ob seine Änderungen bleiben, entscheiden immer Sie.
+Circuit Simulator enthält einen optionalen KI-Assistenten. Im Panel **KI-Chat** stellen Sie ihm Fragen zu Ihrem Projekt. **Darf er ändern**, baut und ändert er auch Schaltungen. Ob seine Änderungen bleiben, entscheiden immer Sie.
 
 Der Assistent ist **anfangs ausgeschaltet**. Solange er aus ist, baut Circuit Simulator für ihn keine Verbindung auf.
 
@@ -14,12 +14,12 @@ Der Assistent ist **anfangs ausgeschaltet**. Solange er aus ist, baut Circuit Si
 Beim ersten Mal wählen Sie im Menü **Extras › KI-Assistent...** oder im leeren Chat **Assistent einrichten...**. Die geführte Einrichtung **KI-Assistent einrichten** hat drei Schritte:
 
 1. **Lizenz**: Der Assistent braucht eine Lizenzdatei mit der KI-Funktion. **Lizenz öffnen...** zeigt die Lizenzseite (auch **Hilfe › Lizenz...**).
-2. **Anbieter**: Wählen Sie, welche KI antwortet, und klicken Sie auf **Verbindung testen**. Der Test fragt den Anbieter einmal, ob er antwortet, sendet keine Anfrage und sagt Ihnen, was fehlt (zum Beispiel, ob Ollama läuft, oder welches Modell Sie laden müssen).
+2. **Anbieter**: Wählen Sie, welche KI antwortet, und klicken Sie auf **Verbindung testen**. Der Test fragt den Anbieter einmal, ob er antwortet, sendet keinen Prompt und sagt Ihnen, was fehlt (zum Beispiel, ob Ollama läuft, oder welches Modell Sie laden müssen).
 3. **Modus**: **Nur lesen** oder **Darf ändern** (siehe Abschnitt 2).
 
 **Chat öffnen** schaltet den Assistenten mit dieser Auswahl ein und öffnet den KI-Chat. Danach zeigt **Extras › KI-Assistent...** einfach den Chat.
 
-Um den Anbieter später zu ändern, öffnen Sie im Menüband **Werkzeuge → KI → KI-Einstellungen** oder klicken auf das Zahnrad über dem Chat. Die Gruppe **Werkzeuge → KI** und die KI-Einträge im Menü Extras sind sichtbar, solange der Assistent eingeschaltet ist. Unter **Einstellungen → KI-Assistent** finden Sie den Schalter **KI-Assistent aktivieren**, den Modus und die Grenzen pro Anfrage; **Anbieter-Einstellungen...** öffnet dort ebenfalls die KI-Einstellungen. Die drei Anbieter:
+Um den Anbieter später zu ändern, öffnen Sie im Menüband eines beliebigen Editors **Werkzeuge → KI → KI-Einstellungen** oder klicken auf das Zahnrad über dem Chat. Die Gruppe **Werkzeuge → KI** und die KI-Einträge im Menü Extras sind sichtbar, solange der Assistent eingeschaltet ist. Unter **Einstellungen → KI-Assistent** finden Sie den Schalter **KI-Assistent aktivieren**, den Modus und die Grenzen pro Anfrage; **Anbieter-Einstellungen...** öffnet dort ebenfalls die KI-Einstellungen. Die drei Anbieter:
 
    - **Ollama (lokale Modelle)** läuft auf Ihrem Rechner. Installieren Sie [Ollama](https://ollama.com) und laden Sie ein Modell, zum Beispiel mit `ollama pull qwen3`. Wählen Sie es dann in der Liste **Modell** aus. Circuit Simulator fordert bei Ollama einen ausreichend großen Kontext an (bis zu 65 536 Token). Ist das Modell zu langsam oder lädt es nicht, stellen Sie im Tab **Kontext** eine kleinere **Kontextgrenze** ein (mindestens etwa 16 000).
    - **Claude-Abonnement (Claude-Code-Anmeldung)**: Installieren Sie Claude Code, starten Sie `claude` einmal in einem Terminal und melden Sie sich an. Ein Schlüssel ist nicht nötig.
@@ -40,9 +40,9 @@ Umschalten können Sie oben im KI-Chat (**Der Assistent:** *Nur lesen* / *Darf �
 
 Öffnen Sie den **KI-Chat**. Ein leerer Chat bietet drei Beispielanfragen zum offenen Editor an; ein Klick setzt eine davon in die Eingabe. Fragen Sie zum Beispiel: *„Warum bleibt K1 nicht an, wenn ich S2 loslasse?“* Der Assistent liest die Netzliste und die Prüfmeldungen und antwortet. Nennt er ein Bauteil, kann er das Blatt öffnen und das Bauteil blinken lassen. Unter jeder Antwort zeigt eine Zeile, wie lange sie gedauert und wie viele Token sie gebraucht hat (oder was sie gekostet hat).
 
-Im Bereich **Meldungen** klicken Sie mit der rechten Maustaste auf eine Meldung und wählen **Die KI zu dieser Meldung fragen**, um nach einem Prüfergebnis zu fragen.
+Im Panel **Meldungen** klicken Sie mit der rechten Maustaste auf eine Meldung und wählen **Die KI zu dieser Meldung fragen**, um nach einem Prüfergebnis zu fragen.
 
-Um eine Unterhaltung aufzuheben, nehmen Sie **Unterhaltung speichern**: als Text mit Formatierung (`.md`) oder als JSON mit dem Werkzeugprotokoll für einen Fehlerbericht.
+Um einen Chat aufzuheben, nehmen Sie **Chat speichern**: als Text mit Formatierung (`.md`) oder als JSON mit dem Werkzeugprotokoll für einen Fehlerbericht.
 
 ## 4. Eine Schaltung bauen lassen
 
@@ -62,7 +62,7 @@ Bis Sie eine KI-Änderung übernehmen oder verwerfen, können Sie das Projekt ni
 
 ## 5. Wenn der Assistent nachfragt
 
-Bevor der Assistent etwas löscht, das schon vorher da war, ein neues Projekt anlegt oder Ihre Simulation startet oder stoppt, fragt er nach: **Erlauben**, **Ablehnen** oder **Für diese Unterhaltung erlauben**. Was er selbst in der ausstehenden KI-Änderung hinzugefügt hat, darf er ohne Rückfrage löschen.
+Bevor der Assistent etwas löscht, das schon vorher da war, ein neues Projekt anlegt oder Ihre Simulation startet oder stoppt, fragt er nach: **Erlauben**, **Ablehnen** oder **Für diesen Chat erlauben**. Was er selbst in der ausstehenden KI-Änderung hinzugefügt hat, darf er ohne Rückfrage löschen.
 
 ## 6. Private Simulation
 
@@ -70,7 +70,7 @@ Der Assistent testet eine Schaltung an einer Kopie Ihres Projekts. Er setzt Eing
 
 ## 7. Skripte
 
-Für wiederkehrende Arbeit kann der Assistent ein kurzes JavaScript-Skript schreiben. Ein Skript, das etwas ändert, bekommen Sie zuerst zu sehen (**Run** oder **Decline**), es sei denn, es steht bereits eine KI-Änderung aus. Was das Skript ändert, wird Teil der KI-Änderung. Das Skript endet, wenn Sie abbrechen, den Chat leeren, die KI-Änderung übernehmen oder verwerfen oder das Projekt schließen.
+Für wiederkehrende Arbeit kann der Assistent ein kurzes JavaScript-Skript schreiben. Ein Skript, das etwas ändert, bekommen Sie zuerst im Fenster **Run script?** zu sehen; es ist auch in der deutschen Oberfläche englisch. **Run** führt das Skript aus, **Decline** lehnt es ab. Steht bereits eine KI-Änderung aus, fragt der Assistent nicht erneut. Was das Skript ändert, wird Teil der KI-Änderung. Das Skript endet, wenn Sie abbrechen, den Chat leeren, die KI-Änderung übernehmen oder verwerfen oder das Projekt schließen.
 
 ## 8. Wiederherstellungspunkte und Abstürze
 
@@ -87,20 +87,22 @@ Mit Ollama oder einem Server auf `localhost` verlässt nichts Ihren Rechner. Bei
 
 API-Schlüssel und andere Dateien werden nie gesendet.
 
-## 10. Eine Aufgabe an einen anderen Reiter übergeben
+## 10. Eine Aufgabe an einen anderen Tab übergeben
 
-Jeder Reiter hat seine eigene Unterhaltung. Manche Arbeit gehört in einen anderen Editor. Darum kann der Assistent eine Aufgabe an den passenden Reiter **übergeben**:
+Alle Blätter eines Projekts teilen sich einen Chat; ein Bauteil-, Rahmen-, Bibliotheks-, Szenen- oder Baugruppen-Tab und jede andere Datei hat einen eigenen. Der Chat folgt jedem Tabwechsel.
 
-- an einen Bauteil-, Rahmen- oder Bibliotheksreiter: Der Reiter erledigt die Aufgabe, und seine Antwort kommt als eine Zeile zurück: *Ergebnis von „…“: …*;
-- an eine **Szene** (eine neue oder eine des Projekts), eine **Baugruppe** des Projekts (eine neue, eine vorhandene oder eine Baugruppendatei) oder das **SPS-Programmblatt** einer CPU: Der Reiter arbeitet an der Aufgabe und **berichtet** danach **zurück**. Circuit Simulator wechselt zurück zum ersten Reiter, sein Chat zeigt *Bericht von „…“: …*, und der erste Reiter setzt seine Aufgabe fort.
+Manche Arbeit gehört in einen anderen Editor. Darum kann der Assistent eine Aufgabe an den passenden Tab **übergeben**:
 
-Während Aufgaben weitergegeben werden, zeigt ein Streifen oben im Chat die Kette. **Alle anhalten** hält den Assistenten in jedem Reiter der Kette an. Ein Reiter, der eine Aufgabe bekommen hat, zeigt *Aufgabe aus …*, und **Zurück zu …** bringt Sie zum Reiter, der sie übergeben hat.
+- an einen Bauteil-, Rahmen- oder Bibliotheks-Tab: Der Tab erledigt die Aufgabe, und seine Antwort kommt als eine Zeile zurück: *Ergebnis von „…“: …*;
+- an eine **Szene** (eine neue oder eine des Projekts), eine **Baugruppe** des Projekts (eine neue, eine vorhandene oder eine Baugruppendatei) oder das **SPS-Programmblatt** einer CPU: Der Tab arbeitet an der Aufgabe und **berichtet** danach **zurück**. Circuit Simulator wechselt zurück zum ersten Tab, sein Chat zeigt *Bericht von „…“: …*, und der erste Tab setzt seine Aufgabe fort.
 
-Ein Beispiel: Auf dem SPS-Programmblatt der Fußgängerampel bitten Sie *„Erstelle eine Szene mit einer Straße, einer Autoampel und einer Fußgängerampel, die dem Programm folgen.“* Das Programmblatt übergibt die Szene an einen neuen Szenen-Reiter. Der Assistent der Szene zeichnet die Straße, übergibt eine eigene Fußgängerampel an einen neuen Baugruppen-Reiter, platziert die Teile, sobald dieser zurückberichtet, und verknüpft sie mit den Ausgängen der SPS. Danach berichtet er an das Programmblatt.
+Während Aufgaben weitergegeben werden, zeigt ein Streifen oben im Chat die Kette. **Alle anhalten** hält den Assistenten in jedem Tab der Kette an. Ein Tab, der eine Aufgabe bekommen hat, zeigt *Aufgabe aus …*, und **Zurück zu …** bringt Sie zum Tab, der sie übergeben hat.
 
-Die Änderungen all dieser Reiter gehören zur KI-Änderung des Projekts: Sie übernehmen oder verwerfen sie einmal. Jeder Reiter hat sein eigenes **Für diese Unterhaltung erlauben**. Damit die Kosten im Rahmen bleiben, ist eine Kette kurz: Ein Reiter, der eine Aufgabe bekommen hat, darf sie noch einmal weitergeben, eine Aufgabe geht nie an den Reiter zurück, der sie übergeben hat, eine Anfrage startet höchstens 6 Übergaben, bis Sie wieder schreiben, und eine übergebene Aufgabe, die mehr als 500 000 Token braucht, wird angehalten. Im Modus **Nur lesen** übergibt der Assistent nur an Reiter oder Elemente, die es schon gibt.
+Ein Beispiel: Auf dem SPS-Programmblatt der Fußgängerampel bitten Sie *„Erstelle eine Szene mit einer Straße, einer Autoampel und einer Fußgängerampel, die dem Programm folgen.“* Das Programmblatt übergibt die Szene an einen neuen Szenen-Tab. Der Assistent der Szene zeichnet die Straße, übergibt eine eigene Fußgängerampel an einen neuen Baugruppen-Tab, platziert die Teile, sobald dieser zurückberichtet, und verknüpft sie mit den Ausgängen der SPS. Danach berichtet er an das Programmblatt.
 
-In einem Szenen-Reiter zeichnet der Assistent auch die eigenen Formen der Szene (eine Straße, einen Boden, Beschriftungen) und platziert und verknüpft Szenenteile.
+Die Änderungen all dieser Tabs gehören zur KI-Änderung des Projekts: Sie übernehmen oder verwerfen sie einmal. Jeder Tab hat sein eigenes **Für diesen Chat erlauben**. Damit die Kosten im Rahmen bleiben, ist eine Kette kurz: Ein Tab, der eine Aufgabe bekommen hat, darf sie noch einmal weitergeben, eine Aufgabe geht nie an den Tab zurück, der sie übergeben hat, ein Prompt startet höchstens 6 Übergaben, bis Sie wieder schreiben, und eine übergebene Aufgabe, die mehr als 500 000 Token braucht, wird angehalten. Im Modus **Nur lesen** übergibt der Assistent nur an Tabs oder Elemente, die es schon gibt.
+
+In einem Szenen-Tab zeichnet der Assistent auch die eigenen Formen der Szene (eine Straße, einen Boden, Beschriftungen) und platziert und verknüpft Szenenteile.
 
 ## 11. Dateien im Projektordner
 

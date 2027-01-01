@@ -23,7 +23,7 @@ A new A3 landscape page opens. L1, L2 and L3 run along the top, N and PE along t
 
 1. Go back to the first sheet.
 2. Click **Control 24 V DC** in the Blueprints group. The blueprint hangs at the mouse.
-3. Press **R** to turn it if you like, then click on the sheet. **Esc** cancels.
+3. Press ++r++ to turn it if you like, then click on the sheet. ++esc++ cancels.
 
 You now have L+ at the top and M at the bottom of the control part. Because the net labels keep their names, every `L+` in the project is the same net.
 
@@ -49,7 +49,7 @@ To save a whole sheet, right-click its sheet tab or its row in the **Pages** pan
 
 Click your tile and place it next to the first circuit. Look at the tags: the copy has **S3**, **S4** and **K2**, because S1, S2 and K1 are taken. Device tags are always renumbered on insert; net labels and potentials keep their names.
 
-Each insert is one undo step. **Ctrl+Z** takes it back.
+Each insert is one undo step. ++ctrl+z++ takes it back.
 
 ## 5. Change or delete your blueprint
 

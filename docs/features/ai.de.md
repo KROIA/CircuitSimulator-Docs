@@ -1,6 +1,6 @@
 ---
 title: "KI-Assistent"
-description: "Die Funktion KI-Assistent: Fragen zum Projekt stellen oder den Assistenten eine Schaltung bauen und testen lassen, und entscheiden, was bleibt. Braucht eine Lizenz, zurzeit kostenlos."
+description: "Die Funktion KI-Assistent: Fragen zum Projekt stellen oder den Assistenten eine Schaltung bauen und testen lassen, und entscheiden, was bleibt. Braucht eine kostenlose Lizenzdatei."
 ---
 
 # KI-Assistent
@@ -11,8 +11,10 @@ Beschreiben Sie die gewünschte Schaltung, und der Assistent setzt die Bauteile,
   ![Der KI-Assistent baut aus einer Anfrage eine Selbsthaltung mit Schütz; die Änderung wird angezeigt, übernommen, und die Schaltung läuft](../assets/media/light/home-ai.gif){ width="800" }
 </figure>
 
-## Höhepunkte
+## Das Wichtigste
 
+- **Ein Chat je Editor**: Alle Blätter eines Projekts (Elektrik, Logik, SPS) teilen sich einen Chat. Ein Szenen-, Baugruppen-, Bauteil-, Rahmen- oder Bibliotheks-Tab hat einen eigenen. Der Chat folgt jedem Tabwechsel und spricht so immer über den Tab, der vorne liegt.
+- **In jedem Editor**: Im Menüband hat der Tab **Werkzeuge** die Gruppe **KI**.
 - **Fragen zum Projekt**: Der Assistent liest die Netzliste und die Prüfmeldungen und erklärt. Nennt er ein Bauteil, kann er das Blatt öffnen und das Bauteil pulsieren lassen.
 - **Bauen lassen**: Mit **Darf ändern** (dem Umschalter im Kopf des Chats) setzt, verbindet und ändert er Bauteile, fügt Blätter hinzu und kann Ihre Simulation steuern.
 - **Sie behalten die Kontrolle**: Alle seine Änderungen bilden eine *KI-Änderung*. Hinzugefügte Bauteile sind grün umrandet, geänderte blau, entfernte gestrichelt. **Übernehmen** macht daraus einen Rückgängig-Schritt, **Verwerfen** stellt das Projekt genau wie vorher wieder her.
@@ -46,8 +48,8 @@ Lassen Sie aus einem Satz eine Selbsthaltung für einen Motor entwerfen, finden 
 - [Mit dem KI-Assistenten arbeiten](../app/ai-assistant.md)
 - [Referenz der KI-Werkzeuge](../reference/ai-tools.md)
 
-## So erhalten Sie ihn
+## Verfügbarkeit
 
-Der KI-Assistent braucht eine Lizenzdatei mit der Funktion **KI**. **Sie kostet zurzeit nichts** (Preis *Kostenlos*). Öffnen Sie in der App **Hilfe › Lizenz...**, klicken Sie auf **Lizenz anfordern...** und aktivieren Sie die Lizenz dort. Die Schritte stehen unter [Funktionen](index.md#so-erhalten-sie-eine-lizenz).
+Der KI-Assistent braucht eine Lizenzdatei mit der Funktion **KI**. **Sie kostet nichts** (Preis *Kostenlos*). Öffnen Sie in der App **Hilfe › Lizenz...**, klicken Sie auf **Lizenz anfordern...** und aktivieren Sie die Lizenz dort. Die Schritte stehen unter [Funktionen](index.md#so-erhalten-sie-eine-lizenz).
 
 **Extras › KI-Assistent...** richtet den Assistenten in einem geführten Durchgang ein: die Lizenz, den Anbieter mit **Verbindung testen**, den Modus, dann öffnet sich der Chat.

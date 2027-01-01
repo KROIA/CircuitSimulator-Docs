@@ -5,20 +5,20 @@ description: "Die kostenlose Funktion Logik: Gatter, Flipflops, Zähler, Zeitgli
 
 # Logik
 
-Setzen Sie Gatter, Zeitglieder und Zähler auf das Blatt und sehen Sie im Betrieb jeden Wert wechseln. Logikbauteile stehen direkt neben Ihrer Steuerung, so kann eine Logikschaltung einen Taster lesen und ein Schütz schalten. Logik ist kostenlos, ohne Lizenz.
+Setzen Sie Gatter, Zeitglieder und Zähler auf ein Logik-Blatt und sehen Sie im Betrieb jeden Wert wechseln. Logikbauteile liegen auf eigenen Blättern. Schnittstellenbauteile (digitale Eingänge, Relaisausgänge) verbinden sie mit der Steuerung. So kann eine Logikschaltung einen Taster lesen und ein Schütz schalten. Logik ist kostenlos und braucht keine Lizenz.
 
 <figure markdown="span">
   ![Das Ampel-Logikbeispiel im Betrieb, die drei Ausgänge im Oszilloskop](../assets/media/light/home-logic.gif){ width="800" }
 </figure>
 
-## Höhepunkte
+## Das Wichtigste
 
 - **Ereignisgesteuerte Simulation** digitaler Schaltungen.
 - **Drei Signaltypen**: ein Bit, eine Ganzzahl oder eine reelle Zahl. Ein Bit kann auch X (undefiniert) oder Z (offen) sein.
 - **Gatter**: AND, OR, NAND, NOR mit 2 bis 8 Eingängen, XOR und NOT.
 - **32 Funktionsbausteine nach IEC 61131-3**: TON, TOF, TP, CTU, CTD, SR, RS, R_TRIG, F_TRIG, Vergleich, Arithmetik und Typumwandlungen.
 - **Bedienen und Anzeigen**: Logikschalter und -taster, Konstanten, Taktgeneratoren, Anzeigen und Zahlenanzeigen.
-- **Brücken zur Elektrik**: ein elektrisches Signal in die Logik und ein Logikausgang, der eine Spule ansteuert.
+- **Schnittstellen zur Elektrik**: Ein digitaler Eingang liest ein elektrisches Signal in die Logik ein. Über einen Relaisausgang schaltet ein Logiksignal den elektrischen Stromkreis.
 - **Oszilloskop und Zeitdiagramm**: Logiksignale über die Zeit aufzeichnen.
 
 ## Was Sie damit bauen
@@ -40,6 +40,6 @@ Ampeln, Zähler, Gatterübungen und Zeitabläufe wie in einer SPS, und Logik, di
 - [IEC-Funktionsbausteine](../logic/iec-function-blocks.md)
 - [Logikbauteile](../logic/parts.md)
 
-## So erhalten Sie sie
+## Verfügbarkeit
 
 Logik ist kostenlos und immer eingeschaltet. [Circuit Simulator herunterladen](../getting-started/index.md) und loslegen. Alle [Funktionen](index.md) im Überblick.

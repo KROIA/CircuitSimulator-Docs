@@ -23,7 +23,7 @@ Eine neue Seite in A3 quer öffnet sich. Oben verlaufen L1, L2 und L3, unten N u
 
 1. Wechseln Sie zurück zum ersten Blatt.
 2. Klicken Sie in der Gruppe Vorlagen auf **Steuerung 24 V DC**. Die Vorlage hängt nun am Mauszeiger.
-3. Mit **R** drehen Sie sie bei Bedarf, mit einem Klick auf das Blatt setzen Sie sie ab. **Esc** bricht ab.
+3. Mit ++r++ drehen Sie sie bei Bedarf, mit einem Klick auf das Blatt setzen Sie sie ab. ++"Esc"++ bricht ab.
 
 Damit liegt L+ oben und M unten im Steuerteil. Netznamen behalten ihren Namen, deshalb ist jedes `L+` im Projekt dasselbe Netz.
 
@@ -43,13 +43,13 @@ Damit liegt L+ oben und M unten im Steuerteil. Netznamen behalten ihren Namen, d
 
 Die neue Kachel erscheint in der Gruppe Vorlagen unter **Steuerung**.
 
-Ein ganzes Blatt speichern Sie über einen Rechtsklick auf seinen Tab oder auf seine Zeile im Fenster **Seiten**: Wählen Sie dort **Blatt als Vorlage speichern...**.
+Ein ganzes Blatt speichern Sie über einen Rechtsklick auf seinen Tab oder auf seine Zeile im Panel **Seiten**: Wählen Sie dort **Blatt als Vorlage speichern...**.
 
 ## 4. Die Vorlage wieder einfügen
 
 Klicken Sie auf Ihre Kachel und setzen Sie die Vorlage neben die erste Schaltung. Achten Sie auf die BMK: Die Kopie heißt **S3**, **S4** und **K2**, weil S1, S2 und K1 schon vergeben sind. Beim Einfügen nummeriert Circuit Simulator die Betriebsmittelkennzeichen immer neu; Netznamen und Potenziale bleiben, wie sie sind.
 
-Jedes Einfügen ist ein eigener Rückgängig-Schritt. Mit **Strg+Z** nehmen Sie es zurück.
+Jedes Einfügen ist ein eigener Rückgängig-Schritt. Mit ++"Strg"+z++ nehmen Sie es zurück.
 
 ## 5. Eine Vorlage ändern oder löschen
 

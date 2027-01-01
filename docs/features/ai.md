@@ -1,6 +1,6 @@
 ---
 title: "AI assistant"
-description: "The AI assistant feature: ask about your project or let the assistant build and test a circuit, and decide what stays. Needs a licence, currently free."
+description: "The AI assistant feature: ask about your project or let the assistant build and test a circuit, and decide what stays. Needs a free license file."
 ---
 
 # AI assistant
@@ -11,8 +11,10 @@ Describe the circuit you want, and the assistant places the parts, wires them, r
   ![The AI assistant builds a self-holding contactor circuit from a prompt; the change is previewed, accepted and the circuit runs](../assets/media/light/home-ai.gif){ width="800" }
 </figure>
 
-## Highlights
+## At a glance
 
+- **One chat per editor**: all sheets of a project (Electrical, Logic, PLC) share one chat. A scene, an assembly, a part, a frame or a library tab has its own chat. The chat follows every tab change, so it always talks about the tab in front.
+- **In every editor**: the ribbon's **Tools** tab has the **AI** group.
 - **Ask about your project**: the assistant reads the netlist and the check messages and explains. When it names a part, it can open the sheet and make the part pulse.
 - **Let it build**: with **May edit** (the mode switch in the chat header) it places, connects and changes parts, adds sheets and can control your simulation.
 - **You stay in control**: all its changes form one AI edit. Added parts are outlined in green, changed ones in blue, removed ones dashed. **Accept** keeps them as one undo step, **Reject** puts the project back exactly as before.
@@ -48,6 +50,6 @@ Have it draft a motor self-holding circuit from one sentence, find out why a cir
 
 ## How to get it
 
-The AI assistant needs a licence file with the **AI** feature. **It costs nothing at the moment** (price *No charge*). In the app, open **Help › License...**, click **Request a License...**, then activate the licence there. See [Features](index.md#how-to-get-a-licence) for the steps.
+The AI assistant needs a license file with the **AI** feature. **It costs nothing** (price *No charge*). In the app, open **Help › License...**, click **Request a License...**, then activate the license there. See [Features](index.md#how-to-get-a-license) for the steps.
 
-**Tools › AI Assistant...** sets the assistant up in one guided pass: the licence, the provider with **Test Connection**, the mode, then the chat opens.
+**Tools › AI Assistant...** sets the assistant up in one guided pass: the license, the provider with **Test Connection**, the mode, then the chat opens.

@@ -18,11 +18,17 @@ The logic domain simulates digital circuits event by event: gates, flip-flops, c
 - **IEC function blocks**: 32 blocks: TON, TOF, TP, CTU, CTD, SR, RS, R_TRIG, F_TRIG, compare, arithmetic and type conversions. See [IEC function blocks](iec-function-blocks.md).
 - **Operating and display**: logic switches and buttons, constants, clock generators, indicators and numeric displays.
 - **Interface pairs**: one device with an electrical side on an Electrical sheet and a logic side on a Logic sheet. A digital input brings an electrical signal into logic; a digital output or relay output drives a coil. See [Connecting logic](connecting-logic.md).
-- **Older projects**: a project from CircuitSim 0.11.0 or older with logic and electrical parts on one sheet is split when it opens. Its bridges become interface pairs.
+- **Older projects**: a project from Circuit Simulator 0.11.0 or older with logic and electrical parts on one sheet is split when it opens. Its bridge parts (the old links between logic and electrical parts) become interface pairs.
 
 ## Start here
 
 <div class="grid cards" markdown>
+
+-   :material-electric-switch:{ .lg .middle } **[PLC input to contactor](plc-input-to-contactor.md)**
+
+    ---
+
+    Tutorial: a pushbutton through a digital input, a pulse timer and a contactor coil through a digital output.
 
 -   :material-gate-and:{ .lg .middle } **[Logic circuits](logic-circuits.md)**
 
@@ -42,11 +48,11 @@ The logic domain simulates digital circuits event by event: gates, flip-flops, c
 
     Interface pairs: let logic read buttons and switch contactors.
 
--   :material-electric-switch:{ .lg .middle } **[PLC input to contactor](plc-input-to-contactor.md)**
+-   :material-sine-wave:{ .lg .middle } **[Logic signals and values](signals-and-values.md)**
 
     ---
 
-    Tutorial: a pushbutton through a digital input, a pulse timer and a contactor coil through a digital output.
+    Bits, integers and real numbers, and what X and Z mean.
 
 </div>
 

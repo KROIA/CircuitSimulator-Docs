@@ -1,13 +1,13 @@
 ---
 title: "Privacy"
-description: "What this site collects when you read it or send feedback, who receives the data, and what your rights are."
+description: "What this site collects when you read it or send feedback, what the app sends over the internet, who receives the data, and what your rights are."
 ---
 
 # Privacy
 
 This site has no accounts, no ads and no cookies. This page lists all data that leaves your browser when you use the site, who receives it and why.
 
-*Last updated: 9 December 2026*
+*Last updated: 1 January 2027*
 
 ## Who is responsible
 
@@ -55,6 +55,15 @@ To have your feedback deleted, contact us (see [Who is responsible](#who-is-resp
 ## Stored in your browser
 
 The site remembers whether you chose light or dark mode, in your browser's local storage. This choice never leaves your device.
+
+## The app
+
+Circuit Simulator itself works without the internet. It has no accounts and no ads. It connects to the internet only in these cases:
+
+- **Update check:** at every start, the app asks GitHub whether a newer version is published. It sends no project data. You can turn the check off in **Tools › Settings › General › Updates**. See [Updates](getting-started/updates.md).
+- **Bug reports and feedback:** **Help › Create Bug Report...** and **Help › Send Feedback...** first show you what the report contains. It is sent only when you confirm, over an encrypted connection. See [Bug reports](app/bug-reports.md).
+- **AI assistant:** it is off until you turn it on. Then the app sends your questions and parts of your project to the provider you chose. With Ollama or another server on your own computer (`localhost`), nothing leaves your computer. See [AI assistant](app/ai-assistant.md).
+- **Online license activation:** activating with a product key contacts the license server. The app sends the product key and an identifier of this PC. A license file works offline.
 
 ## Your rights
 

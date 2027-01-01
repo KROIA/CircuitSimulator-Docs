@@ -13,11 +13,11 @@ The menu bar holds the commands that don't depend on the editor:
 
 | Menu | What is in it |
 |---|---|
-| **File** | **New** (a project, a part, a library, ...), **Open**, **Open Recent**, **Open Example**, **Save**, **Print Preview...**, **Print...**, **Export...**, **Export Reports...**, **Project Properties** |
-| **Edit** | **Undo**, **Redo**, cut, copy, paste, **Duplicate**, delete, select all, **Find**, **Command Palette** |
-| **View** | the zoom (**Fit**), pages, splitting a tab, the theme, every panel to show or hide, and **Reset This Editor's Layout** |
-| **Tools** | **Settings**, **Libraries**, **Exercise**, **PLC**, **AI Assistant...** and the tools of the editor |
-| **Help** | **Help** (++f1++), **Getting Started**, **Keyboard Shortcuts**, bug reports and feedback, **License...**, **About** |
+| **File** | **New ›** (**Project**, **PLC Project**, **Part**, **Visualisation ›** scenes and assemblies, **Library...**, **Frame...**), **New in This Project ›** (a sheet, a scene or an assembly), **Add Scene File to Project...**, **Open**, **Open Recent**, **Open Example**, **Save**, **Save As**, **Save as Blueprint...**, **Close**, **Print Preview...**, **Print...**, **Export...**, **Export Reports...**, **Export As ›** (PDF, SVG, PNG), **Project Properties**, **Project Settings**, **Exit** |
+| **Edit** | **Undo**, **Redo**, **Cut**, **Copy**, **Paste**, **Duplicate**, **Delete**, **Select All**, **Find**, **Command Palette** |
+| **View** | every panel to show or hide, **Reset This Editor's Layout**, **Ribbon**, **Status Bar**, **Full Screen**, the zoom (**Fit**, **Zoom In**, **Zoom Out**, **Fit Page**), **Previous Page** / **Next Page**, **Split Right**, **Split Down**, **Second View**, **Close Tab**, **Move Tab to Own Window**, **Presentation**, **Show Links** and the theme |
+| **Tools** | **Settings**, **Libraries ›**, **Exercise ›**, **PLC ›**, **AI Assistant...**, **Language...**; **AI Settings** and **AI May Edit** while the AI assistant is on |
+| **Help** | **Help** (++f1++), **Getting Started**, **Keyboard Shortcuts**, **Create Bug Report...**, **Send Feedback...**, **Check for Updates**, **License...**, **About** |
 
 <figure markdown="span">
   ![The File menu open with its submenu New: Project, Part, Visualisation, Library and Frame](../assets/media/light/file-new-menu.png){ width="600" }
@@ -31,23 +31,27 @@ The ribbon under the menu bar shows the tools of the editor you work in. Its tab
 |---|---|
 | **Home** | clipboard, undo, the tools **Select** (++v++), **Wire** (++w++) and **Bind** (++b++), **Rotate** (++r++), **Mirror**, **Find**, and **Display**: **Current flow**, **Legend** and the **Previous** / **Next** page |
 | **Insert** | the recently used parts, **Find Part** (++"/"++), blocks, sheets, labels and drawing shapes |
-| **Simulation** | **Start Simulation** (++space++), pause, single steps, speed, the scope, **Measure** (++p++), **Check** → **Circuit** |
+| **Simulation** | **Start Simulation** (++space++), pause, single steps, speed, the scope, **Measure** (++p++), **Check › Circuit** |
 | **Tools** | libraries, blueprints, buses, automation, **Output** (print preview, print, export, reports) and the AI assistant |
 | **Exercise** | making exercises for students (see [Exercises](../app/exercises.md)) |
 | **Block** | only inside a block: its appearance, parameters and lock |
 
-**View** → **Ribbon** hides the ribbon; the menus still have every command. ++ctrl+shift+p++ or **Edit** → **Command Palette** finds any command by name.
+Every editor has a **Tools** tab with the **AI** group, also the scene, assembly, part and frame editors.
+
+**View › Ribbon** hides the ribbon; the menus still have every command. ++ctrl+shift+p++ or **Edit › Command Palette** finds any command by name.
 
 ## The sheet and its tabs
 
-The middle shows the open documents as tabs: the sheets of a project, and part, frame or library files. A project's sheet tab shows the drawing on its paper. Zoom with the mouse wheel, pan by dragging with the middle mouse button, and press ++f++ to fit the sheet into the view. A left drag on empty space draws a selection box; if you prefer to pan with it, turn on **Tools** → **Settings** → **General** → **Editing** → *Left drag on empty space pans the view*.
+The middle shows the open documents as tabs: the sheets of a project, scenes and assemblies, and part, frame or library files. A project's sheet tab shows the drawing on its paper. Zoom with the mouse wheel, pan by dragging with the middle mouse button, and press ++f++ to fit the sheet into the view. A left drag on empty space draws a selection box. If you prefer to pan with it, turn on **Tools › Settings › General › Editing** › *Left drag on empty space pans the view*.
 
 An empty sheet says in its middle how to start. A sheet is in one of two modes:
 
 - **Edit mode**: you place parts, draw wires and change them.
 - **Simulation mode**: the circuit runs. You click push buttons and switches to operate them, and the wires show the potentials. ++space++ switches between the two.
 
-You can split the middle into tab groups (**View** → **Split Right**, **Split Down**) to see two sheets at once. See [Working with several documents](../app/several-documents.md).
+A click on a page in **Pages** opens it in its own tab, or brings forward the tab that already shows it. **Previous Page** and **Next Page** still page within the current tab.
+
+You can split the middle into tab groups (**View › Split Right**, **Split Down**) to see two sheets at once. See [Working with several documents](../app/several-documents.md).
 
 ## Panels
 
@@ -61,7 +65,7 @@ The panels sit around the middle. Each one can be moved, stacked as tabs or clos
 | **Scope** | bottom, hidden | signals over time while the circuit runs |
 | **AI Chat** | right, hidden | the AI assistant (needs a license) |
 
-If panels end up in the wrong place, **View** → **Reset This Editor's Layout** puts them back.
+If panels end up in the wrong place, **View › Reset This Editor's Layout** puts them back.
 
 ## Status bar
 

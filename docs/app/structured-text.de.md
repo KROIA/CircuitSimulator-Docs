@@ -29,7 +29,7 @@ Jeder ST-Baustein ist ein eigenes Netzwerk. Die CPU führt ihn an seiner Stelle 
 
 ## Der ST-Editor
 
-Der **ST-Editor** ist ein Bereich unten, neben **Meldungen**. Sie öffnen ihn:
+Der **ST-Editor** ist ein Panel unten, neben **Meldungen**. Sie öffnen ihn:
 
 - mit einem Doppelklick auf einen ST-Baustein;
 - mit **Im ST-Editor bearbeiten** unter **Eigenschaften**, wenn ein ST-Baustein ausgewählt ist;
@@ -116,9 +116,9 @@ Felder, Strukturen, Zeichenketten, die Typen TIME und DATE, Zeiger, eigene Funkt
 
 ## Schleifen und das Zyklusbudget
 
-Ein Zyklus führt höchstens **100 000** ST-Anweisungen aus. Eine Schleife, die nicht endet, zum Beispiel `WHILE TRUE DO END_WHILE;` oder eine FOR-Schleife mit `BY 0`, würde den Zyklus für immer anhalten. Deshalb geht die CPU in **STOP**: Alle Ausgänge gehen auf 0, der ST-Baustein zeigt **STOP** in der Warnfarbe, und **Meldungen** sagt:
+Ein SPS-Zyklus führt höchstens **100 000** ST-Anweisungen aus. Eine Schleife, die nicht endet, zum Beispiel `WHILE TRUE DO END_WHILE;` oder eine FOR-Schleife mit `BY 0`, würde den Zyklus für immer anhalten. Deshalb geht die CPU in **STOP**: Alle Ausgänge gehen auf 0, der ST-Baustein zeigt **STOP** in der Warnfarbe, und **Meldungen** sagt:
 
-*SPS A1 in STOP: ein Zyklus hat mehr als 100000 Anweisungen ausgeführt (eine Schleife, die nicht endet?), in Tank in Zeile 12. Schalten Sie die CPU auf STOP und wieder auf RUN, um sie neu zu starten.*
+*SPS A1 in STOP: ein SPS-Zyklus hat mehr als 100000 Anweisungen ausgeführt (eine Schleife, die nicht endet?), in Tank in Zeile 12. Schalten Sie die CPU auf STOP und wieder auf RUN, um sie neu zu starten.*
 
 Die Meldung nennt die CPU, den ST-Baustein und die Zeile.
 

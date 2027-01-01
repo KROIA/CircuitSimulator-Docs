@@ -10,7 +10,7 @@ In about ten minutes you draw a **self-holding circuit**, the classic first cont
 A **contactor** is a switch that a coil operates: when current flows through the coil, it pulls its contacts closed. The coil and its contacts are separate symbols on the sheet, but they belong to the same device, here `Q1`.
 
 !!! tip "Also in the app, without the internet"
-    **Help** → **Getting Started** shows the same steps in a window beside the sheet. To see the finished circuit first, open **File** → **Open Example** → **Getting started** → **Latch (start here)**, press ++space++ and click `S2`.
+    **Help › Getting Started** shows the same steps in a window beside the sheet. To see the finished circuit first, open **File › Open Example › Getting started › Latch (start here)**, press ++space++ and click `S2`.
 
 ## Before you start
 
@@ -18,7 +18,7 @@ A **contactor** is a switch that a coil operates: when current flows through the
 
 ## 1. Start a new project
 
-1. On the start page, click **New Electrical Project**. Or choose **File** → **New** → **Project**.
+1. On the start page, click **New Electrical Project**. Or choose **File › New › Project**.
 2. An empty Electrical sheet opens. The middle of the sheet says how to start.
 
 On the sheet, the mouse wheel zooms and a drag with the middle mouse button pans the view. A left drag on empty space draws a selection box. ++f++ fits the sheet into the view.
@@ -88,7 +88,7 @@ Press ++w++ (**Wire**). Click a pin to start a wire and click the next pin to fi
 
 ## If something goes wrong
 
-In the ribbon, **Simulation** → **Check** → **Circuit** (*Check Circuit*) lists what is wrong. The **Messages** panel shows each finding; double-click one to see the place.
+In the ribbon, **Simulation › Check › Circuit** (*Check Circuit*) lists what is wrong. The **Messages** panel shows each finding; double-click one to see the place.
 
 | What you see | What it means | What to do |
 |---|---|---|

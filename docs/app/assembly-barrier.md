@@ -14,16 +14,16 @@ An **assembly** is a small moving picture of a machine part. In this tutorial yo
 ## Before you start
 
 - Circuit Simulator 0.11 or newer.
-- Editing an assembly needs a licence with the **Visualisation** feature. Without it, the assembly opens view only. Opening and **Simulate** are free.
+- Editing an assembly needs a license with the **Visualisation** feature. Without it, the assembly opens view only. Opening and **Simulate** are free.
 
 Lengths are in mm and angles in degrees. The y axis points down.
 
 ## 1. Draw the shapes
 
-1. Choose **File → New → Visualisation → Assembly**. A new tab opens with the Assembly editor.
-2. **Insert → Rectangle**: draw the post at the bottom left. In **Properties**, set the **Name** to `Base`.
-3. **Insert → Rectangle**: draw a long thin arm to the right of the post. Name it `Arm`.
-4. **Insert → Ellipse**: draw a small lamp on the post. Name it `Lamp`.
+1. Choose **File › New › Visualisation › Assembly**. A new tab opens with the Assembly editor. Its ribbon has the tabs **Home**, **Insert** and **Arrange**, and a **Tools** tab with the **AI** group (shown while the AI assistant is turned on in the settings).
+2. **Insert › Rectangle**: draw the post at the bottom left. In **Properties**, set the **Name** to `Base`.
+3. **Insert › Rectangle**: draw a long thin arm to the right of the post. Name it `Arm`.
+4. **Insert › Ellipse**: draw a small lamp on the post. Name it `Lamp`.
 
 Each new shape gets a name of its kind, such as `Rectangle1`. Give every shape that moves a clear name: the flow finds shapes by their name. While a tool is active, the status bar says what the next click does.
 
@@ -38,14 +38,14 @@ The **Shape Tree** on the left lists the shapes in drawing order: the first row 
 The arm must turn around its left end, not around its middle. A shape turns around its **pivot**.
 
 1. Click **Select** and select `Arm`. The **gizmo** appears at its pivot.
-2. Choose **Home → Pivot** (or hold **Alt**) and drag the square in the centre of the gizmo to the left end of the arm, onto the post. Only the pivot moves; the arm stays where it is.
-3. Test it: press **R** and move the mouse. The arm turns around the post. Press **Esc** to cancel.
+2. Choose **Home › Pivot** (or hold ++alt++) and drag the square in the centre of the gizmo to the left end of the arm, onto the post. Only the pivot moves; the arm stays where it is.
+3. Test it: press ++r++ and move the mouse. The arm turns around the post. Press ++esc++ to cancel.
 
 <figure markdown="span">
   ![The gizmo on the selected arm: move arrows, rotate ring, scale squares and the pivot](../assets/media/light/assembly-gizmo.png){ width="600" }
 </figure>
 
-The red and green arrows move along x and y, the orange ring turns, the squares at the arrow tips scale. **M**, **R** and **S** move, turn and scale with the keyboard; for example **M X 30 Enter** moves 30 mm along x.
+The red and green arrows move along x and y, the orange ring turns, the squares at the arrow tips scale. ++m++, ++r++ and ++s++ move, turn and scale with the keyboard; for example ++m++ ++x++ ++3++ ++0++ ++enter++ moves 30 mm along x.
 
 ## 3. Give the assembly its inputs
 
@@ -61,10 +61,10 @@ If Circuit Simulator refuses a change (a name that is already used, an unknown u
 
 ## 4. Add a label with the angle
 
-1. **Insert → Text**: draw it under the post (the open arm stands above it). Name it `Label`.
-2. In **Properties → Text**, type `{angle} °`. You can also pick `angle` in **Show value**.
+1. **Insert › Text**: draw it under the post (the open arm stands above it). Name it `Label`.
+2. In **Properties › Text**, type `{angle} °`. You can also pick `angle` in **Show value**.
 
-The label shows the number only, so write the unit into the text. To change a text later, select it and press **F2**, or double-click it, and type on the canvas.
+The label shows the number only, so write the unit into the text. To change a text later, select it and press ++f2++, or double-click it, and type on the canvas.
 
 ## 5. Build the flow
 
@@ -86,7 +86,7 @@ Point at a block in the palette to read what it does. Circuit Simulator refuses 
 
 ## 6. Test it with Simulate
 
-1. Click **Home → Simulate**. The stimulus panel opens next to the canvas.
+1. Click **Home › Simulate**. The stimulus panel opens next to the canvas.
 2. Move the **angle** slider: the arm turns and the label shows the angle.
 3. Tick **open**: the lamp turns green.
 
@@ -98,8 +98,8 @@ While it simulates, the shapes cannot be edited, but the **Flow** panel can. Sim
 
 ## 7. Save and share
 
-1. Choose **File → Save** and save the assembly as `Barrier.csasm`.
-2. To share it, click **Home → Save to Library...**, choose a library and write a **Change note**.
+1. Choose **File › Save** and save the assembly as `Barrier.csasm`.
+2. To share it, click **Home › Save to Library...**, choose a library and write a **Change note**.
 
 The assembly is now a library item like a part: it has an id, a revision and a history, and the **Library Sync** dialog offers its updates to others (see [Sharing a library with a class](library-sharing.md)). The **Assembly Library** panel lists the assemblies of your libraries.
 
@@ -110,7 +110,7 @@ The assembly is now a library item like a part: it has an id, a revision and a h
 | The arm turns around its middle | The pivot is still in the centre of the arm. | Select `Arm`, choose **Pivot** and drag the centre square to the left end. |
 | The arm turns down | **outMax** is 90 instead of -90. | Set **outMax** of **Map range** to -90. |
 | A wire is refused | The units do not fit, or the wire makes a loop. | Read the status line under the canvas. |
-| No gizmo, the Flow panel shows a banner | No licence with the **Visualisation** feature. | You can still view and simulate the assembly. |
+| No gizmo, the Flow panel shows a banner | No license with the **Visualisation** feature. | You can still view and simulate the assembly. |
 
 ## Related pages
 

@@ -92,5 +92,6 @@ On a big sheet, **Edit** → **Find** (++ctrl+f++) finds a part by its tag or na
 
 - [Your first circuit](../getting-started/first-circuit.md): these steps in a small, complete example.
 - [A tour of the window](../getting-started/tour.md): where the ribbon, the panels and the status bar are.
+- [Navigation](navigation.md): zoom, pan, turn pages and jump to a part.
 - [Blueprints](blueprints.md): save part of a schematic and place it again.
 - [Working with several documents](several-documents.md): sheets side by side and tab groups.

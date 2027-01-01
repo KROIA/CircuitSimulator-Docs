@@ -1,6 +1,6 @@
 ---
 title: "Übungen"
-description: "Fehlersuchen und Aufbauübungen mit verborgenen Störungen erstellen, eine Fassung für Lernende ausgeben und die Antworten auf der Kommandozeile bewerten."
+description: "Fehlersuchen und Aufbauübungen mit verborgenen Störungen erstellen, eine Fassung für Lernende ausgeben und die Antworten in der App oder auf der Kommandozeile bewerten."
 ---
 
 # Übungen
@@ -14,18 +14,18 @@ Zum Erstellen und Ändern einer Übung braucht die Lizenz die Funktion **Ausbild
 ## Eine Übung erstellen
 
 1. Öffnen oder zeichnen Sie die Schaltung, zum Beispiel eine Selbsthaltung.
-2. Klicken Sie im Menüband-Tab **Übung** auf **Neue Übung**. Ein Klick erstellt eine Fehlersuche; der Pfeil der Schaltfläche bietet auch **Aufbauübung** an. Dieselben Einträge finden Sie unter **Extras** → **Übung**.
-3. Rechts neben **Eigenschaften** öffnet sich der Bereich **Übung**. Tragen Sie **Titel** und **Aufgabe** (Markdown) ein und wählen Sie die Einstellungen unter **Modus für Lernende**.
+2. Klicken Sie im Menüband-Tab **Übung** auf **Neue Übung**. Ein Klick erstellt eine Fehlersuche; der Pfeil der Schaltfläche bietet auch **Aufbauübung** an. Dieselben Einträge finden Sie unter **Extras › Übung**.
+3. Rechts neben **Eigenschaften** öffnet sich das Panel **Übung**. Tragen Sie **Titel** und **Aufgabe** (Markdown) ein und wählen Sie die Einstellungen unter **Modus für Lernende**.
 4. Fügen Sie Störungen, Hinweise, Prüfungen und die **Musterlösung** hinzu.
 5. Sperren Sie, was die Lernenden nicht ändern dürfen, und legen Sie mit **Erlaubte Bauteile...** fest, was sie platzieren dürfen.
 6. Probieren Sie die Übung mit **Mit Störungen simulieren** und **Als Lernende ansehen** aus.
 7. Speichern Sie die Masterdatei und klicken Sie dann auf **Für Lernende exportieren...**.
 
 <figure markdown="span">
-  ![Die Masterdatei der Selbsthaltungsübung: der Tab Übung, die Störungsmarke F1 auf der Selbsthalteleitung und der Bereich Übung mit Aufgabe, Einstellungen, Störungsliste und zwei Hinweisen](../assets/media/light/exercise-teacher.png){ width="600" }
+  ![Die Masterdatei der Selbsthaltungsübung: der Tab Übung, die Störungsmarke F1 auf der Selbsthalteleitung und das Panel Übung mit Aufgabe, Einstellungen, Störungsliste und zwei Hinweisen](../assets/media/light/exercise-teacher.png){ width="600" }
 </figure>
 
-Eine neue Fehlersuche beginnt mit gesperrten Blättern und ohne platzierbare Bauteile. Bei einer neuen Aufbauübung ist nichts gesperrt, und alle Bauteile sind erlaubt. Die **Art:** im Bereich Übung können Sie jederzeit umstellen. Passen die Sperren oder die erlaubten Bauteile nicht zur neuen Art, fragt die App nach: **Entsperren und alle Bauteile erlauben** für eine Aufbauübung, **Blätter sperren, keine Bauteile erlauben** für eine Fehlersuche, oder **Beibehalten**.
+Eine neue Fehlersuche beginnt mit gesperrten Blättern und ohne platzierbare Bauteile. Bei einer neuen Aufbauübung ist nichts gesperrt, und alle Bauteile sind erlaubt. Die **Art:** im Panel Übung können Sie jederzeit umstellen. Passen die Sperren oder die erlaubten Bauteile nicht zur neuen Art, fragt die App nach: **Entsperren und alle Bauteile erlauben** für eine Aufbauübung, **Blätter sperren, keine Bauteile erlauben** für eine Fehlersuche, oder **Beibehalten**.
 
 ### Störungen
 
@@ -36,18 +36,18 @@ Klicken Sie mit der rechten Maustaste auf eine Leitung oder ein Bauteil und wäh
 | **Leitungsunterbrechung** | Die Leitung ist an dem Abschnitt unterbrochen, der dem Klick am nächsten liegt. |
 | **Offener Anschluss** | Der Anschluss unter dem Mauszeiger ist nicht verbunden. |
 | **Offenes Bauteil** | Das Bauteil tut nichts: Eine Spule zieht nicht an, eine Lampe bleibt dunkel. |
-| **Offener Pol** | Ein Pol eines Kontakts, eines Schutzgeräts oder eines Wahlschalters schliesst nie. |
+| **Offener Pol** | Ein Pol eines Kontakts, eines Schutzgeräts oder eines Wahlschalters schließt nie. |
 | **Verschweißter Pol** | Ein Pol eines Kontakts, eines Schutzgeräts oder eines Wahlschalters ist immer geschlossen. |
 | **Hängt auf 0** / **Hängt auf 1** | Ein Logikausgang bleibt auf 0 oder 1. |
 
-Jede Störung erhält eine ID (`F1`, `F2`, ...) und erscheint in der Masterdatei als rotes Kreuz mit dieser ID. Diese Marken sieht nur die Lehrperson; sie werden nie gedruckt oder exportiert. Die Störungen wirken ab dem Start der Simulation. Zeichnung, Schaltungsprüfung und der Bereich **Meldungen** zeigen immer die Schaltung ohne Störungen und verraten deshalb nichts.
+Jede Störung erhält eine ID (`F1`, `F2`, ...) und erscheint in der Masterdatei als rotes Kreuz mit dieser ID. Diese Marken sieht nur die Lehrperson; sie werden nie gedruckt oder exportiert. Die Störungen wirken ab dem Start der Simulation. Zeichnung, Schaltungsprüfung und das Panel **Meldungen** zeigen immer die Schaltung ohne Störungen und verraten deshalb nichts.
 
 Auf einem SPS-Programmblatt gibt es kein **Störung hinzufügen**: Das Programm läuft getrennt von der Verdrahtung, eine Störung dort würde also nichts bewirken. Setzen Sie die Störung stattdessen auf die Verdrahtung der I/O-Baugruppe, zum Beispiel eine Leitungsunterbrechung oder einen verschweißten Kontakt eines Sensors.
 
 ### Hinweise, Prüfungen und Lösung
 
 - **Hinweise:** Text eingeben, Kosten in Punkten setzen und auf **Hinweis hinzufügen** klicken. Die Lernenden öffnen die Hinweise einzeln; jeder kostet seine Punkte.
-- **Prüfungen:** ein Testskript (siehe [Testskripte](test-scripts.md)), das die Antwort bewertet. `test.faultFound('F1', { points: 3 })` gibt Punkte, wenn die Störung `F1` markiert ist; die richtige Stelle mit der falschen Art ergibt die halben Punkte. `test.measured('K1.13', 'K1.14', { points: 1 })` gibt Punkte für eine Messung zwischen zwei Punkten. `test.measurements()` und `test.hintsUsed()` zählen die Messungen und die Hinweise. Bei einer Aufbauübung drücken Sie die Taster, warten und prüfen die Ausgänge: **Prüfung einfügen** → **Drücken, Warten, Erwarten** fügt solche Zeilen ein. Eine falsch geschriebene Prüfung wird mit einem Vorschlag gemeldet, zum Beispiel *test.signal ist keine Prüfung. Meinten Sie test.expect?*
+- **Prüfungen:** ein Testskript, das die Antwort bewertet ([Testskripte](test-scripts.md) listet alle Prüfungen). `test.faultFound('F1', { points: 3 })` gibt Punkte, wenn die Störung `F1` markiert ist; die richtige Stelle mit der falschen Art ergibt die halben Punkte. `test.measured('K1.13', 'K1.14', { points: 1 })` gibt Punkte für eine Messung zwischen zwei Punkten. `test.measurements()` und `test.hintsUsed()` zählen die Messungen und die Hinweise. Bei einer Aufbauübung drücken Sie die Taster, warten und prüfen die Ausgänge: **Prüfung einfügen › Drücken, Warten, Erwarten** fügt solche Zeilen ein. Eine falsch geschriebene Prüfung wird mit einem Vorschlag gemeldet, zum Beispiel *test.signal ist keine Prüfung. Meinten Sie test.expect?*
 - **Musterlösung:** die Erklärung, die eine Fassung im Übungsmodus nach dem **Abgeben** zeigt.
 
 ### Einstellungen
@@ -66,12 +66,12 @@ Auf einem SPS-Programmblatt gibt es kein **Störung hinzufügen**: Das Programm 
 - **Erlaubte Bauteile...** legt fest, welche Bauteile die Lernenden platzieren dürfen: alle oder eine Liste.
 - **Mit Störungen simulieren** schaltet die Störungen für Ihre eigene Simulation ein oder aus, ab dem nächsten Start.
 - **Als Lernende ansehen** zeigt das Projekt so, wie die Lernenden es sehen: schreibgeschützt und ohne Marken. Ein zweiter Klick beendet die Ansicht.
-- **Für Lernende exportieren...** schreibt die Fassung für Lernende, standardmässig als `<master>-schueler.csim`. Prüfungen und Lösung bleiben in der Masterdatei, ausser im Übungsmodus. Zuerst listet der Export auf, was nicht passen könnte, zum Beispiel eine leere Aufgabe, keine Prüfungen oder bei einer Aufbauübung lauter gesperrte Blätter, sodass die Lernenden nirgends aufbauen können (**Für Lernende sperren** → **Alles freigeben**) oder keine erlaubten Bauteile; klicken Sie auf **Trotzdem exportieren** oder **Abbrechen**.
-- **Prüfungen testen** führt die Prüfungen zweimal aus, ohne die Übung zu ändern: mit der **Masterschaltung ohne Antwort** (eine Fehlersuche sollte hier wenige oder keine Punkte erhalten) und mit einer **Musterantwort**, die jede Störung markiert und jede Messung protokolliert, nach der die Prüfungen fragen (sie sollte alle Punkte erhalten). Der Bereich zeigt eine Zeile pro Prüfung, als Satz zu lesen, zum Beispiel *Störung F1 gefunden*, *Gemessen zwischen S1:2 und S2:2* oder *K1.output ist true bei 0,20 s*, mit *bestanden* oder *NICHT BESTANDEN* und dem Grund.
+- **Für Lernende exportieren...** schreibt die Fassung für Lernende, standardmäßig als `<master>-schueler.csim`. Prüfungen und Lösung bleiben in der Masterdatei, außer im Übungsmodus. Zuerst listet der Export auf, was nicht passen könnte, zum Beispiel eine leere Aufgabe, keine Prüfungen oder bei einer Aufbauübung lauter gesperrte Blätter, sodass die Lernenden nirgends aufbauen können (**Für Lernende sperren › Alles freigeben**) oder keine erlaubten Bauteile; klicken Sie auf **Trotzdem exportieren** oder **Abbrechen**.
+- **Prüfungen testen** führt die Prüfungen zweimal aus, ohne die Übung zu ändern: mit der **Masterschaltung ohne Antwort** (eine Fehlersuche sollte hier wenige oder keine Punkte erhalten) und mit einer **Musterantwort**, die jede Störung markiert und jede Messung protokolliert, nach der die Prüfungen fragen (sie sollte alle Punkte erhalten). Das Panel zeigt eine Zeile pro Prüfung, als Satz zu lesen, zum Beispiel *Störung F1 gefunden*, *Gemessen zwischen S1:2 und S2:2* oder *K1.output ist true bei 0,20 s*, mit *bestanden* oder *NICHT BESTANDEN* und dem Grund.
 - Bei einer **Aufbauübung** ist die Masterdatei der Start der Lernenden, nicht die Lösung. **Prüfungen testen** führt die Prüfungen darauf aus (*Start der Lernenden (dieser Master), ohne Antwort*: wenige Punkte) und auf Ihrer Lösung. Bauen Sie die Lösung in einer Kopie der Masterdatei auf, speichern Sie sie und wählen Sie sie mit **Mit Lösungsdatei testen...** (sie sollte alle Punkte erhalten).
 
 <figure markdown="span">
-  ![Prüfungen testen im Bereich Übung der Selbsthaltungs-Masterdatei: die Masterschaltung ohne Antwort und die Musterantwort, mit einer Zeile pro Prüfung](../assets/media/light/exercise-test-checks.png){ width="600" }
+  ![Prüfungen testen im Panel Übung der Selbsthaltungs-Masterdatei: die Masterschaltung ohne Antwort und die Musterantwort, mit einer Zeile pro Prüfung](../assets/media/light/exercise-test-checks.png){ width="600" }
 </figure>
 
 !!! warning "Die Masterdatei aufbewahren"
@@ -79,20 +79,20 @@ Auf einem SPS-Programmblatt gibt es kein **Störung hinzufügen**: Das Programm 
 
 ## Eine Übung lösen
 
-Öffnen Sie die Datei der Lehrperson mit **Datei** → **Öffnen...** oder auf der Startseite mit **Übung öffnen...**. Eine Fassung für Lernende öffnet sich im Modus für Lernende, auf ihrem ersten Blatt, das nicht gesperrt ist. Der Bereich **Übung** zeigt die Aufgabe (falls er verborgen ist: **Ansicht** → **Übung**). Im Menüband-Tab **Simulation** steht **Messen** (Taste ++p++) in der Gruppe **Messen**, **Störung markieren**, **Hinweis** und **Abgeben** in der Gruppe **Übung**. Eine Aufbauübung hat keine Störungen zu finden: Ihr Bereich zeigt **Werkzeuge** mit nur **Messen** und den Hinweis *Bauen Sie die Schaltung auf, die die Aufgabe verlangt, testen Sie sie mit Ausführen und geben Sie sie dann ab.*
+Öffnen Sie die Datei der Lehrperson mit **Datei › Öffnen...** oder auf der Startseite mit **Übung öffnen...**. Eine Fassung für Lernende öffnet sich im Modus für Lernende, auf ihrem ersten Blatt, das nicht gesperrt ist. Das Panel **Übung** zeigt die Aufgabe (falls es verborgen ist: **Ansicht › Übung**). Im Menüband-Tab **Simulation** steht **Messen** (Taste ++p++) in der Gruppe **Messen**, **Störung markieren**, **Hinweis** und **Abgeben** in der Gruppe **Übung**. Eine Aufbauübung hat keine Störungen zu finden: Ihr Panel zeigt **Werkzeuge** mit nur **Messen** und den Hinweis *Bauen Sie die Schaltung auf, die die Aufgabe verlangt, testen Sie sie mit Ausführen und geben Sie sie dann ab.*
 
 <figure markdown="span">
-  ![Die Fassung für Lernende der Selbsthaltungsübung während der Simulation: ein Messwert an der schwarzen Messspitze, eine orange Markierung auf einer Leitung und der Bereich Übung mit Aufgabe, Markierungen, einem angezeigten Hinweis und der Messliste](../assets/media/light/exercise-student.png){ width="600" }
+  ![Die Fassung für Lernende der Selbsthaltungsübung während der Simulation: ein Messwert an der schwarzen Messspitze, eine orange Markierung auf einer Leitung und das Panel Übung mit Aufgabe, Markierungen, einem angezeigten Hinweis und der Messliste](../assets/media/light/exercise-student.png){ width="600" }
 </figure>
 
-Die Fassung für Lernende verbirgt die Störungen und, ausser im Übungsmodus, die Prüfungen und die Lösung. Bei einer Fehlersuche sind die Messspitze beim Überfahren und die Netzfarben meist aus, das **Oszilloskop** nimmt keine Potenziale oder Ströme auf, und **Eigenschaften** zeigt keine Spannungen oder Ströme. Den eigenen Zustand zeigen die Bauteile weiterhin: Eine Lampe leuchtet, eine Spule zieht an.
+Die Fassung für Lernende verbirgt die Störungen und, außer im Übungsmodus, die Prüfungen und die Lösung. Bei einer Fehlersuche sind die Messspitze beim Überfahren und die Netzfarben meist aus, das **Oszilloskop** nimmt keine Potenziale oder Ströme auf, und **Eigenschaften** zeigt keine Spannungen oder Ströme. Den eigenen Zustand zeigen die Bauteile weiterhin: Eine Lampe leuchtet, eine Spule zieht an.
 
-1. Simulation starten.
-2. **Messen:** zuerst die rote, dann die schwarze Messspitze setzen (auf einen Anschluss oder eine Leitung). Der Messwert in V DC und V AC erscheint an der schwarzen Messspitze und in der Liste **Messungen**. Mit ++"Esc"++ verwerfen Sie die rote Messspitze.
-3. **Störung markieren:** das Bauteil, die Leitung oder den Anschluss anklicken, das bzw. die vermutlich gestört ist, und die Art wählen. Die Markierung erscheint als orange Fahne. Ein erneutes Markieren ändert die Art; **Markierung entfernen** löscht sie.
+1. Starten Sie die Simulation.
+2. **Messen:** Setzen Sie zuerst die rote, dann die schwarze Messspitze (auf einen Anschluss oder eine Leitung). Der Messwert in V DC und V AC erscheint an der schwarzen Messspitze und in der Liste **Messungen**. Mit ++"Esc"++ verwerfen Sie die rote Messspitze.
+3. **Störung markieren:** Klicken Sie das Bauteil, die Leitung oder den Anschluss an, das bzw. die vermutlich gestört ist, und wählen Sie die Art. Die Markierung erscheint als orange Fahne. Ein erneutes Markieren ändert die Art; **Markierung entfernen** löscht sie.
 4. **Nächsten Hinweis zeigen** öffnet den nächsten Hinweis. Seine Kosten werden von den Punkten abgezogen.
 5. **Abgeben** übergibt Markierungen, Messungen und Hinweise. Sie können erneut abgeben.
-6. **Abgeben** speichert die Datei auch; eine nie gespeicherte Fassung (die Beispielübung) fragt zuerst nach einem Dateinamen. Geben Sie die gespeicherte Datei der Lehrperson. Nach späteren Änderungen erneut speichern (++"Strg"+s++).
+6. **Abgeben** speichert die Datei auch; eine nie gespeicherte Fassung (die Beispielübung) fragt zuerst nach einem Dateinamen. Geben Sie die gespeicherte Datei der Lehrperson. Speichern Sie nach späteren Änderungen erneut (++"Strg"+s++).
 
 Im Übungsmodus führt **Abgeben** die Prüfungen sofort aus und zeigt *Punkte: x von y.*, auf Wunsch der Lehrperson auch die Musterlösung.
 
@@ -100,7 +100,7 @@ Im Übungsmodus führt **Abgeben** die Prüfungen sofort aus und zeigt *Punkte: 
 
 ### In der App
 
-Öffnen Sie die Masterdatei und klicken Sie auf **Abgaben bewerten...** (im Register **Übung**, im Bereich Übung oder unter **Extras → Übung**). Klicken Sie auf **Dateien...**, um die Fassungen der Lernenden zu wählen, oder auf **Ordner...**, um jede `.csim`-Datei eines Ordners zu bewerten. Die Bewertung läuft im Hintergrund; **Abbrechen** hält sie an. Die Tabelle hat eine Zeile pro Datei mit **Punkte**, **Max.**, **Ergebnis**, **Manipuliert** und einer **Bemerkung**; klappen Sie eine Zeile auf, um ihre Prüfungen zu sehen. **Exportieren...** schreibt den Bewertungsbericht als Excel-Arbeitsmappe oder CSV-Datei. Das Bewerten ändert nichts an der Masterdatei.
+Öffnen Sie die Masterdatei und klicken Sie auf **Abgaben bewerten...** (im Tab **Übung**, im Panel Übung oder unter **Extras › Übung**). Klicken Sie auf **Dateien...**, um die Fassungen der Lernenden zu wählen, oder auf **Ordner...**, um jede `.csim`-Datei eines Ordners zu bewerten. Die Bewertung läuft im Hintergrund; **Abbrechen** hält sie an. Die Tabelle hat eine Zeile pro Datei mit **Punkte**, **Max.**, **Ergebnis**, **Manipuliert** und einer **Bemerkung**; klappen Sie eine Zeile auf, um ihre Prüfungen zu sehen. **Exportieren...** schreibt den Bewertungsbericht als Excel-Arbeitsmappe oder CSV-Datei. Das Bewerten ändert nichts an der Masterdatei.
 
 <figure markdown="span">
   ![Der Dialog Abgaben bewerten mit drei bewerteten Fassungen: Punkte, Max., Ergebnis und Manipuliert pro Datei und die Prüfungszeilen der aufgeklappten Fassungen](../assets/media/light/exercise-grading-dialog.png){ width="600" }
@@ -127,7 +127,7 @@ Die Prüfungen der Masterdatei laufen auf jeder Fassung, mit deren Störungen. D
 | `tampered` | Störungen oder gesperrte Inhalte weichen von der Masterdatei ab. 0 Punkte. |
 | `error` | Die Datei lässt sich nicht öffnen, gehört zu einer anderen Übung, oder das Skript ist fehlgeschlagen. 0 Punkte. |
 
-Bei einer Übung hat die Zusammenfassung drei zusätzliche Spalten: **Measurements**, **Hints** und **Time (s)** (die Arbeitszeit). `CircuitSimCli --project <Fassung.csim> --test exercise` führt die Prüfungen einer Fassung im Übungsmodus gegen ihre eigene Antwort aus.
+Bei einer Übung hat die Zusammenfassung drei zusätzliche Spalten: **Measurements**, **Hints** und **Time (s)** (die Arbeitszeit). `CircuitSimCli --project <Fassung.csim> --test exercise` führt die Prüfungen einer Fassung im Übungsmodus gegen ihre eigene Antwort aus. Alle Optionen von `--grade` beschreibt [Lösungen der Lernenden bewerten](grading-student-solutions.md).
 
 ## Der KI-Assistent in Übungen
 
@@ -144,9 +144,9 @@ Die verborgenen Störungen sieht der Assistent nie; seine eigene Simulation läu
 !!! note "Verschleiert, nicht verschlüsselt"
     Die Fassung für Lernende verbirgt Störungen, Prüfungen und Lösung, indem sie sie in der Datei verwürfelt. Das hält Lernende ab, die die Datei in einem Texteditor öffnen, aber nicht jemanden, der sie gezielt entschlüsselt. Ein Passwort gibt es nicht. Bewertet wird nur gegen die Masterdatei. Setzen Sie Übungen im Unterricht und zum Üben ein, nicht für Prüfungen, bei denen Schummeln eine Rolle spielt.
 
-## Beispiel: Finde die Störung: Selbsthaltung
+## Beispiel: Störung finden: Selbsthaltung
 
-**Datei** → **Beispiel öffnen** → **Übungen** → **Finde die Störung: Selbsthaltung** öffnet eine Fehlersuche im Übungsmodus; die Startseite listet sie ebenfalls unter **Übungen**. K1 soll nach dem Loslassen von S2 eingeschaltet bleiben, gehalten von seinem Kontakt K1 13-14. In dieser Fassung fällt K1 ab.
+**Datei › Beispiel öffnen › Übungen › Störung finden: Selbsthaltung** öffnet eine Fehlersuche im Übungsmodus; die Startseite listet sie ebenfalls unter **Übungen**. K1 soll nach dem Loslassen von S2 eingeschaltet bleiben, gehalten von seinem Kontakt K1 13-14. In dieser Fassung fällt K1 ab.
 
 - Die Störung: `F1`, eine Leitungsunterbrechung auf der Selbsthalteleitung von S1 zu K1 13.
 - Zwei Hinweise, sie kosten 0,5 und 1 Punkt.
@@ -175,6 +175,6 @@ Schreiben Sie die Prüfungen auf die Operanden der SPS oder die Signale der Anla
 ## Verwandte Seiten
 
 - [Testskripte](test-scripts.md): wie die Prüfungen geschrieben werden.
-- [Schülerlösungen bewerten](grading-student-solutions.md): das Bewerten auf der Kommandozeile allgemein.
+- [Lösungen der Lernenden bewerten](grading-student-solutions.md): das Bewerten in der App und auf der Kommandozeile, Schritt für Schritt.
 - [Mit dem KI-Assistenten arbeiten](ai-assistant.md): Modi und Einstellungen des Assistenten.
 - [Eine Bibliothek mit der Klasse teilen](library-sharing.md): Bauteile und Rahmen an Lernende ausgeben.

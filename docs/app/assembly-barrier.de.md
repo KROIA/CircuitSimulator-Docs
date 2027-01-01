@@ -5,10 +5,10 @@ description: "Eine Parkhausschranke als Baugruppe zeichnen: Formen, ein Drehpunk
 
 # Eine Schranke bauen
 
-Eine **Baugruppe** ist ein kleines bewegtes Bild eines Maschinenteils. In diesem Tutorial bauen Sie eine Parkhausschranke: einen Arm, der sich von 0° bis 90° öffnet, eine Lampe, die bei geschlossener Schranke rot und bei offener grün ist, und eine Beschriftung, die den Winkel zeigt. Sie zeichnen die Formen, geben der Baugruppe zwei Eingänge, verbinden sie im Bereich **Signalfluss** und testen sie mit **Simulieren**. Das dauert etwa fünfzehn Minuten.
+Eine **Baugruppe** ist ein kleines bewegtes Bild eines Maschinenteils. In diesem Tutorial bauen Sie eine Parkhausschranke: einen Arm, der sich von 0° bis 90° öffnet, eine Lampe, die bei geschlossener Schranke rot und bei offener grün ist, und eine Beschriftung, die den Winkel zeigt. Sie zeichnen die Formen, geben der Baugruppe zwei Eingänge, verbinden sie im Panel **Signalfluss** und testen sie mit **Simulieren**. Das dauert etwa fünfzehn Minuten.
 
 <figure markdown="span">
-  ![Ein Baugruppen-Tab: die Schranke auf der Zeichenfläche, links der Formenbaum, rechts die Eigenschaften, unten der Signalfluss](../assets/media/light/assembly-editor.png){ width="800" }
+  ![Ein Baugruppen-Tab: die Schranke auf der Zeichenfläche, links der Formenbaum, rechts die Eigenschaften, unten das Panel Signalfluss](../assets/media/light/assembly-editor.png){ width="800" }
 </figure>
 
 ## Bevor Sie beginnen
@@ -20,14 +20,14 @@ Längen sind in mm, Winkel in Grad. Die y-Achse zeigt nach unten.
 
 ## 1. Die Formen zeichnen
 
-1. Wählen Sie **Datei → Neu → Visualisierung → Baugruppe**. Ein neuer Reiter mit dem Baugruppen-Editor öffnet sich.
-2. **Einfügen → Rechteck**: Zeichnen Sie unten links den Pfosten. Setzen Sie in **Eigenschaften** den **Name** auf `Base`.
-3. **Einfügen → Rechteck**: Zeichnen Sie rechts vom Pfosten einen langen, schmalen Arm. Nennen Sie ihn `Arm`.
-4. **Einfügen → Ellipse**: Zeichnen Sie eine kleine Lampe auf den Pfosten. Nennen Sie sie `Lamp`.
+1. Wählen Sie **Datei › Neu › Visualisierung › Baugruppe**. Ein neuer Tab mit dem Baugruppen-Editor öffnet sich. Sein Menüband hat die Tabs **Start**, **Einfügen** und **Anordnen** sowie einen Tab **Werkzeuge** mit der Gruppe **KI** (sichtbar, wenn der KI-Assistent in den Einstellungen eingeschaltet ist).
+2. **Einfügen › Rechteck**: Zeichnen Sie unten links den Pfosten. Setzen Sie in **Eigenschaften** den **Name** auf `Base`.
+3. **Einfügen › Rechteck**: Zeichnen Sie rechts vom Pfosten einen langen, schmalen Arm. Nennen Sie ihn `Arm`.
+4. **Einfügen › Ellipse**: Zeichnen Sie eine kleine Lampe auf den Pfosten. Nennen Sie sie `Lamp`.
 
 Jede neue Form erhält einen Namen ihrer Art, etwa `Rechteck1`. Geben Sie jeder Form, die sich bewegt, einen sprechenden Namen: Der Signalfluss findet Formen über ihren Namen. Solange ein Werkzeug aktiv ist, sagt die Statusleiste, was der nächste Klick tut.
 
-Der **Formenbaum** links zeigt die Formen in Zeichenreihenfolge: die erste Zeile liegt ganz hinten. Klicken Sie eine Zeile an, um die Form auszuwählen, ziehen Sie Zeilen, um die Reihenfolge zu ändern, und doppelklicken Sie einen Namen, um ihn umzubenennen.
+Der **Formenbaum** links zeigt die Formen in Zeichenreihenfolge: Die erste Zeile liegt ganz hinten. Klicken Sie eine Zeile an, um die Form auszuwählen, ziehen Sie Zeilen, um die Reihenfolge zu ändern, und doppelklicken Sie einen Namen, um ihn umzubenennen.
 
 <figure markdown="span">
   ![Der Formenbaum: der Pfosten, der Arm, die Lampe und die Beschriftung der Schranke](../assets/media/light/assembly-shape-tree.png){ width="250" }
@@ -37,21 +37,21 @@ Der **Formenbaum** links zeigt die Formen in Zeichenreihenfolge: die erste Zeile
 
 Der Arm soll sich um sein linkes Ende drehen, nicht um seine Mitte. Eine Form dreht sich um ihren **Drehpunkt**.
 
-1. Klicken Sie **Auswählen** und wählen Sie `Arm`. Das **Gizmo** erscheint an seinem Drehpunkt.
-2. Wählen Sie **Start → Drehpunkt** (oder halten Sie **Alt**) und ziehen Sie das Quadrat in der Mitte des Gizmos an das linke Ende des Arms, auf den Pfosten. Nur der Drehpunkt bewegt sich; der Arm bleibt, wo er ist.
-3. Testen Sie es: Drücken Sie **R** und bewegen Sie die Maus. Der Arm dreht sich um den Pfosten. Mit **Esc** brechen Sie ab.
+1. Klicken Sie auf **Auswählen** und wählen Sie `Arm`. Das **Gizmo** erscheint an seinem Drehpunkt.
+2. Wählen Sie **Start › Drehpunkt** (oder halten Sie ++"Alt"++) und ziehen Sie das Quadrat in der Mitte des Gizmos an das linke Ende des Arms, auf den Pfosten. Nur der Drehpunkt bewegt sich; der Arm bleibt, wo er ist.
+3. Testen Sie es: Drücken Sie ++r++ und bewegen Sie die Maus. Der Arm dreht sich um den Pfosten. Mit ++"Esc"++ brechen Sie ab.
 
 <figure markdown="span">
   ![Das Gizmo am ausgewählten Arm: Verschiebepfeile, Drehring, Skalierquadrate und der Drehpunkt](../assets/media/light/assembly-gizmo.png){ width="600" }
 </figure>
 
-Der rote und der grüne Pfeil verschieben in x und y, der orange Ring dreht, die Quadrate an den Pfeilspitzen skalieren. **M**, **R** und **S** verschieben, drehen und skalieren mit der Tastatur; zum Beispiel verschiebt **M X 30 Enter** um 30 mm in x.
+Der rote und der grüne Pfeil verschieben in x und y, der orange Ring dreht, die Quadrate an den Pfeilspitzen skalieren. ++m++, ++r++ und ++s++ verschieben, drehen und skalieren mit der Tastatur; zum Beispiel verschiebt ++m++ ++x++ ++3++ ++0++ ++"Eingabe"++ um 30 mm in x.
 
 ## 3. Der Baugruppe ihre Eingänge geben
 
-1. Klicken Sie auf eine leere Stelle der Zeichenfläche, so dass keine Form ausgewählt ist. **Eigenschaften** zeigt jetzt die **Schnittstelle**.
-2. Klicken Sie **Eingang hinzufügen**. Setzen Sie **Name** auf `angle`, **Einheit** auf `deg`, **Minimum** 0 und **Maximum** 90.
-3. Klicken Sie noch einmal **Eingang hinzufügen**. Setzen Sie **Name** auf `open` und **Art** auf **Ein/Aus (bool)**.
+1. Klicken Sie auf eine leere Stelle der Zeichenfläche, sodass keine Form ausgewählt ist. **Eigenschaften** zeigt jetzt die **Schnittstelle**.
+2. Klicken Sie auf **Eingang hinzufügen**. Setzen Sie **Name** auf `angle`, **Einheit** auf `deg`, **Minimum** 0 und **Maximum** 90.
+3. Klicken Sie noch einmal auf **Eingang hinzufügen**. Setzen Sie **Name** auf `open` und **Art** auf **Ein/Aus (bool)**.
 
 <figure markdown="span">
   ![Die Schnittstelle in den Eigenschaften: die Eingänge angle (deg, 0 bis 90) und open (bool), angle ausgewählt](../assets/media/light/assembly-interface.png){ width="300" }
@@ -61,16 +61,16 @@ Lehnt Circuit Simulator eine Änderung ab (ein Name, den es schon gibt, eine unb
 
 ## 4. Eine Beschriftung mit dem Winkel
 
-1. **Einfügen → Text**: Zeichnen Sie den Text unter den Pfosten (der offene Arm steht darüber). Nennen Sie ihn `Label`.
-2. Tippen Sie in **Eigenschaften → Text** den Text `{angle} °`. Sie können `angle` auch unter **Wert anzeigen** wählen.
+1. **Einfügen › Text**: Zeichnen Sie den Text unter den Pfosten (der offene Arm steht darüber). Nennen Sie ihn `Label`.
+2. Tippen Sie in **Eigenschaften › Text** den Text `{angle} °`. Sie können `angle` auch unter **Wert anzeigen** wählen.
 
-Die Beschriftung zeigt nur die Zahl; schreiben Sie die Einheit deshalb in den Text. Um einen Text später zu ändern, wählen Sie ihn aus und drücken **F2** oder doppelklicken ihn, dann tippen Sie direkt auf der Zeichenfläche.
+Die Beschriftung zeigt nur die Zahl; schreiben Sie die Einheit deshalb in den Text. Um einen Text später zu ändern, wählen Sie ihn aus und drücken ++f2++ oder doppelklicken ihn, dann tippen Sie direkt auf der Zeichenfläche.
 
 ## 5. Den Signalfluss bauen
 
-Der Bereich **Signalfluss** unten zeigt links die Eingänge und rechts die Ausgänge und die gebundenen Formwerte.
+Das Panel **Signalfluss** unten zeigt links die Eingänge und rechts die Ausgänge und die gebundenen Formwerte.
 
-1. Klicken Sie **+ Eingang angle** und **+ Eingang open**, um ihre Bausteine hinzuzufügen.
+1. Klicken Sie auf **+ Eingang angle** und **+ Eingang open**, um ihre Bausteine hinzuzufügen.
 2. Setzen Sie einen Baustein **Bereich umrechnen**: Klicken Sie ihn in der Palette an, dann in den Signalfluss. Doppelklicken Sie jeden Parameter und setzen Sie **inMin** 0, **inMax** 90, **outMin** 0, **outMax** -90 und **unit** `deg`. Der Arm dreht nach oben, deshalb ist der Winkel negativ (y zeigt nach unten).
 3. Ziehen Sie eine Verbindung vom Ausgang von **angle** in den Eingang von **Bereich umrechnen**.
 4. Wählen Sie unter **Formeigenschaft oder Gelenk ansteuern:** `Arm` und **Drehung**. Ziehen Sie eine Verbindung vom Ausgang von **Bereich umrechnen** auf den Bindungsanschluss rechts.
@@ -82,26 +82,26 @@ Der Bereich **Signalfluss** unten zeigt links die Eingänge und rechts die Ausg�
   ![Der Signalfluss der Schranke: angle über Bereich umrechnen zur Drehung von Arm, open über Auswahl (zwei Konstanten-Farben an a und b) zur Füllfarbe von Lamp](../assets/media/light/assembly-flow.png){ width="800" }
 </figure>
 
-Zeigen Sie in der Palette auf einen Block, um zu lesen, was er tut. Circuit Simulator lehnt eine Verbindung ab, deren Einheiten nicht passen oder die eine Schleife bildet. Nach jeder Änderung läuft der Signalfluss einmal mit den Standardwerten der Eingänge und zeigt die Werte an den Anschlüssen. Jede Änderung ist ein Rückgängig-Schritt.
+Zeigen Sie in der Palette auf einen Baustein, um zu lesen, was er tut. Circuit Simulator lehnt eine Verbindung ab, deren Einheiten nicht passen oder die eine Schleife bildet. Nach jeder Änderung läuft der Signalfluss einmal mit den Standardwerten der Eingänge und zeigt die Werte an den Anschlüssen. Jede Änderung ist ein Rückgängig-Schritt.
 
 ## 6. Mit Simulieren testen
 
-1. Klicken Sie **Start → Simulieren**. Neben der Zeichenfläche öffnet sich der Stimulus-Bereich.
+1. Klicken Sie auf **Start › Simulieren**. Neben der Zeichenfläche öffnet sich das Stimulus-Panel.
 2. Bewegen Sie den Schieberegler **angle**: Der Arm dreht sich, und die Beschriftung zeigt den Winkel.
 3. Haken Sie **open** an: Die Lampe wird grün.
 
 <figure markdown="span">
-  ![Simulieren: der Stimulus-Bereich mit dem Regler angle auf 45 ° und open angehakt; der Arm ist halb offen, die Lampe grün](../assets/media/light/assembly-simulate.png){ width="800" }
+  ![Simulieren: das Stimulus-Panel mit dem Regler angle auf 45 ° und open angehakt; der Arm ist halb offen, die Lampe grün](../assets/media/light/assembly-simulate.png){ width="800" }
 </figure>
 
-Während der Simulation lassen sich die Formen nicht bearbeiten, der **Signalfluss** aber schon. Simulieren ändert das Dokument nie. Klicken Sie noch einmal **Simulieren**, um aufzuhören.
+Während der Simulation lassen sich die Formen nicht bearbeiten, der **Signalfluss** aber schon. Simulieren ändert das Dokument nie. Klicken Sie noch einmal auf **Simulieren**, um aufzuhören.
 
 ## 7. Speichern und weitergeben
 
-1. Wählen Sie **Datei → Speichern** und speichern Sie die Baugruppe als `Barrier.csasm`.
-2. Zum Weitergeben klicken Sie **Start → In Bibliothek speichern...**, wählen eine Bibliothek und schreiben einen **Änderungshinweis**.
+1. Wählen Sie **Datei › Speichern** und speichern Sie die Baugruppe als `Barrier.csasm`.
+2. Zum Weitergeben klicken Sie auf **Start › In Bibliothek speichern...**, wählen eine Bibliothek und schreiben einen **Änderungshinweis**.
 
-Die Baugruppe ist jetzt ein Bibliothekselement wie ein Bauteil: Sie hat eine Id, eine Revision und einen Verlauf, und der **Bibliotheksabgleich** bietet anderen ihre Aktualisierungen an (siehe [Eine Bibliothek mit der Klasse teilen](library-sharing.md)). Die **Baugruppenbibliothek** zeigt die Baugruppen Ihrer Bibliotheken.
+Die Baugruppe ist jetzt ein Bibliothekselement wie ein Bauteil: Sie hat eine Id, eine Revision und einen Verlauf, und der **Bibliotheksabgleich** bietet anderen ihre Aktualisierungen an (siehe [Eine Bibliothek mit der Klasse teilen](library-sharing.md)). Das Panel **Baugruppenbibliothek** zeigt die Baugruppen Ihrer Bibliotheken.
 
 ## Wenn etwas nicht klappt
 

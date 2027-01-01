@@ -1,6 +1,6 @@
 ---
 title: "Circuit Simulator"
-description: "Elektrische Steuerungen und Logikschaltungen zeichnen, einschalten und live bedienen: was Circuit Simulator kann und wo Sie anfangen."
+description: "Elektrische Steuerungen, Logikschaltungen und SPS-Programme zeichnen, einschalten und live bedienen: was Circuit Simulator kann, für wen es gedacht ist und wo Sie anfangen."
 hide:
   - navigation
   - toc
@@ -12,15 +12,17 @@ hide:
 
 <p class="hero-tagline">Zeichnen. Einschalten. Zusehen, wie es läuft.</p>
 
-Zeichnen Sie einen Schaltplan, drücken Sie ++"Leertaste"++ – und die Schaltung erwacht zum Leben. Ein Druck auf den Einschalttaster, und das Schütz zieht an, der Motor läuft, die Lampe leuchtet. Ist etwas falsch verdrahtet, löst die Sicherung aus. Keine Funken, kein Rauch, keine zerstörten Bauteile.
+Zeichnen Sie einen Schaltplan, drücken Sie die ++"Leertaste"++ – und die Schaltung erwacht zum Leben. Ein Druck auf den Einschalttaster, und das Schütz zieht an, der Motor läuft, die Lampe leuchtet. Ist etwas falsch verdrahtet, löst die Sicherung aus. Keine Funken, kein Rauch, keine zerstörten Bauteile.
+
+Für Lernende in der Ausbildung und im Studium, für Lehrpersonen, die Schaltungen zeigen und bewerten, und für Fachleute, die eine Idee ausprobieren, bevor sie den Schaltschrank verdrahten.
 
 <div class="domain-chips" markdown>
 [:material-flash: Elektrische Schaltungen](electrical/index.md){ .domain-chip }
 [:material-gate-and: Digitale Logik](logic/index.md){ .domain-chip }
 [:material-cog-transfer-outline: SPS](plc/index.md){ .domain-chip }
-[:material-weather-windy: Pneumatik](roadmap.md){ .domain-chip .is-planned title="Geplant für 0.10" }
-[:material-water-pump: Hydraulik](roadmap.md){ .domain-chip .is-planned title="Geplant für 0.11" }
-[:material-chip: Elektronik](roadmap.md){ .domain-chip .is-planned title="Geplant für 0.13" }
+[:material-weather-windy: Pneumatik](roadmap.md){ .domain-chip .is-planned title="Pausiert – noch keine Version geplant" }
+[:material-water-pump: Hydraulik](roadmap.md){ .domain-chip .is-planned title="Pausiert – noch keine Version geplant" }
+[:material-chip: Elektronik](roadmap.md){ .domain-chip .is-planned title="Pausiert – noch keine Version geplant" }
 </div>
 
 <div class="download-buttons" markdown>
@@ -32,6 +34,9 @@ Zeichnen Sie einen Schaltplan, drücken Sie ++"Leertaste"++ – und die Schaltun
 </div>
 
 </div>
+
+!!! note "Zu dieser Version"
+    Diese Seiten beschreiben Circuit Simulator 0.23. Der Download kann noch eine ältere Version sein. Manche der beschriebenen Funktionen kommen dann erst mit der nächsten Veröffentlichung.
 
 <figure markdown="span">
   ![Ein Stern-Dreieck-Anlauf in Circuit Simulator im Betrieb: Leitungen nach Potenzial eingefärbt, Strom fließt, der Motor dreht sich](assets/media/light/home-hero.png){ .hero width="800" }
@@ -61,7 +66,31 @@ Zeichnen Sie einen Schaltplan, drücken Sie ++"Leertaste"++ – und die Schaltun
       ![Das Ampel-Beispiel in Logik im Betrieb, seine drei Ausgänge im Oszilloskop](assets/media/light/home-logic.gif){ width="800" }
     </figure>
 
-    Gatter, Zeitglieder, Zähler und Funktionsbausteine nach IEC auf demselben Blatt wie die Steuerung. [Digitale Logik entdecken :octicons-arrow-right-24:](logic/index.md)
+    Gatter, Zeitglieder, Zähler und Funktionsbausteine nach IEC auf eigenen Blättern, über Schnittstellenbauteile mit der Steuerung verbunden. [Digitale Logik entdecken :octicons-arrow-right-24:](logic/index.md)
+
+=== ":material-cog-transfer-outline: SPS"
+
+    <figure markdown="span">
+      ![Das Programmblatt des Beispiels Stern-Dreieck mit SPS, während der Motor im Stern läuft: die leitenden Kontakte und Spulen sind grün, das Zeitglied zeigt seine abgelaufene Zeit](assets/media/light/plc-monitor.png){ width="800" }
+    </figure>
+
+    Setzen Sie eine SPS mit ihren I/O-Baugruppen, schreiben Sie das Programm in KOP, FUP, GRAFCET oder Strukturiertem Text und sehen Sie ihm beim Arbeiten zu. Eingänge und Ausgänge lassen sich im Betrieb forcen. [Die SPS kennenlernen :octicons-arrow-right-24:](features/plc.md)
+
+=== ":material-movie-open-outline: Szenen"
+
+    <figure markdown="span">
+      ![Die Schranken-Szene in der Präsentation: der Schrankenarm halb offen, von der Schaltung bewegt](assets/media/light/scene-presentation.png){ width="800" }
+    </figure>
+
+    Zeichnen Sie die Maschine, die Ihre Schaltung steuert, verknüpfen Sie ihre beweglichen Teile mit den Signalen der Schaltung, und die Schranke öffnet sich, sobald das Schütz anzieht. Im Unterricht zeigen Sie die Szene im Vollbild. [Die Visualisierung ansehen :octicons-arrow-right-24:](features/visualisation.md)
+
+=== ":material-school-outline: Übungen"
+
+    <figure markdown="span">
+      ![Die Fassung für Lernende der Übung Selbsthaltung im Betrieb: eine Messung an der Messspitze, eine markierte Leitung und das Panel Übung mit Aufgabe, einem Hinweis und den Messungen](assets/media/light/exercise-student.png){ width="800" }
+    </figure>
+
+    Bauen Sie Störungen in eine Schaltung ein und lassen Sie die Lernenden sie mit dem Messgerät finden, oder lassen Sie sie eine Schaltung nach einer Aufgabe bauen. Die ganze Klasse bewerten Sie in einem Durchgang. [Eine Übung erstellen :octicons-arrow-right-24:](app/exercises.md)
 
 === ":material-robot-outline: KI-Assistent"
 
@@ -69,7 +98,7 @@ Zeichnen Sie einen Schaltplan, drücken Sie ++"Leertaste"++ – und die Schaltun
       ![Der KI-Assistent baut nach einem Prompt eine Selbsthaltung mit Schütz; die Änderung erscheint als Vorschau, wird übernommen, und die Schaltung läuft](assets/media/light/home-ai.gif){ width="800" }
     </figure>
 
-    Stellen Sie Fragen zum Projekt oder lassen Sie den Assistenten eine Schaltung bauen. Jede Änderung sehen Sie zuerst, und Sie entscheiden, ob sie bleibt. Der Assistent ist anfangs ausgeschaltet, braucht eine Lizenz und arbeitet auch mit lokalen Modellen. [Den Assistenten kennenlernen :octicons-arrow-right-24:](app/ai-assistant.md)
+    Stellen Sie Fragen zum Projekt oder lassen Sie den Assistenten eine Schaltung bauen. Jede Änderung sehen Sie zuerst, und Sie entscheiden, ob sie bleibt. Der Assistent ist anfangs ausgeschaltet, braucht eine kostenlose Lizenzdatei und arbeitet auch mit lokalen Modellen. [Den Assistenten kennenlernen :octicons-arrow-right-24:](app/ai-assistant.md)
 
 === ":material-file-document-multiple-outline: Dokumentieren"
 
@@ -77,7 +106,7 @@ Zeichnen Sie einen Schaltplan, drücken Sie ++"Leertaste"++ – und die Schaltun
       ![Eine Projektseite in A3 mit Rahmen, Schriftfeld, Kontaktspiegel und Querverweisen](assets/media/light/home-documentation.png){ width="800" }
     </figure>
 
-    Rahmen, Schriftfelder, Betriebsmittelkennzeichen, Querverweise, Stückliste und Verbindungsliste – als PDF ausgegeben. [Ein Projekt dokumentieren :octicons-arrow-right-24:](app/documenting-a-project.md)
+    Rahmen, Schriftfelder, BMK, Querverweise, Stückliste und Verbindungsliste – als PDF ausgegeben. [Ein Projekt dokumentieren :octicons-arrow-right-24:](app/documenting-a-project.md)
 
 ## Zum Lernen und für die Praxis
 
@@ -86,7 +115,7 @@ Zeichnen Sie einen Schaltplan, drücken Sie ++"Leertaste"++ – und die Schaltun
 
 ### Live bedienen
 
-Klicken Sie auf einen Taster und halten Sie ihn gedrückt. Das Schütz zieht an, seine Kontakte schalten um. Die Leitungsfarben zeigen das Potenzial, wandernde Punkte den Strom. Spannung und Strom jeder Leitung können Sie abfragen.
+Klicken Sie auf einen Taster und halten Sie ihn gedrückt. Das Schütz zieht an, seine Kontakte schalten um. Die Leitungsfarben zeigen das Potenzial, wandernde Punkte den Strom. Spannung und Strom jeder Leitung können Sie messen.
 
 [Eine Simulation ausführen :octicons-arrow-right-24:](app/running-a-simulation.md)
 
@@ -114,6 +143,36 @@ Sicherungen brennen durch, Leitungsschutzschalter und Überlastrelais lösen aus
 <div class="feature-row" markdown>
 <div class="feature-text" markdown>
 
+### Die Maschine bewegt sich
+
+Setzen Sie eine Schranke, eine Tür oder ein Förderband in eine Szene und verknüpfen Sie sie mit der Schaltung. Läuft die Schaltung, bewegt sich die Maschine, und ihre Endschalter wirken auf die Schaltung zurück. Linien zeigen, welches Signal welches Teil antreibt.
+
+[Visualisierung :octicons-arrow-right-24:](features/visualisation.md) · [Eine Schranke bewegen :octicons-arrow-right-24:](app/animate-barrier.md)
+
+</div>
+<figure class="feature-media" markdown="span">
+  ![Signalverknüpfungen zeigen für die Schranke: Linien von K1 und R1 zur Schranke und von der Schranke zum Positionsschalter B1](assets/media/light/scene-link-lines.png){ width="600" }
+</figure>
+</div>
+
+<div class="feature-row feature-row--flip" markdown>
+<div class="feature-text" markdown>
+
+### Übungen und Bewertung
+
+Als Lehrperson machen Sie aus einer Schaltung eine Übung: Störungen einbauen, Hinweise, Prüfungen und eine Musterlösung hinzufügen. Dann geben Sie eine Fassung für die Lernenden aus. Sie finden die Störungen oder bauen die Schaltung und geben ab. **Abgaben bewerten...** bewertet alle Fassungen auf einmal. Testskripte prüfen eine Schaltung automatisch, in der App oder auf der Kommandozeile.
+
+[Übungen :octicons-arrow-right-24:](app/exercises.md) · [Testskripte :octicons-arrow-right-24:](app/test-scripts.md) · [Bewerten :octicons-arrow-right-24:](app/grading-student-solutions.md)
+
+</div>
+<figure class="feature-media" markdown="span">
+  ![Der Master der Lehrperson zur Übung Selbsthaltung: der Tab Übung, eine Störungsmarke an einer Leitung und das Panel Übung mit Aufgabe, Störungen und zwei Hinweisen](assets/media/light/exercise-teacher.png){ width="600" }
+</figure>
+</div>
+
+<div class="feature-row" markdown>
+<div class="feature-text" markdown>
+
 ### Eigenes hinzufügen
 
 Im Symboleditor zeichnen Sie neue Bauteile mit Anschlüssen und Animationsregeln und simulieren sie sofort. Rahmen und Schriftfeld gestalten Sie selbst. Einen Ausschnitt des Schaltplans speichern Sie als Vorlage und setzen ihn wieder ein.
@@ -123,21 +182,6 @@ Im Symboleditor zeichnen Sie neue Bauteile mit Anschlüssen und Animationsregeln
 </div>
 <figure class="feature-media" markdown="span">
   ![Der Symboleditor mit einem Bauteil in Arbeit: Formen, Anschlüsse und Animationsregeln](assets/media/light/symbol-editor.png){ width="600" }
-</figure>
-</div>
-
-<div class="feature-row feature-row--flip" markdown>
-<div class="feature-text" markdown>
-
-### Automatisch testen und bewerten
-
-Ein Testskript drückt die Taster und prüft die Lampen. Sie führen es in der App oder auf der Kommandozeile aus und bewerten damit die Lösungen einer ganzen Klasse in einem Durchgang.
-
-[Testskripte :octicons-arrow-right-24:](app/test-scripts.md) · [Bewerten :octicons-arrow-right-24:](app/grading-student-solutions.md)
-
-</div>
-<figure class="feature-media" markdown="span">
-  ![Das Fenster Tests mit den Ergebnissen eines Testskripts](assets/media/light/tests-panel.png){ width="600" }
 </figure>
 </div>
 
@@ -166,21 +210,21 @@ Eine SPS-CPU mit I/O-Baugruppen, programmiert in KOP, FUP, GRAFCET oder Struktur
 </div>
 
 <div class="card domain-card is-planned" markdown>
-:material-weather-windy:{ .lg } **[Pneumatik](roadmap.md)** <span class="status-badge">Geplant · 0.10</span>
+:material-weather-windy:{ .lg } **[Pneumatik](roadmap.md)** <span class="status-badge">Pausiert</span>
 
-Ventile und Zylinder nach ISO 1219, Weg-Schritt-Diagramme, Elektropneumatik.
+Ventile und Zylinder nach ISO 1219, Weg-Schritt-Diagramme, Elektropneumatik. Noch keine Version geplant.
 </div>
 
 <div class="card domain-card is-planned" markdown>
-:material-water-pump:{ .lg } **[Hydraulik](roadmap.md)** <span class="status-badge">Geplant · 0.11</span>
+:material-water-pump:{ .lg } **[Hydraulik](roadmap.md)** <span class="status-badge">Pausiert</span>
 
-Pumpen, Ventile, Zylinder und Motoren auf derselben Grundlage wie die Pneumatik.
+Pumpen, Ventile, Zylinder und Motoren auf derselben Grundlage wie die Pneumatik. Noch keine Version geplant.
 </div>
 
 <div class="card domain-card is-planned" markdown>
-:material-chip:{ .lg } **[Elektronik](roadmap.md)** <span class="status-badge">Geplant · 0.13</span>
+:material-chip:{ .lg } **[Elektronik](roadmap.md)** <span class="status-badge">Pausiert</span>
 
-Halbleiter und analoge Schaltungen mit Transientenanalyse.
+Halbleiter und analoge Schaltungen mit Transientenanalyse. Noch keine Version geplant.
 </div>
 
 </div>
@@ -201,7 +245,7 @@ Halbleiter und analoge Schaltungen mit Transientenanalyse.
 
     ---
 
-    Navigation, Projekte, Bibliotheken, eigene Bauteile, Simulation, KI und Skripte.
+    Navigation, Projekte, Bibliotheken, eigene Bauteile, Simulation, Szenen, Übungen, KI und Skripte.
 
     [:octicons-arrow-right-24: Arbeiten mit der App](app/index.md)
 
@@ -215,4 +259,4 @@ Halbleiter und analoge Schaltungen mit Transientenanalyse.
 
 </div>
 
-<p class="hero-meta">Windows 10 oder 11, 64 Bit · Elektrische Schaltungen und digitale Logik sind kostenlos · Der KI-Assistent braucht eine Lizenz · Englisch und Deutsch</p>
+<p class="hero-meta">Windows 10 oder 11, 64 Bit · Elektrik und Logik brauchen keine Lizenz · KI-Assistent, SPS-Programme, Szenen und Baugruppen sowie das Erstellen von Übungen brauchen eine kostenlose Lizenzdatei · Englisch und Deutsch</p>

@@ -14,14 +14,14 @@ In this tutorial a PLC runs a star-delta starter. You look at the hardware and t
 ## Before you start
 
 - Circuit Simulator 0.18 or newer.
-- Opening, simulating, monitoring and forcing are free. Changing the program (step 9) needs a licence with the **PLC** feature. It costs nothing at the moment (price *No charge*), but it needs a licence file: **Help › License...** in the app.
+- Opening, simulating, monitoring and forcing are free. Changing the program (step 9) needs a license with the **PLC** feature. It costs nothing at the moment (price *No charge*), but it needs a license file: **Help › License...** in the app.
 - It helps to know the star-delta starter: see [Star-delta starter](../electrical/star-delta.md).
 
 ## 1. Open the example
 
-Choose **File → Open Example → PLC → Star-delta on a PLC**. The project has two sheets:
+Choose **File › Open Example › PLC › Star-delta on a PLC**. The project has two sheets:
 
-- **Main**: the main circuit with the motor protection switch `Q0`, the contactors `K1` (line), `K2` (star) and `K3` (delta) and the motor `M1`, and the PLC `A1`;
+- **Main**: the main circuit with the motor protection switch `Q0`, the contactors `K1` (line), `K2` (star) and `K3` (delta), the motor `M1`, and the PLC `A1`;
 - **PLC A1**: the program of the CPU `A1`.
 
 ## 2. Look at the hardware
@@ -44,7 +44,7 @@ Each channel shows its address and its symbol on the sheet, for example `%I0.0 S
   ![The sheet Main: the PLC A1 with CPU, DI 8 and DQ 4 relay; the I/O labels at the channels](../assets/media/light/plc-hardware.png){ width="800" }
 </figure>
 
-`S0` is an NC button: its input `%I0.0` is 1 while nobody presses it. So the program uses an **NO contact** for `Stop`. A broken wire then stops the motor, as it should.
+`S0` is an NC button. Its input `%I0.0` is 1 while nobody presses it. So the program uses an **NO contact** for `Stop`. A broken wire then stops the motor, as it should.
 
 ## 3. Open the symbol table
 
@@ -62,14 +62,14 @@ Right-click the CPU of `A1` and choose **Symbol Table**. The panel lists the eig
 | `StarTimeOver` | `%M0.0` | marker: the star time is over |
 
 <figure markdown="span">
-  ![The Symbol table panel of A1 with the eight symbols](../assets/media/light/plc-symbol-table.png){ width="800" }
+  ![The Symbol Table panel of A1 with the eight symbols](../assets/media/light/plc-symbol-table.png){ width="800" }
 </figure>
 
-In your own projects, **Symbols from Wiring** fills such a table for you: it names each wired channel after the device at the other end.
+In your own projects you do not need to type such a table. **Tools › PLC › Symbols from Wiring** fills it for you: it names each wired channel after the device at the other end.
 
 ## 4. Read the program
 
-Open the sheet **PLC A1** in the **Pages** panel. The ribbon switches to the **PLC** domain. The sheet has five Ladder networks; each one starts at the left rail.
+Open the sheet **PLC A1** in the **Pages** panel. It opens in its own tab, and **Main** stays open in its tab. The ribbon switches to the **PLC** domain. The sheet has five Ladder networks; each one starts at the left rail.
 
 1. **Self-holding**: `Start` or `K1_Line` in parallel, then `Stop` and `Q0_On` in series, switch the coil `K1_Line`.
 2. **Star time**: while `K1_Line` is on, a **TON** with the preset time 5 s sets the marker `StarTimeOver`.
@@ -85,13 +85,13 @@ Networks 3 and 4 hold the **interlock**: `K2_Star` and `K3_Delta` can never be o
 
 ## 5. Start the motor
 
-1. Press **Space** to start the simulation. `Q0` is still off, so network 5 conducts and `H1` lights.
+1. Press ++space++ to start the simulation. `Q0` is still off, so network 5 conducts and `H1` lights.
 2. Click `Q0` on the sheet **Main** to switch it on. `H1` goes off.
 3. Press `S1`. `K1` and `K2` pull in: the motor runs in **star**.
 4. On the sheet **PLC A1**, the conducting contacts and coils are green; the others are dashed blue. The TON shows its elapsed time.
 5. After 5 s, `K2` drops out and then `K3` pulls in: the motor runs in **delta**.
 
-The **Monitor** column of the Symbol table shows the value of each symbol after the last scan.
+The **Monitor** column of the symbol table shows the value of each symbol after the last scan.
 
 The CPU scans every 10 ms (its **Cycle time**). A change at an input reaches an output after at most one cycle and one simulation step. The relay contacts and the contactors add their own delays.
 
@@ -109,7 +109,7 @@ The Scope shows `%Q0.1` for 5 s, then `%Q0.2`. The two lanes never overlap. Sinc
 
 ## 7. Force an input
 
-While the motor runs, right-click the contact `Stop` in network 1 and choose **Force Stop (%I0.0) to 0**.
+Forcing lets you test the program without touching the wiring. While the motor runs, right-click the contact `Stop` in network 1 and choose **Force Stop (%I0.0) to 0**.
 
 - The contact shows an **F**, and the status bar shows **Forcing active**.
 - The program now sees the stop button as pressed: `K1` drops out and the motor stops.
@@ -123,7 +123,7 @@ Right-click the contact again and choose **Unforce Stop (%I0.0)**. Now `S1` star
 
 ## 8. Switch to STOP and back
 
-On the sheet **PLC A1**, click the switch **Simulation → PLC → PLC RUN/STOP**. The CPU goes to STOP: all outputs go to 0, and the motor stops. Click the switch again: the CPU goes to RUN and makes a **cold restart**. The self-holding was lost in STOP, so the motor stays off until you press `S1` again.
+On the sheet **PLC A1**, click the switch **Simulation › PLC › PLC RUN/STOP**. The CPU goes to STOP: all outputs go to 0, and the motor stops. Click the switch again. The CPU goes to RUN and makes a **cold restart**. The self-holding was lost in STOP, so the motor stays off until you press `S1` again.
 
 You can also click the CPU on the sheet **Main** to switch between RUN and STOP.
 
@@ -133,24 +133,36 @@ You can also click the CPU on the sheet **Main** to switch between RUN and STOP.
 
 ## 9. Change the star time
 
-This step needs the **PLC** feature.
+This step needs the **PLC** feature. You can only change the program while the simulation is stopped.
 
 1. Stop the simulation.
 2. On the sheet **PLC A1**, select the TON in network 2.
 3. In **Properties**, set **Preset time PT** to 3 s.
-4. Start the simulation, switch `Q0` on and press `S1`: the motor now changes to delta after 3 s.
+4. Start the simulation, switch `Q0` on and press `S1`. The motor now changes to delta after 3 s.
 
-Press **Ctrl+Z** to undo the change.
+Press ++ctrl+z++ to undo the change.
 
-## 10. Print the I/O list
+## 10. Export the I/O list
 
-**File → Export...** with **Include BOM, wire list and I/O list** adds the I/O list after the bill of materials and the wire list. It has one row per channel: address, symbol, type, comment, module, terminal, the connected device and its place. On the command line:
+The I/O list has one row per channel: address, symbol, type, comment, module, terminal, the connected device and its place. There are three ways to get it:
+
+- **File › Export...** with **Include BOM, wire list and I/O list** adds the I/O list to the print or the PDF, after the bill of materials and the wire list.
+- **File › Export Reports...** saves it as an Excel workbook or a CSV file.
+- **Tools › PLC › I/O List...** opens the same export with the I/O list already chosen.
+
+On the command line:
 
 ```
 CircuitSimCli --project :/examples/plc-stardelta.csim --export-report plcio io.csv
 ```
 
-writes the 12 rows as a CSV file. With `--test :/examples/plc-stardelta.test.js` the shipped test runs the whole sequence, including a blocked rotor that trips `Q0`, and gives 30 points.
+writes the 12 rows as a CSV file. The shipped test runs the whole sequence, including a blocked rotor that trips `Q0`, and gives 30 points:
+
+```
+CircuitSimCli --project :/examples/plc-stardelta.csim --test :/examples/plc-stardelta.test.js
+```
+
+See [Command line](../reference/command-line.md) for all switches.
 
 <figure markdown="span">
   ![The I/O list of the example with 12 rows](../assets/media/light/plc-io-list.png){ width="800" }
@@ -161,9 +173,9 @@ writes the 12 rows as a CSV file. With `--test :/examples/plc-stardelta.test.js`
 | Symptom | What it means | What to do |
 |---|---|---|
 | Nothing happens when you press `S1` | `Q0` is off, so `Q0_On` is 0; or an input is still forced. | Switch `Q0` on. Look for **Forcing active** in the status bar and unforce. |
-| The CPU stays in STOP | Its supply L+ to M is below 19.2 V, or it was switched to STOP. | Read the warning in the Messages panel; click **PLC RUN/STOP** to switch it to RUN. |
-| The simulation does not start; the Messages panel names a network | The network is not made of series and parallel connections, or an operand is unknown. | Fix the network or the operand that the message names. |
-| You can't change the program | The licence has no **PLC** feature, or the simulation runs. | Stop the simulation; see [Licence](../features/plc.md#licence). |
+| The CPU stays in STOP | Its supply L+ to M is below 19.2 V, or it was switched to STOP. | Read the warning in the **Messages** panel; click **PLC RUN/STOP** to switch it to RUN. |
+| The simulation does not start; the **Messages** panel names a network | The network is not made of series and parallel connections, or an operand is unknown. | Fix the network or the operand that the message names. |
+| You can't change the program | The license has no **PLC** feature, or the simulation runs. | Stop the simulation; see [License](../features/plc.md#licence). |
 | The Scope lanes are gone after reopening | Version 0.18 kept PLC lanes for the current session only. | Add them again and save; since 0.19 they are saved. |
 
 ## Related pages

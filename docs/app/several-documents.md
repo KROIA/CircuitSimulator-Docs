@@ -1,11 +1,11 @@
 ---
 title: "Working with several documents"
-description: "Open a project, a library, a part and a frame in one window, save each on its own, use own windows and one AI conversation per tab."
+description: "Open a project, a library, a part and a frame in one window, save each on its own, use own windows and see which AI chat belongs to which tab."
 ---
 
 # Working with several documents
 
-In this tutorial you open a project, a library, a part and a frame side by side in one window. You see how the ribbon changes with the tab, save one document without touching the others, put tabs side by side, move a tab into a window of its own and back, and give each tab its own AI conversation. It takes about ten minutes.
+In this tutorial you open a project, a library, a part and a frame side by side in one window. You see how the ribbon changes with the tab, save one document without touching the others, put tabs side by side, move a tab into a window of its own and back, and see which AI chat belongs to which tab. It takes about ten minutes.
 
 Each open file is a **document**. Each document has its own tab, its own undo history and its own **Save**.
 
@@ -26,25 +26,34 @@ These files open as documents:
 | Library | `.cslib` | a library tab with its parts, grouped by category |
 | Part | `.cspart` | the symbol editor |
 | Frame | `.csframe` | the frame editor |
+| Assembly | `.csasm` | the assembly editor |
+| Scene file | `.csscene` | the scene editor |
 
-The window always holds one project. Libraries, parts and frames open beside it.
+The window always holds one project. Libraries, parts, frames and the other files open beside it.
 
 ## 1. Open a project, a library, a part and a frame
 
-1. Choose **File → Open Example** and open **24 V DC self-holding circuit**. The project opens in the first tab.
+1. Choose **File → Open Example → Getting started → Latch (start here)**. The project opens in the first tab.
 2. Choose **File → Open...** and open your library file. It opens in a new tab beside the project, with its parts grouped by category.
 3. In the library tab, double-click a part (or select it and press ++enter++). Its symbol editor opens in another tab.
-4. Choose **File → New → Part → Electrical Part**. The **New Part** dialog asks what the part is (**Based on**, for example **Load**); click **OK**. A new part file opens in its own tab, with the symbol editor (see [Creating custom components](custom-parts.md)).
-5. Choose **File → New → Frame**. A new frame file opens in its own tab, with the frame editor.
+4. Choose **File → New → Part → Electrical Part**. The **New Part** dialog asks what the part is (**Based on**, for example **Load**); click **OK**. A new part file opens in its own tab, with the symbol editor (see [Creating custom parts](custom-parts.md)).
+5. Choose **File → New → Frame...**. A new frame file opens in its own tab, with the frame editor.
 
 <figure markdown="span">
   ![A library tab with its parts by category, and one of its parts in the symbol editor beside it](../assets/media/light/symbol-editor-library.png){ width="600" }
 </figure>
 
-**File → New** groups its entries by area: **Project**; **Part** (**Electrical Part**, **Logic Part**); **Visualisation** (**Assembly**, **Scene File (.csscene)...**); **Library**; **Frame**. The pins you add to an electrical part are electrical, those of a logic part are logic signals.
+**File → New** has these entries:
+
+- **Project** and **PLC Project**;
+- **Part**: **Electrical Part** or **Logic Part**. The pins of an electrical part are electrical, those of a logic part are logic signals;
+- **Visualisation**: **Scene in This Project**, **Assembly in This Project**, **Assembly** (a file of its own) and **Scene File (.csscene)...**;
+- **Library...** and **Frame...**.
+
+<!-- shot: file-new-menu -->
 
 <figure markdown="span">
-  ![The File menu with File → New open: Project, Part, Visualisation with Assembly and Scene File (.csscene)..., Library and Frame](../assets/media/light/file-new-menu.png){ width="600" }
+  ![The File menu with File → New open](../assets/media/light/file-new-menu.png){ width="600" }
 </figure>
 
 You can also drag files from the Windows Explorer onto the window: libraries, parts and frames open in new tabs. **File → Open...** with another project replaces the open project; Circuit Simulator asks first if it has unsaved changes.
@@ -55,13 +64,25 @@ The **Project** panel lists every open document under **Documents**. Click one t
 
 Each tab belongs to an editor, also called a **domain**. The domain decides which ribbon tabs and panels you see.
 
-1. Click the project tab. The ribbon shows **Home**, **Insert**, **Simulation** and **Tools**. At the top right of the ribbon, the **domain chip** says **Electrical** (on a Logic sheet: **Logic**).
-2. Click the part tab. The ribbon shows **Symbol**, **Rules** and **Part**, and the chip says **Part / Symbol**.
-3. Click the frame tab. The ribbon shows **Frame**, the chip says **Frame**, and the **Frame Elements** panel opens on the left.
+1. Click the project tab. The ribbon shows **Home**, **Insert**, **Simulation**, **Tools** and **Exercise**. At the top right of the ribbon, the **domain chip** says **Electrical** (on a Logic sheet: **Logic**).
+2. Click the part tab. The ribbon shows **Symbol**, **Rules**, **Part** and **Tools**, and the chip says **Part / Symbol**.
+3. Click the frame tab. The ribbon shows **Frame**, **Library** and **Tools**, the chip says **Frame**, and the **Frame Elements** panel opens on the left.
 
 <figure markdown="span">
   ![The ribbon of a frame tab: the coloured Frame tab and the Frame chip at the top right](../assets/media/light/workspace-domain-chip.png){ width="600" }
 </figure>
+
+The other editors have their own ribbon tabs:
+
+| Tab | Ribbon tabs |
+|---|---|
+| Electrical or Logic sheet | **Home**, **Insert**, **Simulation**, **Tools**, **Exercise** (not in a student copy); **Block** while you edit inside a block |
+| PLC program sheet | **Home**, **Insert**, **FBD**, **GRAFCET / ST**, **Simulation**, **Tools**, **Exercise** |
+| Part | **Symbol**, **Rules**, **Part**, **Tools** |
+| Frame | **Frame**, **Library**, **Tools** |
+| Scene or assembly | **Home**, **Insert**, **Arrange**, **Tools** (the scene's **Tools** also has **Automation**) |
+
+The **Tools** tab of every editor has the **AI** group while the AI assistant is on. The **Shape Tree** panel belongs only to the scene and assembly editors.
 
 Each domain has its own colour. The chip, the ribbon tabs of the domain and the text of the document tab use it, so you always see which editor you work in.
 
@@ -83,7 +104,11 @@ Each domain also keeps its own panels. Hide a panel in the frame editor and the 
 
 When you close a tab, Circuit Simulator asks about that document's unsaved changes. When you close the window, it asks about every document with unsaved changes.
 
+**View → Close Tab** (++ctrl+w++) closes the active tab.
+
 ## 4. Put tabs side by side
+
+Each sheet of the project can have its own tab. A click on a sheet in the **Pages** panel opens it in its own tab, or brings its tab to the front. **View → Previous Page** (++ctrl+page-up++) and **View → Next Page** (++ctrl+page-down++) turn the pages inside the tab you are in.
 
 The tabs of the main window sit in **tab groups**. You can show two tabs side by side, or one above the other:
 
@@ -114,24 +139,25 @@ The tabs of the main window sit in **tab groups**. You can show two tabs side by
 
 An own window stays above the main window, has no button of its own in the Windows taskbar and closes with the main window. The main window always keeps at least one tab.
 
-## 6. Ask the AI in each tab
+## 6. See which chat belongs to a tab
+
+All sheets of one project, whether Electrical, Logic or PLC, share one chat: switch from one sheet to another and the conversation stays. A part, frame, library, scene or assembly tab, and every other file, has its own chat. The chat, the ribbon and the **Properties** panel follow every tab change, also when you split a tab, close one, click a tab shown in another group, or work in an own window.
 
 1. Click the project tab, open the **AI Chat** and ask something about the circuit, for example *How does K1 hold itself?*
-2. Click the part tab. The chat is empty: this tab has a conversation of its own. Ask *What does this part do?*
-3. Click the project tab again. Its earlier conversation is back.
+2. Click the part tab. The chat is empty: the part has a chat of its own. Ask *What does this part do?*
+3. Click the project tab again. Its earlier chat is back.
 
 <figure markdown="span">
-  ![The AI Chat beside a part tab with the part's own conversation, the domain chip Part / Symbol](../assets/media/light/ai-per-tab.png){ width="600" }
+  ![The AI Chat beside a part tab with the part's own chat, the domain chip Part / Symbol](../assets/media/light/ai-per-tab.png){ width="600" }
 </figure>
 
-The assistant knows the editor of the tab. In a part tab it works on the part's symbol, pins and texts; in a frame tab on the frame; in the project tab on the circuit. All tabs use the provider of the **AI Settings**.
+The assistant knows the editor of the tab. In a part tab it works on the part's symbol, pins and texts; in a frame tab on the frame; on a sheet of the project on the circuit. All tabs use the provider of the **AI Settings**.
 
 - While an answer is still coming, the chat waits before it switches and shows *Answering in* and the name of the tab.
 - Switching the tab, or closing a document, stops the assistant's scripts.
-- **Allow for This Conversation** counts only for the conversation of that tab.
-- When you choose another provider, the conversations of the other tabs are cleared.
+- **Allow for This Conversation** counts only for the chat it was given in.
 
-The assistant can also hand a task to another tab, for example a new part, a scene or an assembly. The other tab works on it in its own conversation; a scene, assembly or PLC tab then reports back to the first tab. See [Working with the AI assistant](ai-assistant.md).
+The assistant can also hand a task to another tab, for example a new part, a scene or an assembly. The other tab works on it in its own chat; a scene, assembly or PLC tab then reports back to the first tab. See [Working with the AI assistant](ai-assistant.md#10-hand-a-task-to-another-tab).
 
 ## If something goes wrong
 
@@ -145,7 +171,7 @@ The assistant can also hand a task to another tab, for example a new part, a sce
 
 ## Related pages
 
-- [Navigation](navigation.md): zoom, pan and the sheet tabs in the circuit editor.
-- [Creating custom components](custom-parts.md): drawing and changing parts in the symbol editor.
+- [Navigation](navigation.md): zoom, pan, turn pages and jump in the circuit editor.
+- [Creating custom parts](custom-parts.md): drawing and changing parts in the symbol editor.
 - [Custom page frames](page-frames.md): frames, zones and the title block.
 - [Working with the AI assistant](ai-assistant.md): guided setup, providers, Read only or May edit, accepting changes.

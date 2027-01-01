@@ -19,14 +19,14 @@ In diesem Tutorial steuert eine SPS einen Stern-Dreieck-Anlauf. Sie sehen sich d
 
 ## 1. Das Beispiel öffnen
 
-Wählen Sie **Datei → Beispiel öffnen → SPS → Stern-Dreieck mit SPS**. Das Projekt hat zwei Blätter:
+Wählen Sie **Datei › Beispiel öffnen › SPS › Stern-Dreieck mit SPS**. Das Projekt hat zwei Blätter:
 
-- **Main**: der Hauptstromkreis mit dem Motorschutzschalter `Q0`, den Schützen `K1` (Netz), `K2` (Stern) und `K3` (Dreieck) und dem Motor `M1`, dazu die SPS `A1`;
+- **Main**: der Hauptstromkreis mit dem Motorschutzschalter `Q0`, den Schützen `K1` (Netz), `K2` (Stern) und `K3` (Dreieck), dem Motor `M1` und der SPS `A1`;
 - **PLC A1**: das Programm der CPU `A1`.
 
 ## 2. Die Hardware ansehen
 
-Auf dem Blatt **Main** besteht die SPS `A1` aus drei Teilen: der **CPU**, einer **Eingabebaugruppe DI 8** und einer **Relais-Ausgabebaugruppe DQ 4**. Sie sind ein Betriebsmittel mit dem Kennzeichen `A1`.
+Auf dem Blatt **Main** besteht die SPS `A1` aus drei Teilen: der **CPU**, einer **Eingabebaugruppe DI 8** und einer **Relais-Ausgabebaugruppe DQ 4**. Sie sind ein Betriebsmittel mit dem BMK `A1`.
 
 | Kanal | Adresse | Verdrahtet mit |
 |---|---|---|
@@ -44,11 +44,11 @@ Jeder Kanal zeigt auf dem Blatt seine Adresse und sein Symbol, zum Beispiel `%I0
   ![Das Blatt Main: die SPS A1 mit CPU, DI 8 und DQ 4 Relais; die I/O-Beschriftungen an den Kanälen](../assets/media/light/plc-hardware.png){ width="800" }
 </figure>
 
-`S0` ist ein Öffner: Sein Eingang `%I0.0` ist 1, solange niemand drückt. Deshalb verwendet das Programm für `Stop` einen **Schliesser**. Ein Drahtbruch hält den Motor dann an, wie es sein soll.
+`S0` ist ein Öffner. Sein Eingang `%I0.0` ist 1, solange niemand drückt. Deshalb verwendet das Programm für `Stop` einen **Schliesser**. Ein Drahtbruch hält den Motor dann an, wie es sein soll.
 
 ## 3. Die Symboltabelle öffnen
 
-Klicken Sie mit der rechten Maustaste auf die CPU von `A1` und wählen Sie **Symboltabelle**. Der Bereich listet die acht Symbole mit Adresse, Typ und Kommentar:
+Klicken Sie mit der rechten Maustaste auf die CPU von `A1` und wählen Sie **Symboltabelle**. Das Panel listet die acht Symbole mit Adresse, Typ und Kommentar:
 
 | Name | Adresse | Bedeutung |
 |---|---|---|
@@ -62,14 +62,14 @@ Klicken Sie mit der rechten Maustaste auf die CPU von `A1` und wählen Sie **Sym
 | `StarTimeOver` | `%M0.0` | Merker: die Sternzeit ist abgelaufen |
 
 <figure markdown="span">
-  ![Der Bereich Symboltabelle von A1 mit den acht Symbolen](../assets/media/light/plc-symbol-table.png){ width="800" }
+  ![Das Panel Symboltabelle von A1 mit den acht Symbolen](../assets/media/light/plc-symbol-table.png){ width="800" }
 </figure>
 
-In eigenen Projekten füllt **Symbole aus Verdrahtung** eine solche Tabelle für Sie: Es benennt jeden verdrahteten Kanal nach dem Betriebsmittel am anderen Ende.
+In eigenen Projekten müssen Sie eine solche Tabelle nicht abtippen. **Extras › SPS › Symbole aus Verdrahtung** füllt sie für Sie: Jeder verdrahtete Kanal bekommt den Namen des Betriebsmittels am anderen Ende.
 
 ## 4. Das Programm lesen
 
-Öffnen Sie das Blatt **PLC A1** im Bereich **Seiten**. Das Menüband wechselt in die Domäne **SPS**. Das Blatt hat fünf KOP-Netzwerke; jedes beginnt an der linken Schiene.
+Öffnen Sie das Blatt **PLC A1** im Panel **Seiten**. Es öffnet sich in einem eigenen Tab, und **Main** bleibt in seinem Tab offen. Das Menüband wechselt in die Domäne **SPS**. Das Blatt hat fünf KOP-Netzwerke; jedes beginnt an der linken Stromschiene.
 
 1. **Selbsthaltung**: `Start` oder `K1_Line` parallel, dann `Stop` und `Q0_On` in Reihe, schalten die Spule `K1_Line`.
 2. **Sternzeit**: Solange `K1_Line` ein ist, setzt ein **TON** mit der Vorgabezeit 5 s den Merker `StarTimeOver`.
@@ -91,13 +91,13 @@ Die Netzwerke 3 und 4 enthalten die **Verriegelung**: `K2_Star` und `K3_Delta` s
 4. Auf dem Blatt **PLC A1** sind die leitenden Kontakte und Spulen grün, die anderen gestrichelt blau. Der TON zeigt seine abgelaufene Zeit.
 5. Nach 5 s fällt `K2` ab, danach zieht `K3` an: Der Motor läuft im **Dreieck**.
 
-Die Spalte **Beobachten** der Symboltabelle zeigt den Wert jedes Symbols nach dem letzten Zyklus.
+Die Spalte **Beobachten** der Symboltabelle zeigt den Wert jedes Symbols nach dem letzten SPS-Zyklus.
 
-Die CPU arbeitet alle 10 ms einen Zyklus ab (ihre **Zykluszeit**). Eine Änderung an einem Eingang erreicht einen Ausgang spätestens nach einem Zyklus und einem Simulationsschritt. Die Relaiskontakte und die Schütze kommen mit ihren eigenen Verzögerungen dazu.
+Die CPU arbeitet alle 10 ms einen SPS-Zyklus ab (ihre **Zykluszeit**). Eine Änderung an einem Eingang erreicht einen Ausgang spätestens nach einem Zyklus und einem Simulationsschritt. Die Relaiskontakte und die Schütze kommen mit ihren eigenen Verzögerungen dazu.
 
 ## 6. Die Umschaltung im Oszilloskop ansehen
 
-1. Stoppen Sie die Simulation und starten Sie sie neu.
+1. Beenden Sie die Simulation und starten Sie sie neu.
 2. Klicken Sie mit der rechten Maustaste auf die Spule `K2_Star` und wählen Sie **A1.%Q0.1 zum Oszilloskop hinzufügen**. Machen Sie dasselbe für `K3_Delta` (**A1.%Q0.2 zum Oszilloskop hinzufügen**).
 3. Schalten Sie `Q0` ein und drücken Sie `S1`.
 
@@ -109,13 +109,13 @@ Das Oszilloskop zeigt 5 s lang `%Q0.1`, dann `%Q0.2`. Die beiden Spuren überlap
 
 ## 7. Einen Eingang forcen
 
-Klicken Sie, während der Motor läuft, mit der rechten Maustaste auf den Kontakt `Stop` in Netzwerk 1 und wählen Sie **Stop (%I0.0) auf 0 forcen**.
+Mit dem Forcen testen Sie das Programm, ohne die Verdrahtung anzufassen. Klicken Sie, während der Motor läuft, mit der rechten Maustaste auf den Kontakt `Stop` in Netzwerk 1 und wählen Sie **Stop (%I0.0) auf 0 forcen**.
 
 - Der Kontakt zeigt ein **F**, und die Statusleiste zeigt **Forcen aktiv**.
 - Das Programm sieht den Aus-Taster jetzt als gedrückt: `K1` fällt ab, und der Motor hält an.
-- Solange der Force wirkt, startet `S1` den Motor nicht.
+- Solange `Stop` geforct ist, startet `S1` den Motor nicht.
 
-Klicken Sie wieder mit der rechten Maustaste auf den Kontakt und wählen Sie **Forcen von Stop (%I0.0) aufheben**. Jetzt startet `S1` den Motor wieder. Alle Forces enden auch, wenn Sie die Simulation stoppen.
+Klicken Sie wieder mit der rechten Maustaste auf den Kontakt und wählen Sie **Forcen von Stop (%I0.0) aufheben**. Jetzt startet `S1` den Motor wieder. Das Forcen endet auch für alle Operanden, wenn Sie die Simulation beenden.
 
 <figure markdown="span">
   ![%I0.0 auf 0 geforct: die Markierung F am Kontakt Stop, Forcen aktiv in der Statusleiste](../assets/media/light/plc-forcing.png){ width="800" }
@@ -123,34 +123,46 @@ Klicken Sie wieder mit der rechten Maustaste auf den Kontakt und wählen Sie **F
 
 ## 8. In STOP und zurück schalten
 
-Klicken Sie auf dem Blatt **PLC A1** auf den Schalter **Simulation → SPS → SPS RUN/STOP**. Die CPU geht in STOP: Alle Ausgänge gehen auf 0, und der Motor hält an. Klicken Sie erneut auf den Schalter: Die CPU geht in RUN und macht einen **Kaltstart**. Die Selbsthaltung ging in STOP verloren, daher bleibt der Motor aus, bis Sie wieder `S1` drücken.
+Klicken Sie auf dem Blatt **PLC A1** auf den Schalter **Simulation › SPS › SPS RUN/STOP**. Die CPU geht in STOP: Alle Ausgänge gehen auf 0, und der Motor hält an. Klicken Sie erneut auf den Schalter. Die CPU geht in RUN und macht einen **Kaltstart**. Die Selbsthaltung ging in STOP verloren, daher bleibt der Motor aus, bis Sie wieder `S1` drücken.
 
 Sie können auch auf dem Blatt **Main** auf die CPU klicken, um zwischen RUN und STOP umzuschalten.
 
 <figure markdown="span">
-  ![Die Registerkarte Simulation auf einem Programmblatt mit der Gruppe SPS: der Schalter SPS RUN/STOP und Alles Forcen aufheben](../assets/media/light/plc-ribbon-simulation.png){ width="600" }
+  ![Der Tab Simulation auf einem Programmblatt mit der Gruppe SPS: der Schalter SPS RUN/STOP und Alles Forcen aufheben](../assets/media/light/plc-ribbon-simulation.png){ width="600" }
 </figure>
 
 ## 9. Die Sternzeit ändern
 
-Für diesen Schritt brauchen Sie die Funktion **SPS**.
+Für diesen Schritt brauchen Sie die Funktion **SPS**. Das Programm lässt sich nur ändern, solange die Simulation nicht läuft.
 
-1. Stoppen Sie die Simulation.
+1. Beenden Sie die Simulation.
 2. Wählen Sie auf dem Blatt **PLC A1** den TON in Netzwerk 2 aus.
-3. Stellen Sie in **Eigenschaften** die **Vorgabezeit PT** auf 3 s.
-4. Starten Sie die Simulation, schalten Sie `Q0` ein und drücken Sie `S1`: Der Motor schaltet jetzt nach 3 s auf Dreieck um.
+3. Stellen Sie im Panel **Eigenschaften** die **Vorgabezeit PT** auf 3 s.
+4. Starten Sie die Simulation, schalten Sie `Q0` ein und drücken Sie `S1`. Der Motor schaltet jetzt nach 3 s auf Dreieck um.
 
 Mit ++"Strg"+z++ machen Sie die Änderung rückgängig.
 
-## 10. Die I/O-Liste ausgeben
+## 10. Die I/O-Liste exportieren
 
-**Datei → Exportieren...** mit **Stückliste, Verbindungsliste und I/O-Liste anhängen** hängt auch die I/O-Liste nach der Stückliste und der Verbindungsliste an. Sie hat eine Zeile je Kanal: Adresse, Symbol, Typ, Kommentar, Baugruppe, Anschluss, das angeschlossene Betriebsmittel und seinen Ort. Auf der Kommandozeile schreibt
+Die I/O-Liste hat eine Zeile je Kanal: Adresse, Symbol, Typ, Kommentar, Baugruppe, Klemme, das angeschlossene Betriebsmittel und seinen Ort. Sie erhalten sie auf drei Wegen:
+
+- **Datei › Exportieren...** mit **Stückliste, Verbindungsliste und I/O-Liste anhängen** nimmt die I/O-Liste in den Ausdruck oder das PDF auf, nach der Stückliste und der Verbindungsliste.
+- **Datei › Berichte exportieren...** speichert sie als Excel-Arbeitsmappe oder CSV-Datei.
+- **Extras › SPS › I/O-Liste...** öffnet denselben Export, die I/O-Liste ist dort schon ausgewählt.
+
+Auf der Kommandozeile schreibt
 
 ```
 CircuitSimCli --project :/examples/plc-stardelta.csim --export-report plcio io.csv
 ```
 
-die 12 Zeilen als CSV-Datei. Mit `--test :/examples/plc-stardelta.test.js` läuft der mitgelieferte Test den ganzen Ablauf durch, auch einen blockierten Läufer, der `Q0` auslöst, und vergibt 30 Punkte.
+die 12 Zeilen als CSV-Datei. Der mitgelieferte Test spielt den ganzen Ablauf durch, auch einen blockierten Läufer, der `Q0` auslöst, und vergibt 30 Punkte:
+
+```
+CircuitSimCli --project :/examples/plc-stardelta.csim --test :/examples/plc-stardelta.test.js
+```
+
+Alle Schalter stehen unter [Kommandozeile](../reference/command-line.md).
 
 <figure markdown="span">
   ![Die I/O-Liste des Beispiels mit 12 Zeilen](../assets/media/light/plc-io-list.png){ width="800" }
@@ -160,10 +172,10 @@ die 12 Zeilen als CSV-Datei. Mit `--test :/examples/plc-stardelta.test.js` läuf
 
 | Anzeichen | Was es bedeutet | Was Sie tun |
 |---|---|---|
-| Beim Drücken von `S1` passiert nichts | `Q0` ist aus, also ist `Q0_On` 0; oder ein Eingang ist noch geforct. | Schalten Sie `Q0` ein. Achten Sie auf **Forcen aktiv** in der Statusleiste und heben Sie den Force auf. |
-| Die CPU bleibt in STOP | Ihre Versorgung L+ gegen M liegt unter 19,2 V, oder sie wurde in STOP geschaltet. | Lesen Sie die Warnung im Bereich **Meldungen**; schalten Sie sie mit **SPS RUN/STOP** auf RUN. |
-| Die Simulation startet nicht; **Meldungen** nennt ein Netzwerk | Das Netzwerk besteht nicht aus Reihen- und Parallelschaltungen, oder ein Operand ist unbekannt. | Korrigieren Sie das Netzwerk oder den Operanden, den die Meldung nennt. |
-| Sie können das Programm nicht ändern | Die Lizenz hat die Funktion **SPS** nicht, oder die Simulation läuft. | Stoppen Sie die Simulation; siehe [Lizenz](../features/plc.md#lizenz). |
+| Beim Drücken von `S1` passiert nichts | `Q0` ist aus, also ist `Q0_On` 0; oder ein Eingang ist noch geforct. | Schalten Sie `Q0` ein. Achten Sie auf **Forcen aktiv** in der Statusleiste und heben Sie das Forcen auf. |
+| Die CPU bleibt in STOP | Ihre Versorgung L+ gegen M liegt unter 19,2 V, oder sie wurde in STOP geschaltet. | Lesen Sie die Warnung im Panel **Meldungen**; schalten Sie die CPU mit **SPS RUN/STOP** auf RUN. |
+| Die Simulation startet nicht; das Panel **Meldungen** nennt ein Netzwerk | Das Netzwerk besteht nicht aus Reihen- und Parallelschaltungen, oder ein Operand ist unbekannt. | Korrigieren Sie das Netzwerk oder den Operanden, den die Meldung nennt. |
+| Sie können das Programm nicht ändern | Die Lizenz hat die Funktion **SPS** nicht, oder die Simulation läuft. | Beenden Sie die Simulation; siehe [Lizenz](../features/plc.md#lizenz). |
 | Die Oszilloskop-Spuren fehlen nach dem erneuten Öffnen | Version 0.18 hat SPS-Spuren nur für die aktuelle Sitzung behalten. | Fügen Sie sie wieder hinzu und speichern Sie; seit 0.19 werden sie gespeichert. |
 
 ## Verwandte Seiten

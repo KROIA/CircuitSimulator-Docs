@@ -15,7 +15,7 @@ description: "Write PLC code in Structured Text (IEC 61131-3): the ST block, the
 
 - Circuit Simulator 0.19 or newer.
 - A CPU with a program sheet (see [PLC](../features/plc.md#program-sheets-and-networks)).
-- Opening, simulating and checking ST code are free. Writing or changing ST code needs a licence with the **PLC** feature. It costs nothing at the moment (price *No charge*), but it needs a licence file: **Help › License...** in the app.
+- Opening, simulating and checking ST code are free. Writing or changing ST code needs a license with the **PLC** feature. It costs nothing at the moment (price *No charge*), but it needs a license file: **Help › License...** in the app.
 
 ## The ST block
 
@@ -178,7 +178,7 @@ On the command line, `CircuitSimCli --project :/examples/plc-tank.csim --test :/
 | Symptom | What it means | What to do |
 |---|---|---|
 | The editor shows *No ST block* | No ST block is selected. | Double-click an ST block on a program sheet. |
-| You can't type in the editor | The simulation runs, the licence has no **PLC** feature, the project is view-only, or the block is locked in an exercise. | Read the note at the top of the editor. |
+| You can't type in the editor | The simulation runs, the license has no **PLC** feature, the project is view-only, or the block is locked in an exercise. | Read the note at the top of the editor. |
 | The code has no marks although it is wrong | The sheet belongs to no CPU, so the code is not checked. | Make the program sheet with **New PLC Program Sheet** in the context menu of the CPU. |
 | The CPU goes to STOP and the block shows a STOP badge in the warning colour | A loop did not end (scan budget). | Fix the loop at the line in **Messages**; switch the CPU to STOP and back to RUN. |
 | The simulation does not start; **Messages** names the block | A check failed. | Fix the line and column that the message names. |

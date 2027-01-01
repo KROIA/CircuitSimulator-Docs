@@ -11,7 +11,7 @@ The assistant is **off by default**. While it is off, Circuit Simulator makes no
 
 ## 1. Choose a provider
 
-The first time, choose **Tools › AI Assistant...** in the menu (German *Werkzeuge › KI-Assistent...*), or **Set Up the Assistant...** in the empty chat. The guided setup **Set Up the AI Assistant** has three steps:
+The first time, choose **Tools › AI Assistant...** in the menu (German *Extras › KI-Assistent...*), or **Set Up the Assistant...** in the empty chat. The guided setup **Set Up the AI Assistant** has three steps:
 
 1. **License**: the assistant needs a license file with the AI feature. **Open License...** shows the license page (also **Help › License...**).
 2. **Provider**: choose which AI answers and press **Test Connection**. It asks the provider once whether it answers, sends no prompt and tells you what is missing (for example *Is Ollama running?* or a model to pull).
@@ -19,7 +19,7 @@ The first time, choose **Tools › AI Assistant...** in the menu (German *Werkze
 
 **Open the Chat** turns the assistant on with these choices and opens the AI chat. After that, **Tools › AI Assistant...** just shows the chat.
 
-To change the provider later, open **Tools → AI → AI Settings** in the ribbon (German *Werkzeuge → KI → KI-Einstellungen*) or the gear button above the chat. The **Tools → AI** group and the AI entries of the Tools menu are shown while the assistant is on. **Settings → AI assistant** holds the switch **Enable the AI assistant**, the mode and the limits per request; **Provider settings...** there opens the AI Settings too. The three providers:
+To change the provider later, open **Tools → AI → AI Settings** in the ribbon of any editor (German *Werkzeuge → KI → KI-Einstellungen*) or the gear button above the chat. The **Tools → AI** group and the AI entries of the Tools menu are shown while the assistant is on. **Settings → AI assistant** holds the switch **Enable the AI assistant**, the mode and the limits per request; **Provider settings...** there opens the AI Settings too. The three providers:
 
    - **Ollama (local models)**: runs on your computer. Install [Ollama](https://ollama.com), then pull a model, for example `ollama pull qwen3`. Choose it in the **Model** list. Circuit Simulator asks Ollama for a large enough context (up to 65,536 tokens). If the model is too slow or does not load, set a smaller **Context limit** on the **Context** tab (at least about 16,000).
    - **Claude subscription (Claude Code login)**: install Claude Code, run `claude` once in a terminal and log in. No key is needed.
@@ -70,7 +70,7 @@ The assistant tests a circuit on a copy of your project. It sets inputs at given
 
 ## 7. Scripts
 
-For repetitive work the assistant may write a short JavaScript script. A script that changes something is shown to you first (**Run** or **Decline**), unless an AI edit is already pending. A script's changes join the AI edit. A script stops when you cancel, clear the conversation, accept or reject the AI edit, or close the project.
+For repetitive work the assistant may write a short JavaScript script. A script that changes something is shown to you first in the window **Run script?** (**Run** or **Decline**), unless an AI edit is already pending. A script's changes join the AI edit. A script stops when you cancel, clear the conversation, accept or reject the AI edit, or close the project.
 
 ## 8. Restore points and crashes
 
@@ -89,7 +89,9 @@ API keys and other files are never sent.
 
 ## 10. Hand a task to another tab
 
-Each tab has its own conversation. Some work belongs to another editor, so the assistant can **hand over** a task to the right tab:
+All sheets of a project share one chat; a part, frame, library, scene or assembly tab and every other file has its own. The chat follows every tab change.
+
+Some work belongs to another editor, so the assistant can **hand over** a task to the right tab:
 
 - a part, frame or library tab: the tab does the task and its answer comes back as one line, *Result from "…": …*;
 - a **scene** (a new one or one of the project), an **assembly** of the project (a new one, an existing one or an assembly file) or the **PLC program sheet** of a CPU: the tab works on the task and then **reports back** (German *Bericht*). The app goes back to the first tab, its chat shows *Report from "…": …*, and the first tab goes on with its task.

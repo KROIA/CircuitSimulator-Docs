@@ -11,7 +11,7 @@ With the **PLC** feature, a programmable logic controller runs your control circ
   ![The program sheet PLC A1 of the example Star-delta on a PLC while the motor runs in star: the conducting contacts and coils are green, the TON shows its elapsed time](../assets/media/light/plc-monitor.png){ width="800" }
 </figure>
 
-## Highlights
+## At a glance
 
 - **PLC hardware**: CPU 24 V DC, digital input module DI 8, transistor output module DQ 8 (0.5 A), relay output module DQ 4, analog modules AI 2 and AQ 2 (0–10 V).
 - **Addresses** as on a real PLC: `%I0.0`, `%Q1.7`, `%M0.0`, words `%IW64`, double words `%MD8`.
@@ -81,7 +81,7 @@ A symbol name has the letters A to Z, digits and `_`, at most 64 characters. It 
 
 ## Program sheets and networks
 
-Each CPU has one or more **program sheets**. The quickest start is **New PLC Project** on the start page or **File → New → PLC Project**: it places a 24 V DC supply, a CPU, a DI 8 and a DQ 8 with L+ and M already wired, and opens the CPU's program sheet; **Start** puts the CPU in RUN at once. In a project, make a program sheet with **New PLC Program Sheet** in the context menu of the CPU, or with **Insert → Network → New PLC Program Sheet** on a program sheet. On a program sheet the ribbon and the Component Browser switch to the **PLC** domain.
+Each CPU has one or more **program sheets**. The quickest start is **New PLC Project** on the start page or **File › New › PLC Project**: it places a 24 V DC supply, a CPU, a DI 8 and a DQ 8 with L+ and M already wired, and opens the CPU's program sheet; **Start** puts the CPU in RUN at once. In a project, make a program sheet with **New PLC Program Sheet** in the context menu of the CPU, or with **Insert › Network › New PLC Program Sheet** on a program sheet. On a program sheet the ribbon and the Component Browser switch to the **PLC** domain.
 
 <figure markdown="span">
   ![The program sheet PLC A1 with five Ladder networks and the PLC ribbon with the groups Ladder, Boxes and Network](../assets/media/light/plc-program-sheet.png){ width="800" }
@@ -97,7 +97,7 @@ A Ladder network starts at the **left rail**. Contacts in series are AND, contac
 - **Boxes**: TON (TOF, TP), CTU (CTD, CTUD), R_TRIG (F_TRIG), SR (RS);
 - **Network**: New Network, New PLC Program Sheet.
 
-**Parallel Contact** makes an OR branch, for example the self-hold of a start button: select one or more contacts of a rung and click it, or right-click them → **Parallel Contact**. A new NO contact goes below them, wired around them, and is selected, so you type its operand next.
+**Parallel Contact** makes an OR branch, for example the self-hold of a start button. Select one or more contacts of a rung, then click **Parallel Contact**. Or right-click them and choose **Parallel Contact**. A new NO contact goes below them, wired around them, and is selected, so you type its operand next.
 
 A Ladder network must be made of series and parallel connections. A bridge between two branches stops the start of the simulation, and the Messages panel shows where it is.
 
@@ -142,7 +142,7 @@ The CPU works in a fixed **cycle**: it reads all inputs, runs all networks in or
 
 ## RUN, STOP and cold restart
 
-The CPU starts in RUN. While the simulation runs, click the CPU on the Electrical sheet, or click the switch **Simulation → PLC → PLC RUN/STOP**. The switch is in the Simulation tab of a program sheet and, while the project has a CPU, of the Electrical sheets. It is pressed while the CPU is on RUN; its tooltip shows the position (*A1 is on RUN. Click to switch it to STOP.*). It switches the CPU of the program sheet shown, else the selected CPU or the only one.
+The CPU starts in RUN. While the simulation runs, click the CPU on the Electrical sheet, or click the switch **Simulation › PLC › PLC RUN/STOP**. The switch is in the Simulation tab of a program sheet and, while the project has a CPU, of the Electrical sheets. It is pressed while the CPU is on RUN; its tooltip shows the position (*A1 is on RUN. Click to switch it to STOP.*). It switches the CPU of the program sheet shown, else the selected CPU or the only one.
 
 In STOP all outputs are 0; the inputs are still read. A program sheet of a CPU in STOP shows the badge **A1: STOP** at its top right (**A1: STOP - no supply** without enough supply voltage, **A1: STOP - scan time exceeded** after a scan took too long) and draws the whole program grey: nothing conducts. Going from STOP to RUN is a **cold restart**: markers, timers, counters and edges start from 0. A CPU without enough supply voltage stays in STOP even on RUN: the Messages panel shows a warning that says to wire a 24 V DC supply to L+ and M, and the tooltip of the RUN/STOP switch says the same.
 
@@ -150,10 +150,10 @@ In STOP all outputs are 0; the inputs are still read. A program sheet of a CPU i
   ![The program sheet PLC A1 with the CPU in STOP: the badge A1: STOP at the top right, and all networks grey](../assets/media/light/plc-stop-badge.png){ width="800" }
 </figure>
 
-**Tools → PLC** has the PLC commands in one place: New PLC Program Sheet, New Network, New GRAFCET Chart, New ST Block, Check ST, Symbols from Wiring, PLC RUN/STOP, Unforce All, the Symbol Table and ST Editor panels and **I/O List...**. An entry that cannot run now is greyed; its tooltip says why.
+**Tools › PLC** has the PLC commands in one place: New PLC Program Sheet, New Network, New GRAFCET Chart, New ST Block, Check ST, Symbols from Wiring, PLC RUN/STOP, Unforce All, the Symbol Table and ST Editor panels and **I/O List...**. An entry that cannot run now is greyed; its tooltip says why.
 
 <figure markdown="span">
-  ![The Tools → PLC menu](../assets/media/light/plc-tools-menu.png){ width="600" }
+  ![The Tools › PLC menu](../assets/media/light/plc-tools-menu.png){ width="600" }
 </figure>
 
 ## Monitoring
@@ -170,7 +170,7 @@ While the simulation runs:
 
 - Right-click a contact, coil or variable: **Force Stop (%I0.0) to 0** (or 1), **Unforce Stop (%I0.0)**. An address without a symbol is named alone (**Force %Q0.1 to 1**).
 - Or type a value in the **Force** column of the Symbol table, or use its buttons **Force** and **Unforce**.
-- **Unforce All** removes every force of the CPU. It is in the context menu, in **Simulation → PLC**, in **Tools → PLC** and below the Symbol table.
+- **Unforce All** removes every force of the CPU. It is in the context menu, in **Simulation › PLC**, in **Tools › PLC** and below the Symbol table.
 
 A forced input is set before the program runs, a forced output after it. Markers cannot be forced. A forced operand shows an **F**; the status bar shows **Forcing active**, and the force LED of the CPU is on. Click **Forcing active** to open the Symbol table with **Forced Only** on: it lists only the forced symbols, and forced addresses without a symbol below the table. All forces end when the simulation stops. Forcing and RUN/STOP are recorded and replayed like your other operations.
 
@@ -202,7 +202,7 @@ The checks of charts and ST blocks are on the pages [GRAFCET](../plc/grafcet.md#
 
 ## I/O list
 
-The **I/O list** has one row per module channel: address, symbol, type, comment, module, terminal, connected device and location. Its pages follow the bill of materials and the wire list in print and PDF. **Tools → PLC → I/O List...** opens **File → Export Reports...** with the report **I/O list** chosen (CSV or Excel); **BOM, wire list and I/O list** writes all three into one Excel workbook. On the command line: `CircuitSimCli --project my.csim --export-report plcio io.xlsx`.
+The **I/O list** has one row per module channel: address, symbol, type, comment, module, terminal, connected device and location. Its pages follow the bill of materials and the wire list in print and PDF. **Tools › PLC › I/O List...** opens **File › Export Reports...** with the report **I/O list** chosen (CSV or Excel); **BOM, wire list and I/O list** writes all three into one Excel workbook. On the command line: `CircuitSimCli --project my.csim --export-report plcio io.xlsx`.
 
 <figure markdown="span">
   ![The I/O list of the example with 12 rows](../assets/media/light/plc-io-list.png){ width="800" }
@@ -214,13 +214,13 @@ On a program sheet the AI assistant reads the program as text (for example `%Q0.
 
 ## Example
 
-- **File → Open Example → PLC → Star-delta on a PLC**: the star-delta starter with the PLC A1 (DI 8, DQ 4 relay) and five Ladder networks. The tutorial [Star-delta on a PLC](../plc/star-delta-on-a-plc.md) walks through it.
-- **File → Open Example → PLC → Pedestrian crossing (GRAFCET)**: a pedestrian crossing as one GRAFCET chart. The tutorial [A pedestrian crossing in GRAFCET](../plc/pedestrian-crossing-grafcet.md) walks through it.
-- **File → Open Example → PLC → Tank level (ST)**: a pump control with hysteresis and a dry-run alarm in one ST block (see [Structured Text](../app/structured-text.md#the-example-tank-level-st)).
+- **File › Open Example › PLC › Star-delta on a PLC**: the star-delta starter with the PLC A1 (DI 8, DQ 4 relay) and five Ladder networks. The tutorial [Star-delta on a PLC](../plc/star-delta-on-a-plc.md) walks through it.
+- **File › Open Example › PLC › Pedestrian crossing (GRAFCET)**: a pedestrian crossing as one GRAFCET chart. The tutorial [A pedestrian crossing in GRAFCET](../plc/pedestrian-crossing-grafcet.md) walks through it.
+- **File › Open Example › PLC › Tank level (ST)**: a pump control with hysteresis and a dry-run alarm in one ST block (see [Structured Text](../app/structured-text.md#the-example-tank-level-st)).
 
-## Licence
+## License { #licence }
 
-Opening, viewing, simulating, monitoring, forcing, RUN/STOP, tests, grading and checking ST code are free. Editing program sheets (also GRAFCET charts and ST blocks) and the symbol table, and placing PLC hardware, need a licence with the **PLC** feature. The feature costs nothing at the moment (price *No charge*), but it needs a licence file: **Help › License...** in the app. Without it, **New PLC Project** and the PLC element buttons are greyed with the reason as their tooltip, and the electrical circuit stays editable, so a project with a PLC never becomes view-only. A student copy of an exercise is the exception: its unlocked program sheets and its symbol table can be edited without the licence (see [Exercises](../app/exercises.md#exercises-on-a-plc-program)).
+Opening, viewing, simulating, monitoring, forcing, RUN/STOP, tests, grading and checking ST code are free. Editing program sheets (also GRAFCET charts and ST blocks) and the symbol table, and placing PLC hardware, need a license with the **PLC** feature. The feature costs nothing (price *No charge*), but it needs a license file: **Help › License...** in the app. Without it, **New PLC Project** and the PLC element buttons are greyed with the reason as their tooltip. The electrical circuit stays editable, so a project with a PLC never becomes view-only. A student copy of an exercise is the exception: its unlocked program sheets and its symbol table can be edited without the license (see [Exercises](../app/exercises.md#exercises-on-a-plc-program)).
 
 ## Related pages
 
